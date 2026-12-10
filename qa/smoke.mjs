@@ -24,7 +24,16 @@ try{
  await page.getByRole('link',{name:/Objective questions/}).click();
  assert.equal(await page.getByRole('button',{name:'Check answer',exact:true}).isEnabled(),false);
  await page.getByRole('button',{name:new RegExp(oq.options[oq.answer])}).click();await click('Check answer');await contains(oq.explanation);await click('☆ Bookmark');
- await click('Next →');await click('Back','link').catch(async()=>await click('← Back','link'));await contains('Resume 2');
+ await click('Next →');
+ const jump=page.getByRole('spinbutton',{name:'Jump to question'});
+ if(await jump.isVisible()){
+   const total=Number(await jump.getAttribute('max'));
+   await jump.fill(String(total));await click('Go');
+   await page.waitForURL('**/objective/'+total);
+   await page.locator('.practice-head .eyebrow').filter({hasText:'· '+total+' / '+total}).waitFor();
+   await jump.fill('2');await click('Go');await page.waitForURL('**/objective/2');
+ }
+ await click('← Back','link');await contains('Resume 2');
  await page.getByRole('link',{name:/Notebook answers/}).click();await click('Reveal marking points');await page.getByRole('checkbox').first().check();await contains('1 / 2 · Self-assessed');await click('Save self-check score');await contains('How confident?');
  await page.getByRole('link',{name:/^Review/}).click();await click('Bookmarks');await contains(oq.prompt);
  await page.getByRole('link',{name:'Settings'}).click();await contains('Offline cache ready');
