@@ -1,0 +1,32 @@
+name: Build and publish release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release tag (example: v1.0.0)'
+        required: true
+        default: v1.0.0
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm test && npm run report && npm run build
+      - run: bash scripts/package.sh
+      - name: Publish the prebuilt app
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.version || github.ref_name }}
+        run: |
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.-]+)?$ ]]
+          gh release create "$TAG" Guddu-Prepper-web.zip --target "$GITHUB_SHA" --title "Guddu Prepper $TAG" --notes-file docs/RELEASE.md

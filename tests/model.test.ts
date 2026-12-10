@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {Written,Objective,selfScore,mapScore,nextDue} from '../src/model';
+test('rubric caps alternatives and keeps independent subparts',()=>{const q=Written.parse({id:'w',topic:'t',kind:'written',prompt:'Explain',marks:3,groups:[{label:'Any two',cap:2,points:['one','two','three'].map(text=>({text,marks:1}))},{label:'Conclusion',cap:1,points:[{text:'Conclusion',marks:1}]}],model:'A model.'});assert.equal(selfScore(q,{'0:0':true,'0:1':true,'0:2':true}),2);assert.equal(selfScore(q,{'0:0':true,'0:1':true,'0:2':true,'1:0':true}),3);assert.equal(Written.safeParse({...q,marks:5}).success,false);});
+test('invalid option indices are rejected',()=>assert.equal(Objective.safeParse({kind:'objective',id:'o',topic:'t',prompt:'Pick',options:['A','B'],answer:2,explanation:'Reason'}).success,false));
+test('map grading coordinates accept multiple targets and constant distance',()=>{const m={id:'m',chapter:'Ch',name:'Place',category:'City',mode:'both' as const,targets:[{x:5,y:5},{x:20,y:22}],tolerance:3};assert.equal(mapScore(m,{x:20,y:25}),true);assert.equal(mapScore(m,{x:20,y:25.01}),false);assert.equal(mapScore(m,{x:4,y:5}),true);});
+test('polygon grading uses the intended region',()=>{const poly=[{x:1,y:1},{x:5,y:1},{x:5,y:5},{x:1,y:5}]; const m={id:'m',chapter:'Ch',name:'Region',category:'Crop',mode:'both' as const,targets:[{x:3,y:3}],tolerance:2,regions:[poly]};assert.equal(mapScore(m,{x:2,y:3}),true);assert.equal(mapScore(m,{x:8,y:9}),false);});
+test('missed or hesitant recall comes due sooner',()=>{assert.ok(nextDue(0,3,4,0)<nextDue(1,3,4,0));assert.ok(nextDue(1,1,4,0)<nextDue(1,3,4,0));});

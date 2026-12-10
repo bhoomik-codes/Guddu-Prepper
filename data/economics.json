@@ -1,0 +1,2775 @@
+[
+  {
+    "id": "econ-development",
+    "title": "Development",
+    "discipline": "Economics",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+    "topics": [
+      {
+        "id": "econ-development-goals",
+        "title": "Different people, different goals",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Development begins with asking whose life is changing and what they value. A tenant farmer might want secure access to land; a landowner might want higher crop sales. Goals can clash: a project that brings electricity to a city might displace families near its site.",
+        "recall": {
+          "prompt": "Why might a dam be seen as progress by one group and a loss by another?",
+          "answer": "Electricity or irrigation can benefit some users while people losing homes or farmland may face displacement."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "3–6"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-income-other",
+        "title": "Income and other goals",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Pay matters because it buys goods and services, but people also value security, respect, equal treatment, freedom and time. For example, a worker might choose a job with a written contract and safe conditions over a slightly better-paid job with unpredictable shifts.",
+        "recall": {
+          "prompt": "Name two non-income goals that could affect a job choice.",
+          "answer": "Any two distinct goals: security, safety, dignity, equal treatment, freedom or a reasonable working schedule."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "5–7"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-national",
+        "title": "National development",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A national development decision involves trade-offs among different groups. Ask who gains, who bears the costs, and whether an alternative can deliver similar benefits more fairly. A new highway, for example, can reduce travel time while affecting shops and homes along its route.",
+        "recall": {
+          "prompt": "What should be considered besides the total benefit of a project?",
+          "answer": "How gains and losses are distributed, which groups are affected and whether a less harmful alternative is available."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "7–8"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-average",
+        "title": "Comparing countries: per capita income",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "To compare places with different populations, divide total income for a given period by population. If two places have the same total income, the place with fewer people has the higher per capita income. The World Bank uses per-person income to group economies by income.",
+        "recall": {
+          "prompt": "A district has ₹3,00,000 in total income and 15 residents. What is its average income?",
+          "answer": "₹20,000 per person (₹3,00,000 ÷ 15)."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "8–10"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-distribution",
+        "title": "What an average hides",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "An average is a single summary, not a description of everyone’s income. Two villages can have the same mean even if incomes are evenly spread in one and concentrated in one household in the other. Compare distribution and poverty as well as the mean.",
+        "recall": {
+          "prompt": "If two places have equal per capita income, must households have similar incomes? Explain.",
+          "answer": "No. Very high incomes for a few people can offset much lower incomes for many without changing the average."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "8–10"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-indicators",
+        "title": "Health, education and human development",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A broader view compares living conditions along with income. Infant mortality measures deaths before age one per 1,000 live births; literacy and school attendance reflect different aspects of education. UNDP’s Human Development Index combines health, education and living-standard dimensions.",
+        "recall": {
+          "prompt": "Name the three broad dimensions combined in the Human Development Index.",
+          "answer": "Health, education and standard of living (represented by income)."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "10–14"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-public",
+        "title": "Public facilities",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Some needs are best met by shared provision. A single family cannot give an entire neighbourhood safe drinking water or control the spread of disease alone. Public clinics, schools, sanitation and the public distribution system can improve access even when private purchasing power is limited.",
+        "recall": {
+          "prompt": "Give a public facility and explain why collective provision matters.",
+          "answer": "A public water supply, clinic, school, sanitation service or ration system can reach families who cannot individually buy or organise the service."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "11–14"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-sustain",
+        "title": "Sustainability of development",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Development is sustainable when today’s gains do not weaken others’ ability to meet future needs. Groundwater can be renewed by recharge, but wells fall if extraction persistently exceeds recharge. Fossil-fuel reserves are finite on human timescales, so using them today reduces what is left.",
+        "recall": {
+          "prompt": "How can a renewable resource become scarce?",
+          "answer": "It can be used faster than it naturally replenishes, such as groundwater pumped faster than recharge."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "14–16"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+        "reviewStatus": "source-checked"
+      }
+    ],
+    "items": [
+      {
+        "id": "econ-development-mc-goals",
+        "topic": "econ-development-goals",
+        "kind": "objective",
+        "prompt": "Which example best shows conflicting developmental goals?",
+        "options": [
+          "Both households want clean drinking water.",
+          "A city wants a reservoir while families at its site want to keep their farms.",
+          "Two schools ask for safer playgrounds.",
+          "Two commuters welcome the same bus route."
+        ],
+        "answer": 1,
+        "explanation": "The reservoir can benefit one group while imposing displacement costs on another.",
+        "distractors": [
+          "A: The households want the same outcome.",
+          "C: The schools’ goals agree.",
+          "D: The commuters’ goals agree."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "3–6"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-mc-non-income",
+        "topic": "econ-development-income-other",
+        "kind": "objective",
+        "prompt": "A worker keeps the same salary but gets protective equipment and a predictable roster. Which goal is most directly met?",
+        "options": [
+          "Higher average income",
+          "More job vacancies",
+          "Greater safety and security at work",
+          "Higher total national output"
+        ],
+        "answer": 2,
+        "explanation": "The change improves working conditions without changing pay.",
+        "distractors": [
+          "A: The worker’s salary does not rise.",
+          "B: No new job is described.",
+          "D: Output is not given."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "5–7"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-mc-data",
+        "topic": "econ-development-average",
+        "kind": "objective",
+        "prompt": "Read the figures: Town P, total income ₹12,00,000 and population 60; Town Q, total income ₹9,00,000 and population 30. Which has the higher per capita income?",
+        "options": [
+          "Town Q by ₹10,000",
+          "Town P by ₹10,000",
+          "Town Q by ₹3,00,000",
+          "Both are equal"
+        ],
+        "answer": 0,
+        "explanation": "P: ₹20,000 per person. Q: ₹30,000 per person. The difference is ₹10,000.",
+        "distractors": [
+          "B: P has more total income but a lower average.",
+          "C: This is the difference in total income, not per capita income.",
+          "D: The averages differ by ₹10,000."
+        ],
+        "format": "Data interpretation",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "8–10"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-mc-statements",
+        "topic": "econ-development-indicators",
+        "kind": "objective",
+        "prompt": "Which statements are correct? I. Infant mortality is measured per 1,000 live births. II. An income average shows how much each individual earns. III. Human development is not measured by income alone.",
+        "options": [
+          "I and II",
+          "II and III",
+          "I and III",
+          "I, II and III"
+        ],
+        "answer": 2,
+        "explanation": "I and III are correct. A mean does not reveal the actual distribution of incomes.",
+        "distractors": [
+          "A: II mistakes a mean for individual incomes.",
+          "B: II is false; this option also omits I.",
+          "D: II is false."
+        ],
+        "format": "Statement combination",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "10–14"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-mc-groundwater",
+        "topic": "econ-development-sustain",
+        "kind": "objective",
+        "prompt": "A chart shows recharge staying at 100 units each year and extraction staying at 135 units. What is the main risk?",
+        "options": [
+          "The water table will necessarily rise.",
+          "Rainfall will increase automatically.",
+          "Pumping is sustainable because groundwater is renewable.",
+          "Stored groundwater may shrink over time."
+        ],
+        "answer": 3,
+        "explanation": "When 35 more units are withdrawn than replenished each year, the stored stock falls in this simplified example.",
+        "distractors": [
+          "A: The budget implies a decline.",
+          "B: Pumping does not imply increased rainfall.",
+          "C: Renewability does not prevent overuse."
+        ],
+        "format": "Data interpretation",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "14–16"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-wr-compare",
+        "topic": "econ-development-distribution",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Why use per capita income rather than total income when comparing countries? Give one limitation of per capita income.",
+        "model": "Per capita income adjusts totals for population differences, making a per-person comparison possible. It does not tell us how incomes are distributed or describe everyone’s living conditions.",
+        "groups": [
+          {
+            "label": "Why use it",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Dividing by population makes comparison meaningful when countries have different population sizes.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "One limitation",
+            "cap": 1,
+            "points": [
+              {
+                "text": "The mean may hide inequality or poverty.",
+                "marks": 1
+              },
+              {
+                "text": "Income alone misses health, education, safety or another relevant aspect of life.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "8–10"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-wr-public",
+        "topic": "econ-development-public",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Explain three distinct ways in which public facilities can improve people’s lives even if their incomes do not rise.",
+        "model": "Public clinics make treatment affordable, schools provide educational opportunities, and safe water reduces exposure to illness. Each benefit improves living conditions without requiring higher wages.",
+        "groups": [
+          {
+            "label": "Any three distinct benefits",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Public clinics or immunisation improve access to treatment or prevention.",
+                "marks": 1
+              },
+              {
+                "text": "Public schools reduce barriers to education and improve opportunity.",
+                "marks": 1
+              },
+              {
+                "text": "Safe water or sanitation prevents illness and protects the wider community.",
+                "marks": 1
+              },
+              {
+                "text": "A public distribution system helps eligible households obtain essential food at affordable prices.",
+                "marks": 1
+              },
+              {
+                "text": "Reliable public transport can improve affordable access to jobs, school or services.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "11–14"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-wr-plan",
+        "topic": "econ-development-national",
+        "kind": "written",
+        "marks": 5,
+        "prompt": "A district proposes a large factory near a village. Explain two gains it might bring, two costs villagers might face, and one decision rule that would make development fairer.",
+        "model": "The factory can create jobs and attract demand for local suppliers. It could also take farm land and pollute shared water. Compare alternative sites and accept a plan only if harms are limited, affected residents are heard and remaining losses have a credible remedy.",
+        "groups": [
+          {
+            "label": "Any two gains",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Creates local jobs or new income opportunities.",
+                "marks": 1
+              },
+              {
+                "text": "Creates demand for local firms or suppliers.",
+                "marks": 1
+              },
+              {
+                "text": "May improve public infrastructure or generate public revenue that supports services.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Any two distinct costs",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Acquiring farmland or housing can disrupt livelihoods or displace residents.",
+                "marks": 1
+              },
+              {
+                "text": "Waste, air pollution or higher water demand can harm shared environmental resources.",
+                "marks": 1
+              },
+              {
+                "text": "Jobs might not reach affected households without training or fair access.",
+                "marks": 1
+              },
+              {
+                "text": "Loss of communal spaces or heavier traffic may reduce quality of life.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "One defensible decision rule",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Compare benefits and costs for each affected group; choose a less harmful option or provide credible compensation and mitigation.",
+                "marks": 1
+              },
+              {
+                "text": "Require meaningful consultation and safeguards that protect livelihoods as a condition of approval.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "7–8"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-development-case-well",
+        "topic": "econ-development-sustain",
+        "kind": "case",
+        "prompt": "A village compares income and water plans",
+        "passage": "Two villages each contain four households. In Nira the annual incomes in thousands of rupees are 20, 25, 25 and 90. In Tara they are 35, 40, 40 and 45. Tara maintains a shared treated-water system. Nira reports that several wells are falling because pumping exceeds recharge.",
+        "marks": 4,
+        "questions": [
+          {
+            "id": "econ-development-case-well-1",
+            "topic": "econ-development-average",
+            "kind": "objective",
+            "prompt": "What is the mean annual household income in Nira?",
+            "options": [
+              "₹25,000",
+              "₹40,000",
+              "₹45,000",
+              "₹90,000"
+            ],
+            "answer": 1,
+            "explanation": "Add 20, 25, 25 and 90 to obtain 160 thousand; divide by 4.",
+            "distractors": [
+              "A: 25 is a household income, not the mean.",
+              "C: The four incomes add to 160, not 180.",
+              "D: 90 is the highest income."
+            ],
+            "format": "Data interpretation",
+            "marks": 1,
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+                "printedPages": "8–10"
+              }
+            ],
+            "reviewStatus": "source-checked"
+          },
+          {
+            "id": "econ-development-case-well-2",
+            "topic": "econ-development-distribution",
+            "kind": "written",
+            "marks": 1,
+            "prompt": "What does the table reveal that comparing means alone misses?",
+            "model": "The means match, but Nira’s incomes vary much more widely than Tara’s.",
+            "groups": [
+              {
+                "label": "Use the income evidence",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Both have the same average, yet Nira has a much wider spread or concentration, as shown by the range 20–90 versus 35–45.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+                "printedPages": "8–10"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "The two sets each total ₹1,60,000, but Nira’s highest and lowest incomes are much farther apart."
+          },
+          {
+            "id": "econ-development-case-well-3",
+            "topic": "econ-development-sustain",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Use one fact from the passage to explain the water problem, then propose one way to improve sustainability.",
+            "model": "Pumping exceeds recharge, so groundwater reserves fall. Nira could adopt a community extraction limit based on measured recharge.",
+            "groups": [
+              {
+                "label": "Passage evidence and mechanism",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The passage says pumping exceeds recharge; withdrawing more than replenishment depletes groundwater.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "One workable response",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Reduce pumping or use more water-efficient irrigation to bring withdrawal closer to recharge.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Capture rainwater or restore recharge areas to raise replenishment.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+                "printedPages": "14–16"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "The passage supplies the pumping/recharge imbalance; a response requires applying the sustainability concept."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess201.pdf",
+            "printedPages": "14–16"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      }
+    ]
+  },
+  {
+    "id": "econ-sectors",
+    "title": "Sectors of the Indian Economy",
+    "discipline": "Economics",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+    "topics": [
+      {
+        "id": "econ-sectors-activities",
+        "title": "Primary, secondary and tertiary activities",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The primary sector relies directly on nature to produce or extract goods: farming, fishing and mining are examples. The secondary sector transforms materials into products, including manufacturing and construction. The tertiary sector provides services, such as transport, retail, teaching and banking.",
+        "recall": {
+          "prompt": "Classify growing cotton, weaving it into fabric and transporting the fabric.",
+          "answer": "Growing: primary; weaving: secondary; transporting: tertiary."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "19–21"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-linkages",
+        "title": "How the three sectors depend on each other",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A bakery depends on farming for grain, a mill and bakery for processing, and transport, trade and banking for covering distance and making sales possible. Services support production, and greater production creates demand for many services.",
+        "recall": {
+          "prompt": "Give an example of a tertiary service that helps a primary producer.",
+          "answer": "Transport can carry a farmer’s produce to market; alternatives include trade, storage, banking and communications."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "19–22"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-gdp",
+        "title": "Final goods, value added and GDP",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "GDP measures the value of final goods and services produced within a country over a period. Counting a product and the intermediate inputs already included in its price repeats part of the value. An equivalent approach adds the value each producer contributes after deducting inputs bought from other producers.",
+        "recall": {
+          "prompt": "A mill buys grain for ₹50 and sells flour for ₹80. How much value has the mill added?",
+          "answer": "₹30 (₹80 minus ₹50), assuming grain is its only purchased input."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "21–23"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-gva",
+        "title": "Reading sector shares in a GVA chart",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The textbook uses Gross Value Added (GVA) to compare the contribution of each sector to production. A GVA share chart and a workforce-share chart measure different things. A sector with a high share of output does not necessarily employ the most people. Read the chart labels before comparing shares.",
+        "recall": {
+          "prompt": "A sector produces 18% of GVA but accounts for 42% of jobs. Does the larger number mean the sector produces more than 18%?",
+          "answer": "No. 42% is the employment share; 18% is the output share. The percentages measure different totals."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "23–26"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-structural",
+        "title": "How sectoral importance changes",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In the broad pattern discussed in NCERT, primary activities initially dominate many economies. Manufacturing can gain importance as methods and demand change. Later, services often become the largest contributor to output. The pattern describes a tendency, not an inevitable path for every place.",
+        "recall": {
+          "prompt": "Which sector includes trade, communication and banking?",
+          "answer": "Tertiary sector."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "22–24"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-services",
+        "title": "Why services grow in India",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Every economy needs services such as education, health, administration and transport. Farming and industry create demand for trade and storage; higher incomes can increase spending on tourism or restaurants; information technology creates additional services. Not all service jobs are equally skilled or well paid.",
+        "recall": {
+          "prompt": "Give two different reasons why demand for services can rise.",
+          "answer": "Examples: agriculture or industry needs support services; rising incomes increase demand for leisure; information technology creates new activities; public services expand."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "24–25"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-employment",
+        "title": "Employment, output and disguised unemployment",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A sector can employ many people but account for a smaller share of output. Disguised unemployment means some workers could leave without lowering output; on a small farm, five people may be doing work that three can complete. Open unemployment is different: a person seeking work has no job.",
+        "recall": {
+          "prompt": "Six people tend land that four could farm equally well. How many are disguisedly unemployed in this example?",
+          "answer": "Two; if they leave, the same farm output can be produced by the four remaining workers."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "24–28"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-expand",
+        "title": "Creating work and improving productivity",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Irrigation, storage, roads and affordable credit can help rural producers grow, process or sell more and create employment. Schools and clinics employ trained workers while improving access to services. The chapter also uses a rural wage-employment guarantee to illustrate how public action can provide work where private opportunities are scarce.",
+        "recall": {
+          "prompt": "How could a nearby rural food-processing unit create jobs across sectors?",
+          "answer": "It employs people in processing and can also create work supplying crops, transporting products and selling them."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "26–29"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-guarantee",
+        "title": "The textbook example of a rural employment guarantee",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The textbook compares two rural wage-employment guarantees. Under the earlier MGNREGA 2005, the guarantee was 100 days per eligible rural household per financial year. The successor, VB–G RAM G Act, 2025, came into force on 1 July 2026 and provides 125 days for rural households whose adult members volunteer for unskilled manual work. Both figures are household guarantees, not separate entitlements for each adult.",
+        "recall": {
+          "prompt": "How many days of household wage-employment guarantee are associated with the old and new laws?",
+          "answer": "100 days under the earlier MGNREGA; 125 days under VB–G RAM G, per eligible rural household per financial year."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "28–29"
+          },
+          {
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259703&lang=1&reg=6",
+            "section": "Nationwide commencement and rural household guarantee"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-organisation",
+        "title": "Organised versus unorganised work",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Organised-sector establishments are registered and expected to follow rules on employment. Their workers are more likely to have regular pay, defined hours and formal benefits. Unorganised work often lacks written agreements or enforceable benefits. Workers may need protections such as payment of wages, safety and access to credit or social security.",
+        "recall": {
+          "prompt": "How can a written contract and employer-provided benefits distinguish one job from another?",
+          "answer": "They are typical signs of organised employment; casual unorganised work often offers no formal job protection or benefits."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "29–32"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-ownership",
+        "title": "Public and private ownership",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Ownership is a different classification from the nature of the work. In the public sector, government owns or controls the assets and decisions. In the private sector, individuals or firms own and run the activity. A government bus service and a privately operated bus service are both tertiary activities.",
+        "recall": {
+          "prompt": "Why can a government hospital and a private hospital both be tertiary?",
+          "answer": "Both provide healthcare services; ownership is public or private, but the activity is tertiary in both."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "32–34"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-public-role",
+        "title": "Why the public sector matters",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Governments provide or support services that people need, even where user fees do not cover costs or where everyone should have access. Examples include public infrastructure and affordable basic healthcare, education, or food distribution. Private firms also provide services, but normally need a financially viable way to operate.",
+        "recall": {
+          "prompt": "Why might the government provide a road in a low-income rural area?",
+          "answer": "It can improve access and development even if travellers cannot pay enough to make private provision profitable."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "33–35"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+        "reviewStatus": "source-checked"
+      }
+    ],
+    "items": [
+      {
+        "id": "econ-sectors-mc-match",
+        "topic": "econ-sectors-activities",
+        "kind": "objective",
+        "prompt": "Match A growing tea, B turning tea leaves into packaged tea, and C selling the packets. Which is correct?",
+        "options": [
+          "A tertiary, B primary, C secondary",
+          "A primary, B tertiary, C secondary",
+          "A primary, B secondary, C tertiary",
+          "A secondary, B primary, C tertiary"
+        ],
+        "answer": 2,
+        "explanation": "Cultivation uses natural resources, processing changes the product, and retail is a service.",
+        "distractors": [
+          "A: Growing is primary, not tertiary.",
+          "B: Processing is secondary, not tertiary.",
+          "D: Growing and processing have been swapped."
+        ],
+        "format": "Matching",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "19–21"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-mc-gdp",
+        "topic": "econ-sectors-gdp",
+        "kind": "objective",
+        "prompt": "A farmer sells peanuts for ₹40 to a processor, who sells the finished snack to a household for ₹95. How much final output value should be counted?",
+        "options": [
+          "₹40",
+          "₹55",
+          "₹95",
+          "₹135"
+        ],
+        "answer": 2,
+        "explanation": "₹95 is the final purchase value. Alternatively add the farmer’s ₹40 and processor’s ₹55 of value added, assuming no other inputs.",
+        "distractors": [
+          "A: That counts the intermediate product only.",
+          "B: That is the processor’s contribution only.",
+          "D: Adding both sale values double-counts the peanuts."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "21–23"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-mc-reason",
+        "topic": "econ-sectors-services",
+        "kind": "objective",
+        "prompt": "Assertion: Expansion of manufacturing can increase the demand for tertiary activities. Reason: Manufacturers and customers need services such as transport and trade. Choose the best relation.",
+        "options": [
+          "Both are true, and the reason explains the assertion.",
+          "Both are true, but the reason does not explain the assertion.",
+          "The assertion is true, but the reason is false.",
+          "The assertion is false, but the reason is true."
+        ],
+        "answer": 0,
+        "explanation": "Growth in production gives transporters and traders more goods to carry and sell.",
+        "distractors": [
+          "B: The services named are the mechanism.",
+          "C: The reason is true.",
+          "D: The assertion is true."
+        ],
+        "format": "Assertion–reason",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "24–25"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-mc-ownership",
+        "topic": "econ-sectors-ownership",
+        "kind": "objective",
+        "prompt": "Which pair differs in ownership but belongs to the same activity sector?",
+        "options": [
+          "Government school and private school",
+          "Government school and privately owned sugar factory",
+          "Private farm and private shop",
+          "Government road office and government office"
+        ],
+        "answer": 0,
+        "explanation": "Both schools provide education, a service, while one is publicly owned and the other is private.",
+        "distractors": [
+          "B: A factory manufactures goods.",
+          "C: Both are private and the activities differ.",
+          "D: Both are public."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "32–34"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-mc-gva",
+        "topic": "econ-sectors-gva",
+        "kind": "objective",
+        "prompt": "In a model economy, agriculture has 15% of GVA and 45% of employment. Which conclusion is best supported?",
+        "options": [
+          "Agriculture has a larger share of jobs than of GVA.",
+          "Each farm worker contributes 45% of GVA.",
+          "Agriculture’s workforce must be shrinking.",
+          "The other sectors together make up only 55% of GVA."
+        ],
+        "answer": 0,
+        "explanation": "45% is greater than 15%; no time trend or individual contribution can be inferred.",
+        "distractors": [
+          "B: 45% is the whole sector employment share.",
+          "C: Only one period is shown.",
+          "D: Remaining GVA is 85%; 55% is the remaining employment share."
+        ],
+        "format": "Data interpretation",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "23–26"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-mc-organisation",
+        "topic": "econ-sectors-organisation",
+        "kind": "objective",
+        "prompt": "Which observation is the best sign that one job offers formal, organised-sector protections?",
+        "options": [
+          "The employee works with machinery.",
+          "The job is in a city.",
+          "The job uses a smartphone.",
+          "The worker has an appointment letter, fixed working hours and formal leave benefits."
+        ],
+        "answer": 3,
+        "explanation": "Employment terms and benefits are better evidence than location, tools or the nature of the activity.",
+        "distractors": [
+          "A: Industry can contain casual as well as organised work.",
+          "B: Both kinds of work are found in cities.",
+          "C: Phone use says nothing about employment status."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "29–32"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-mc-labour",
+        "topic": "econ-sectors-employment",
+        "kind": "objective",
+        "prompt": "A training centre reports that fewer workers remain on a family farm after training, but farm output is unchanged. What is the strongest inference?",
+        "options": [
+          "The farm had some workers whose departure did not affect output.",
+          "The farm switched to services.",
+          "Nobody worked on the farm before training.",
+          "All labour on the farm was unproductive."
+        ],
+        "answer": 0,
+        "explanation": "An unchanged output after a reduction in labour is evidence of disguised unemployment in this scenario.",
+        "distractors": [
+          "B: Agriculture remains primary.",
+          "C: Workers did work there.",
+          "D: The remaining workers still produce output."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "24–28"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-wr-gdp",
+        "topic": "econ-sectors-gdp",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Explain why sugar sold to a sweet shop should not be added to the full price of sweets the shop sells. Give an alternative way to calculate their combined contribution.",
+        "model": "The sweets’ final price already includes the sugar, so counting the sugar again would double-count it. Alternatively, add value added at each stage after deducting the intermediate inputs each business purchased.",
+        "groups": [
+          {
+            "label": "Avoid double counting",
+            "cap": 1,
+            "points": [
+              {
+                "text": "The sugar is an intermediate input whose value is already included in the final price of sweets.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Alternative",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Add value added at each production stage, subtracting the cost of purchased intermediate inputs from that stage’s output.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "21–23"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-wr-services",
+        "topic": "econ-sectors-services",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Explain any three reasons that can account for the rise of services in India.",
+        "model": "Growing agriculture and industry need more communication, freight and storage. Higher incomes increase demand for activities such as tourism. Advances in information technology also create new opportunities such as IT support.",
+        "groups": [
+          {
+            "label": "Any three reasons, with mechanisms",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Growth in production creates demand for trade, storage, transport or related support services.",
+                "marks": 1
+              },
+              {
+                "text": "Rising incomes increase consumer spending on services such as recreation, tourism or eating out.",
+                "marks": 1
+              },
+              {
+                "text": "New communication and information technologies enable new services or create new markets.",
+                "marks": 1
+              },
+              {
+                "text": "Public provision or expansion of essential services such as education, health or administration raises their contribution.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "24–25"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-wr-employment",
+        "topic": "econ-sectors-expand",
+        "kind": "written",
+        "marks": 5,
+        "prompt": "A village has seasonal underemployment in farming. Explain why that problem can be hard to see, propose three measures to create work, and explain why one of them could improve productivity as well as employment.",
+        "model": "Everyone may appear to work even though some workers add no output during slack periods. The village could expand irrigation, build a storage and processing facility, and increase public health or school services. Irrigation can create jobs and allow another crop using the same land.",
+        "groups": [
+          {
+            "label": "Why hidden",
+            "cap": 1,
+            "points": [
+              {
+                "text": "People appear to be employed even though some workers can leave without reducing output, or have too little productive work for part of the year.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Any three job-creating measures",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Expand irrigation or water conservation to enable more cultivation.",
+                "marks": 1
+              },
+              {
+                "text": "Develop local crop processing, cold storage or other rural enterprises that need workers.",
+                "marks": 1
+              },
+              {
+                "text": "Improve access to markets or expand transport/trade jobs through roads and market facilities.",
+                "marks": 1
+              },
+              {
+                "text": "Provide credit paired with enterprise or skills support to help households start viable activities.",
+                "marks": 1
+              },
+              {
+                "text": "Expand staffing in schools, clinics or other public services.",
+                "marks": 1
+              },
+              {
+                "text": "Create rural public works or a wage-employment programme during slack periods.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Distinct productivity mechanism",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Explain how one proposed measure raises output or reduces losses per resource, e.g. irrigation makes a second crop possible, storage reduces spoilage or roads reduce travel time.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "26–29"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-sectors-case-chain",
+        "topic": "econ-sectors-linkages",
+        "kind": "case",
+        "prompt": "Put the pieces of a local economy together",
+        "passage": "A village’s eight family workers grow tomatoes. The same harvest could be produced by five of them. A registered factory buys the tomatoes and processes them. The factory pays staff on a regular schedule and provides written contracts. A privately owned trucking firm delivers the finished products to shops.",
+        "marks": 4,
+        "questions": [
+          {
+            "id": "econ-sectors-case-chain-1",
+            "topic": "econ-sectors-activities",
+            "kind": "objective",
+            "prompt": "Which activity in the passage is tertiary?",
+            "options": [
+              "Growing tomatoes",
+              "Making processed food",
+              "Delivering finished products",
+              "Harvesting tomatoes"
+            ],
+            "answer": 2,
+            "explanation": "Trucking delivers goods without making or growing them; it is a service.",
+            "distractors": [
+              "A: Growing is primary.",
+              "B: Processing is secondary.",
+              "D: Harvesting is part of farming."
+            ],
+            "format": "MCQ",
+            "marks": 1,
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+                "printedPages": "19–21"
+              }
+            ],
+            "reviewStatus": "source-checked"
+          },
+          {
+            "id": "econ-sectors-case-chain-2",
+            "topic": "econ-sectors-employment",
+            "kind": "written",
+            "marks": 1,
+            "prompt": "Identify how many workers are disguisedly unemployed and justify your answer using the passage.",
+            "model": "Three: eight minus five, because five workers can produce the same harvest.",
+            "groups": [
+              {
+                "label": "Number and evidence",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Three workers could leave without output falling, because the passage says five can produce the harvest.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+                "printedPages": "24–28"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "The passage compares eight workers actually present with five necessary for the same harvest."
+          },
+          {
+            "id": "econ-sectors-case-chain-3",
+            "topic": "econ-sectors-organisation",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "State one detail supporting the conclusion that the factory is organised. Then explain whether the trucking firm’s private ownership is enough to decide that it is unorganised.",
+            "model": "The factory is registered and gives written contracts. Private ownership tells us who owns the trucking firm, not whether it is registered or gives its workers formal protections.",
+            "groups": [
+              {
+                "label": "Any one evidence detail",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The factory is registered.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "It provides written contracts.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Its regular pay schedule indicates formal work arrangements in this example.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Separate classifications",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "No: ownership alone cannot classify the firm as organised or unorganised; its registration and employment arrangements matter.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+                "printedPages": "29–32"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "Registration and written contracts support the classification in the passage. The ownership-versus-employment distinction comes from the chapter."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess202.pdf",
+            "printedPages": "19–22"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      }
+    ]
+  },
+  {
+    "id": "econ-money",
+    "title": "Money and Credit",
+    "discipline": "Economics",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+    "topics": [
+      {
+        "id": "econ-money-barter",
+        "title": "Barter and double coincidence of wants",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In barter, each trader must want what the other offers at the same time. A tailor who wants vegetables must find a vegetable seller who wants tailoring. Money separates the two transactions: the tailor can earn money from one customer and spend it at a different shop.",
+        "recall": {
+          "prompt": "What problem does money solve in this example?",
+          "answer": "The tailor and the vegetable seller do not need to want each other’s goods or services at the same time."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "39–40"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-currency",
+        "title": "Currency as a modern form of money",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Modern currency includes notes and coins. It need not contain valuable metal equal to its face value. In India the government authorises the currency system, and the Reserve Bank of India issues most currency notes on behalf of the central government. The currency is accepted as a medium of exchange.",
+        "recall": {
+          "prompt": "Why is an authorised note accepted even when the paper itself is not valuable?",
+          "answer": "Its value as money comes from authorised currency and acceptance in payment, not the value of its material."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "40–41"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-deposits",
+        "title": "Demand deposits and cheques",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "An amount held in a bank account and available on demand is called a demand deposit. It can be withdrawn or used to settle payments without exchanging notes. A cheque is an instruction from an account holder to the bank to pay a specified amount from the account.",
+        "recall": {
+          "prompt": "Why can demand deposits function as money?",
+          "answer": "They are available on demand and can be used for payments, for example through cheques or electronic transfers."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "40–42"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-banking",
+        "title": "How banks connect savers and borrowers",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Banks accept deposits, keep a portion available for withdrawals and lend part of the deposited funds. They generally charge more interest on loans than they pay on deposits. The difference between these rates supports bank operations, though it is not the same as net profit.",
+        "recall": {
+          "prompt": "Why do banks keep some funds available instead of lending everything?",
+          "answer": "Depositors may need to withdraw money, so banks keep funds available to meet withdrawal demand."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "42–43"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-productive",
+        "title": "When credit helps a borrower",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Credit is an agreement to provide money, goods or services now on terms that specify repayment later. A loan can finance seed, stock or equipment and raise income when returns exceed the cost of repaying it. The benefit depends on how the money is used and whether expected earnings arrive.",
+        "recall": {
+          "prompt": "When can a loan for new equipment raise a producer’s income?",
+          "answer": "If the equipment raises earnings or lowers costs enough to cover repayment costs, and cash arrives when payments are due."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "43–45"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-debt",
+        "title": "When borrowing becomes a debt trap",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Credit can worsen a setback when earnings fall but repayments remain due. A failed crop plus high interest may force a borrower to take new loans or sell assets, making the next season harder. Credit itself is neither automatically helpful nor automatically harmful.",
+        "recall": {
+          "prompt": "Why might two borrowers taking the same loan have different outcomes?",
+          "answer": "Their earnings, costs and risks may differ; an adequate return can cover repayment for one while loss or high debt costs hurt the other."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "43–45"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-terms",
+        "title": "Terms of credit and collateral",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Compare the interest, time and method of repayment, required documents and any collateral. Collateral is an asset pledged to secure repayment, such as land or a vehicle. A lender can enforce the claim on the asset under the relevant terms and rules if the borrower fails to repay.",
+        "recall": {
+          "prompt": "Which of these is collateral: a vehicle pledged for repayment or a monthly interest payment?",
+          "answer": "The pledged vehicle. Interest is a payment for borrowing, not security for the loan."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "44–47"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-formal",
+        "title": "Formal and informal sources of credit",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Banks and cooperative societies are formal sources. NCERT explains the RBI’s supervisory role for banks. Moneylenders, traders, employers and relatives are informal sources and are not supervised in the same way; terms vary widely. Access to affordable formal credit can reduce dependence on costly or restrictive loans.",
+        "recall": {
+          "prompt": "Name one formal and one informal source of credit.",
+          "answer": "Formal: bank or cooperative. Informal: moneylender, trader, employer, friend or relative."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "47–49"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-access",
+        "title": "Who can get affordable credit?",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Small borrowers may lack security, documents, nearby branches or a reliable income record. A trader can lend quickly but might require the borrower to sell produce only to them at an unfavourable price. More formal credit helps only if people with fewer resources can actually access it on fair terms.",
+        "recall": {
+          "prompt": "Why is it useful to compare a trader’s selling condition as well as the loan’s interest rate?",
+          "answer": "A requirement to sell produce cheaply can make the loan costly even when its stated interest rate looks low."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "48–50"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-shg",
+        "title": "Self-help groups and financial inclusion",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Members of a self-help group pool regular savings and make small loans from the group fund. Decisions and repayment records are shared. A group with a good record can seek a bank loan, helping members who lack individual collateral. Such groups can also increase women’s participation in financial decisions.",
+        "recall": {
+          "prompt": "How can a savings group help someone without collateral get credit?",
+          "answer": "Group savings, repayment records and shared responsibility support internal loans and can help the group qualify for a bank loan."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "50–52"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+        "reviewStatus": "source-checked"
+      }
+    ],
+    "items": [
+      {
+        "id": "econ-money-mc-exchange",
+        "topic": "econ-money-barter",
+        "kind": "objective",
+        "prompt": "A cook sells bread for money and then buys vegetables from a seller who does not want bread. Which function is shown?",
+        "options": [
+          "Money as a medium of exchange",
+          "Collateral for a bank loan",
+          "Barter with a double coincidence of wants",
+          "Division of jobs into sectors"
+        ],
+        "answer": 0,
+        "explanation": "Money lets the seller accept payment without receiving bread in exchange.",
+        "distractors": [
+          "B: No asset is pledged.",
+          "C: Barter would require the vegetable seller to want what the cook offers.",
+          "D: Job classification does not explain how the transaction works."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "39–40"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-mc-deposit",
+        "topic": "econ-money-deposits",
+        "kind": "objective",
+        "prompt": "Which statement best explains why a demand deposit is a form of money?",
+        "options": [
+          "The bank never lends against deposits.",
+          "It must be converted to gold before it can be used.",
+          "It can be withdrawn on request or used to pay someone.",
+          "It is an asset pledged against every loan."
+        ],
+        "answer": 2,
+        "explanation": "Its availability for withdrawal or transfer lets it perform a payment function.",
+        "distractors": [
+          "A: Banks do make loans.",
+          "B: Gold conversion is not necessary.",
+          "D: A deposit is not inherently collateral."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "40–42"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-mc-bank",
+        "topic": "econ-money-banking",
+        "kind": "objective",
+        "prompt": "Choose the correct pair of statements. I. Banks keep some funds ready for withdrawals. II. Banks generally pay a higher rate on deposits than they charge on loans. III. Loans help move funds from savers to borrowers.",
+        "options": [
+          "I and II",
+          "II and III",
+          "I and III",
+          "I, II and III"
+        ],
+        "answer": 2,
+        "explanation": "I and III describe basic bank intermediation. II reverses the usual relationship described in NCERT.",
+        "distractors": [
+          "A: II has the rate relationship backwards.",
+          "B: II is false and this option leaves out I.",
+          "D: II is false."
+        ],
+        "format": "Statement combination",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "42–43"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-mc-collateral",
+        "topic": "econ-money-terms",
+        "kind": "objective",
+        "prompt": "Which option is collateral?",
+        "options": [
+          "A scooter pledged as security for a loan",
+          "The amount first borrowed",
+          "The date when a loan is due",
+          "A receipt for an interest payment"
+        ],
+        "answer": 0,
+        "explanation": "The pledged asset serves as security against failure to repay.",
+        "distractors": [
+          "B: The amount borrowed is the principal.",
+          "C: This is the due date, a repayment term.",
+          "D: A receipt records a payment, not an asset pledged as security."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "44–47"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-mc-source",
+        "topic": "econ-money-formal",
+        "kind": "objective",
+        "prompt": "Which pair consists entirely of formal providers of credit?",
+        "options": [
+          "Moneylender and shopkeeper",
+          "Bank and cooperative society",
+          "Employer and relative",
+          "Bank and moneylender"
+        ],
+        "answer": 1,
+        "explanation": "Banks and cooperative societies are formal sources in the textbook classification.",
+        "distractors": [
+          "A: Both are informal examples.",
+          "C: Both are informal examples.",
+          "D: A moneylender is informal."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "47–49"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-mc-debt",
+        "topic": "econ-money-debt",
+        "kind": "objective",
+        "prompt": "A loan has a lower interest rate than alternatives, but forces the borrower to sell crops to the lender below market price. What should the borrower compare?",
+        "options": [
+          "Only the stated interest rate",
+          "Only how quickly the lender hands over cash",
+          "Interest, conditions and the expected value lost from the required sale",
+          "Only whether their neighbour uses the lender"
+        ],
+        "answer": 2,
+        "explanation": "Sale restrictions can add to the effective burden; compare the whole package.",
+        "distractors": [
+          "A: A low rate omits the effect of the purchase condition.",
+          "B: Speed alone does not measure cost.",
+          "D: Another person’s decision does not establish the loan cost."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "43–45"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-mc-shg",
+        "topic": "econ-money-shg",
+        "kind": "objective",
+        "prompt": "What usually gives a self-help group a stronger basis to approach a bank?",
+        "options": [
+          "Buying imported products",
+          "Keeping regular savings and sound group repayment records",
+          "Each member pledging the same piece of land",
+          "Avoiding repayment until membership grows"
+        ],
+        "answer": 1,
+        "explanation": "Collective saving and demonstrated repayment create a record the bank can consider.",
+        "distractors": [
+          "A: Imports do not establish creditworthiness.",
+          "C: The arrangement can help members without individual collateral.",
+          "D: Non-repayment weakens the record."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "50–52"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-wr-bank",
+        "topic": "econ-money-banking",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Explain one way deposits help a customer make payments and one way deposits help banks supply credit.",
+        "model": "Customers can transfer money from demand deposits to settle a payment, for example by cheque. Banks can lend a share of deposited funds to borrowers while retaining enough for withdrawals.",
+        "groups": [
+          {
+            "label": "Payments",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Demand deposits may be withdrawn on request or used for payment through cheque or transfer.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Lending",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Banks keep some funds available and lend part of the remaining deposited funds to borrowers.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "42–43"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-wr-formal",
+        "topic": "econ-money-access",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Give two reasons affordable formal credit can help small producers and one reason they may still struggle to obtain it.",
+        "model": "Lower interest leaves more earnings for the producer and manageable credit allows investment in equipment or stock. A producer might still be excluded because they cannot meet the bank’s collateral or documentation requirements.",
+        "groups": [
+          {
+            "label": "Two distinct benefits",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Lower cost or manageable repayment can reduce vulnerability to repeated borrowing and preserve earnings.",
+                "marks": 1
+              },
+              {
+                "text": "Credit can finance useful inputs, stock or equipment that increase output or income.",
+                "marks": 1
+              },
+              {
+                "text": "A fair formal loan can avoid restrictive sale conditions or give clearer and more predictable repayment terms.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "One barrier",
+            "cap": 1,
+            "points": [
+              {
+                "text": "The borrower may lack acceptable collateral.",
+                "marks": 1
+              },
+              {
+                "text": "The borrower may lack required documentation or an income record.",
+                "marks": 1
+              },
+              {
+                "text": "A distant branch or limited access can prevent application.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "48–50"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-wr-outcomes",
+        "topic": "econ-money-productive",
+        "kind": "written",
+        "marks": 5,
+        "prompt": "Two farmers borrow similar sums for seed. One repays and expands, but the other has to borrow again. Explain two ways the first loan can support development, two causes of the second outcome, and one change that could reduce the risk.",
+        "model": "Credit can let the first farmer plant on time and earn enough from a good harvest to buy a tool for the next crop. For the other farmer, a poor harvest and a high interest bill create a repayment gap, pushing them into a new loan. Affordable terms with repayment timed to harvest and an emergency buffer can reduce this risk.",
+        "groups": [
+          {
+            "label": "Two gains through credit",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Finances timely inputs or equipment the borrower could not otherwise buy.",
+                "marks": 1
+              },
+              {
+                "text": "If sales exceed costs and repayments, cash remains to improve a livelihood or reinvest.",
+                "marks": 1
+              },
+              {
+                "text": "Earlier purchase or processing can reduce costs, avoid losses or raise sale value with a clear explanation.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Two reasons for repeated borrowing",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Crop failure, falling sale prices or another revenue shock reduces ability to pay.",
+                "marks": 1
+              },
+              {
+                "text": "High interest or a short repayment schedule leaves too little cash.",
+                "marks": 1
+              },
+              {
+                "text": "Restrictive lender conditions such as forced low-price sale reduce proceeds.",
+                "marks": 1
+              },
+              {
+                "text": "A household emergency or lack of reserves diverts cash needed for repayment.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "One risk-reducing measure",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Seek lower-cost formal or group credit with repayment timed to earnings.",
+                "marks": 1
+              },
+              {
+                "text": "Build a buffer, use a relevant risk protection option or diversify earnings.",
+                "marks": 1
+              },
+              {
+                "text": "Choose a loan amount and use that match realistic ability to repay.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "43–45"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-money-case-seed",
+        "topic": "econ-money-terms",
+        "kind": "case",
+        "prompt": "Compare two loan offers before planting",
+        "passage": "Kavya needs ₹10,000 for planting. A cooperative charges ₹600 in interest and requires payment after harvest along with an application and a pledged asset. A trader charges ₹300 and does not require an asset, but Kavya must sell the harvest to the trader for ₹2,000 less than the expected market price. Neither figure includes other costs.",
+        "marks": 4,
+        "questions": [
+          {
+            "id": "econ-money-case-seed-1",
+            "topic": "econ-money-terms",
+            "kind": "objective",
+            "prompt": "What is the trader loan’s total estimated burden beyond principal under these assumptions?",
+            "options": [
+              "₹300",
+              "₹600",
+              "₹2,000",
+              "₹2,300"
+            ],
+            "answer": 3,
+            "explanation": "Add ₹300 in interest to ₹2,000 in revenue forgone.",
+            "distractors": [
+              "A: This leaves out the required discount.",
+              "B: That is the cooperative’s interest.",
+              "C: This leaves out interest."
+            ],
+            "format": "Data interpretation",
+            "marks": 1,
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+                "printedPages": "44–47"
+              }
+            ],
+            "reviewStatus": "source-checked"
+          },
+          {
+            "id": "econ-money-case-seed-2",
+            "topic": "econ-money-formal",
+            "kind": "written",
+            "marks": 1,
+            "prompt": "Which source is formal, and what type of lender is it?",
+            "model": "The cooperative is formal. A cooperative society is an institutional source of credit.",
+            "groups": [
+              {
+                "label": "Classification",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The cooperative is the formal credit source.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+                "printedPages": "47–49"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "The passage names the cooperative; the chapter lists cooperative societies among formal lenders."
+          },
+          {
+            "id": "econ-money-case-seed-3",
+            "topic": "econ-money-access",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Why can the cheaper cooperative option still be inaccessible? Explain two obstacles supported by this passage.",
+            "model": "Kavya might lack an asset she can pledge, and she might not be able to complete the necessary application or supply documents.",
+            "groups": [
+              {
+                "label": "Evidence: pledged asset",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The cooperative requires an asset as collateral; Kavya might not have an acceptable one.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Evidence: application",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The cooperative requires an application; completing paperwork or supplying required information could be a barrier.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+                "printedPages": "48–50"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "The passage names both an application and a pledged asset; the candidate explains why either condition may be difficult."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess203.pdf",
+            "printedPages": "44–47"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      }
+    ]
+  },
+  {
+    "id": "econ-global",
+    "title": "Globalisation and the Indian Economy",
+    "discipline": "Economics",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+    "topics": [
+      {
+        "id": "econ-global-definition",
+        "title": "What is globalisation?",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Globalisation is the increasing integration of economies across national borders. Trade links buyers and sellers, investment connects firms and places, and technology and services can move across borders. A business can sell to foreign customers even if its staff stay local. Movement of people can be more restricted than movement of goods or capital.",
+        "recall": {
+          "prompt": "Name two flows that show economies becoming more closely connected.",
+          "answer": "Examples include trade in goods or services, foreign investment, and transfer of technology or knowledge across countries."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "61–62"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-network",
+        "title": "Cross-border links through multinational companies",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A multinational company owns or controls production in more than one country. Its decisions connect workers, suppliers and markets across places. It might buy components in one country, assemble a product in another and sell the finished goods in several more. Here, learn why this illustrates integration; detailed production arrangements are project material.",
+        "recall": {
+          "prompt": "Why is an overseas shop selling one imported product not necessarily a multinational company?",
+          "answer": "Being a multinational company requires owning or controlling production in more than one country; selling imports alone does not show that."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "61–62"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-transport",
+        "title": "Enabling factor: transport",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Faster and cheaper shipping, as well as standard containers that move between ships, trains and trucks, make international trade easier. Lower costs let firms use suppliers farther away without making every product prohibitively expensive to ship.",
+        "recall": {
+          "prompt": "Why do standard freight containers help to connect markets?",
+          "answer": "They make it easier and less costly to transfer goods between modes of transport and ship them over long distances."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "62–63"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-ict",
+        "title": "Enabling factor: communication and information technology",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Phones, networks and computers let firms share orders, files and feedback across countries quickly. Services such as design or IT support can sometimes be delivered digitally without a person or a physical product crossing a border.",
+        "recall": {
+          "prompt": "What kind of service can be traded internationally without shipping a physical product?",
+          "answer": "A digital service such as software support, online design, remote customer support or data processing."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "62–64"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-policy",
+        "title": "Enabling factor: liberalisation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A trade barrier, such as a tax on imports, can affect the quantity or cost of goods entering a country. Liberalisation reduces restrictions on activities like trade or foreign investment, allowing goods and firms to enter markets more readily. The textbook describes major Indian reforms beginning in 1991. Removing some barriers does not mean removing all regulation.",
+        "recall": {
+          "prompt": "How can reducing an import tariff make an economy more connected to others?",
+          "answer": "It can lower the cost of imports, making cross-border purchases and competition easier."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "64–65"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-production",
+        "title": "Project: production across countries",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Trace a product from materials and design through manufacturing, transport and sale. A multinational may operate an overseas facility, work with a local firm, take over an existing producer or buy from an independent supplier. Identify which location handles each stage and why location matters.",
+        "recall": {
+          "prompt": "What evidence could distinguish an overseas subsidiary from an independent supplier?",
+          "answer": "Find whether the lead firm owns or controls the overseas operation, rather than merely placing orders with it."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "56–59"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-toys",
+        "title": "Project: Chinese toys and market integration",
+        "scope": [
+          "project"
+        ],
+        "lesson": "The textbook’s toy example shows how imported goods can increase consumers’ variety and price choices while intensifying competition for some local producers. In a project, distinguish a consumer benefit from a producer or employment cost; do not assume every firm or family has the same experience.",
+        "recall": {
+          "prompt": "How can the same imported toy create a benefit and a challenge?",
+          "answer": "Buyers may get more variety or a lower price, while local producers may lose sales or face pressure to adapt."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "59–61"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-wto",
+        "title": "Project: the World Trade Organization",
+        "scope": [
+          "project"
+        ],
+        "lesson": "The WTO provides a forum for trade agreements, trade rules and disputes among members. Governments may disagree over whether trade is fair when some producers benefit from support that others cannot match. Separate WTO rules from the national policies negotiated or applied under them.",
+        "recall": {
+          "prompt": "What is one job of the WTO and one issue students could debate?",
+          "answer": "It provides a framework for trade rules or dispute resolution; a debate could compare how subsidies or trade barriers affect producers in different countries."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "65–66"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-impact",
+        "title": "Project background: unequal impacts",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Cross-border business can create markets, investment and jobs and offer buyers more choice. It can also put pressure on smaller producers and workers with weak bargaining power. In project work, compare which people benefit or face costs and support each claim with evidence rather than a general judgement.",
+        "recall": {
+          "prompt": "Why can an increase in investment help some workers but not others?",
+          "answer": "New work can be created, but jobs may reach only some workers or may have insecure terms; effects vary by sector, skill and protection."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "66–69"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-fair",
+        "title": "Project: fair globalisation",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Fair globalisation means more people can benefit and risks are not pushed entirely onto those with the least bargaining power. Governments can enforce labour rights, help smaller producers prepare for competition, and work with other countries on fairer rules. Use one concrete example rather than a blanket claim.",
+        "recall": {
+          "prompt": "Give one possible action that makes globalisation fairer and explain who benefits.",
+          "answer": "Enforcing labour protections helps workers; alternatives include training or fair credit for small firms, or negotiating fairer trade terms."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "70–71"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-g20",
+        "title": "Project extension: G20 cooperation",
+        "scope": [
+          "project"
+        ],
+        "lesson": "The G20 is a forum for international economic cooperation, distinct from the WTO. During India’s 2023 presidency, leaders met in New Delhi and welcomed the African Union as a permanent member. Use the official leaders’ declaration for an example of how economic cooperation can include more voices.",
+        "recall": {
+          "prompt": "How is G20 different from the WTO?",
+          "answer": "The G20 coordinates discussion on broad economic issues; the WTO handles international trade rules and related disputes."
+        },
+        "sources": [
+          {
+            "url": "https://www.mea.gov.in/Images/CPV/G20-New-Delhi-Leaders-Declaration.pdf",
+            "section": "New Delhi Leaders’ Declaration"
+          },
+          {
+            "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+            "section": "Economics learning outcomes"
+          }
+        ],
+        "source": "https://www.mea.gov.in/Images/CPV/G20-New-Delhi-Leaders-Declaration.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-project-plan",
+        "title": "Interdisciplinary project: connect production, history and transport",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Research question: How did improved transport and changing trade relationships shape the journey of one product to Indian consumers? Pick a product; make a timeline using the History chapter; draw a transport route using Lifelines; show production stages and a current trade question; compare at least two perspectives; add citations and a short conclusion. Check your school’s brief before choosing a final format.",
+        "recall": {
+          "prompt": "What should a project include to show it is interdisciplinary?",
+          "answer": "A historical change or timeline, a route or transport explanation, and an economic link explaining production or trade."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "56–71"
+          },
+          {
+            "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+            "section": "Annexure III: Project Work"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+        "reviewStatus": "source-checked"
+      }
+    ],
+    "items": [
+      {
+        "id": "econ-global-mc-definition",
+        "topic": "econ-global-definition",
+        "kind": "objective",
+        "prompt": "Which scene gives the strongest evidence of economic globalisation?",
+        "options": [
+          "A neighbourhood exchanges home-grown vegetables.",
+          "A factory adds a second shift and sells only in its city.",
+          "A local council repairs a road used solely for local traffic.",
+          "A firm in India designs components for a factory abroad using shared online files."
+        ],
+        "answer": 3,
+        "explanation": "The design service and information cross national borders, connecting two economies.",
+        "distractors": [
+          "A: This is local exchange.",
+          "B: This does not show a cross-border connection.",
+          "C: No link beyond the country is shown."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "61–62"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-mc-company",
+        "topic": "econ-global-network",
+        "kind": "objective",
+        "prompt": "Which feature is necessary to call a producer a multinational company?",
+        "options": [
+          "It owns or controls production in multiple countries.",
+          "It charges different prices in two neighbourhoods.",
+          "It makes a product with an imported label.",
+          "It sells a large volume each month."
+        ],
+        "answer": 0,
+        "explanation": "The defining feature is production ownership or control across national borders.",
+        "distractors": [
+          "B: Different local prices do not establish that.",
+          "C: An imported label does not prove production control.",
+          "D: Sales volume is not what defines a multinational company."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "61–62"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-mc-transport",
+        "topic": "econ-global-transport",
+        "kind": "objective",
+        "prompt": "A shipping change lowers delivery cost per unit from ₹180 to ₹60. Why could that enable globalisation?",
+        "options": [
+          "It eliminates all duties.",
+          "It makes distant suppliers more economically feasible.",
+          "It forces every consumer to buy imports.",
+          "It stops firms from transferring technology."
+        ],
+        "answer": 1,
+        "explanation": "Cheaper transport can make cross-border sourcing worthwhile.",
+        "distractors": [
+          "A: A shipping cost change does not remove duties.",
+          "C: Lower costs expand options, not compel purchases.",
+          "D: Transport cost does not prevent technology transfer."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "62–63"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-mc-ict",
+        "topic": "econ-global-ict",
+        "kind": "objective",
+        "prompt": "Assertion: Better communications can expand trade in services. Reason: Some services can be delivered by sending digital work across borders. Choose the best relation.",
+        "options": [
+          "Both true; reason explains assertion.",
+          "Both true; reason does not explain assertion.",
+          "Assertion true; reason false.",
+          "Assertion false; reason true."
+        ],
+        "answer": 0,
+        "explanation": "Digital transfer makes remote delivery of many services possible.",
+        "distractors": [
+          "B: Cross-border digital delivery is the reason, not an unrelated fact.",
+          "C: The reason is true for many services.",
+          "D: The assertion is true."
+        ],
+        "format": "Assertion–reason",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "62–64"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-mc-policy",
+        "topic": "econ-global-policy",
+        "kind": "objective",
+        "prompt": "Which policy change is an example of trade liberalisation?",
+        "options": [
+          "Raise a tariff to reduce import competition.",
+          "Create a ban on all imports in a product class.",
+          "Reduce an import tariff, making market entry easier.",
+          "Increase physical inspection time but keep rules unchanged."
+        ],
+        "answer": 2,
+        "explanation": "Lowering a trade barrier can make importing easier.",
+        "distractors": [
+          "A: Raising a tariff is adding a barrier.",
+          "B: A ban increases restrictions.",
+          "D: Delay does not exemplify opening the market to trade."
+        ],
+        "format": "MCQ",
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "64–65"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-wr-what",
+        "topic": "econ-global-definition",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Define globalisation and illustrate the definition with one cross-border economic example.",
+        "model": "Globalisation is the growing connection of economies across countries. For example, an Indian company can sell design services digitally to a manufacturer abroad, linking the two markets.",
+        "groups": [
+          {
+            "label": "Definition",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Describes greater economic integration or interconnectedness across countries.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Example with link",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Illustrates international trade in goods or services, foreign investment or cross-border production, stating what crosses borders or who is connected.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "61–62"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-wr-drivers",
+        "topic": "econ-global-transport",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Explain how cheaper transport, better communications and fewer trade barriers each help to connect economies.",
+        "model": "Cheaper freight makes distant suppliers affordable. Fast communications let businesses send plans, orders or digital services across borders. Lower trade barriers reduce the cost or difficulty of buying and selling internationally.",
+        "groups": [
+          {
+            "label": "Transport",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Links reduced shipping cost or delivery time to feasible long-distance trade.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Communications",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Links faster data sharing, coordination or digital delivery to cross-border business.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Trade barriers",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Links reducing a restriction such as a tariff to easier imports, exports or market access.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "62–63"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-wr-shipment",
+        "topic": "econ-global-definition",
+        "kind": "written",
+        "marks": 5,
+        "prompt": "A bicycle producer buys parts from other countries and sells finished bicycles abroad. Explain how this illustrates globalisation (2 marks) and how three enabling factors could make it possible (3 marks).",
+        "model": "Parts cross borders to reach the manufacturer, and finished bicycles enter foreign markets. Together these flows connect suppliers, the producer and buyers. Affordable freight makes shipping worthwhile, digital communications coordinate production and demand, and fewer trade barriers reduce the cost of using foreign inputs and markets.",
+        "groups": [
+          {
+            "label": "Two distinct scenario links",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Foreign suppliers are linked to the producer through import of components.",
+                "marks": 1
+              },
+              {
+                "text": "The producer is linked to buyers overseas through export of finished bicycles.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Three enabling explanations",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Faster or cheaper transport makes shipping inputs or bicycles feasible.",
+                "marks": 1
+              },
+              {
+                "text": "Information or communication technology supports international coordination, orders or design.",
+                "marks": 1
+              },
+              {
+                "text": "Lower tariffs or other eased trade restrictions reduce cost or difficulty of moving goods across borders.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "61–62"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-global-case-design",
+        "topic": "econ-global-definition",
+        "kind": "case",
+        "prompt": "From a local workshop to foreign markets",
+        "passage": "A shoe firm buys fabric from a foreign supplier. It sends design files overseas for feedback, then sells finished shoes to customers in two other countries. Container shipping lowers the cost of moving shoes. Recently an import tariff on fabric was reduced.",
+        "marks": 4,
+        "questions": [
+          {
+            "id": "econ-global-case-design-1",
+            "topic": "econ-global-definition",
+            "kind": "objective",
+            "prompt": "Which process does this case illustrate?",
+            "options": [
+              "Barter between neighbours",
+              "Greater economic integration across countries",
+              "Disguised unemployment",
+              "Withdrawal of demand deposits"
+            ],
+            "answer": 1,
+            "explanation": "The firm links suppliers, design feedback and buyers in different economies.",
+            "distractors": [
+              "A: No direct swap takes place.",
+              "C: Nothing is said about unused labour.",
+              "D: This is about trade and communication, not bank deposits."
+            ],
+            "format": "MCQ",
+            "marks": 1,
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+                "printedPages": "61–62"
+              }
+            ],
+            "reviewStatus": "source-checked"
+          },
+          {
+            "id": "econ-global-case-design-2",
+            "topic": "econ-global-policy",
+            "kind": "written",
+            "marks": 1,
+            "prompt": "Which fact is evidence of liberalisation?",
+            "model": "The tariff on fabric was reduced.",
+            "groups": [
+              {
+                "label": "Evidence",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The import tariff on fabric was reduced, making it easier or cheaper to bring in fabric.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+                "printedPages": "64–65"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "The passage explicitly mentions a tariff reduction; the textbook’s term for removing trade barriers is liberalisation."
+          },
+          {
+            "id": "econ-global-case-design-3",
+            "topic": "econ-global-ict",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Explain one technology-related and one transport-related reason global links became practical here.",
+            "model": "Digital communications let the firm send designs abroad quickly. Container shipping reduced freight costs, making overseas sales more practical.",
+            "groups": [
+              {
+                "label": "Communication",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The firm shares design files across borders, making coordination or feedback easier.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Transport",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Container shipping reduces the cost of shipping shoes, making distant sales more viable.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              {
+                "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+                "printedPages": "62–64"
+              }
+            ],
+            "reviewStatus": "source-checked",
+            "evidence": "The design files and cheaper containers are both in the passage; explain separately how they help cross-border activity."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess204.pdf",
+            "printedPages": "61–62"
+          }
+        ],
+        "reviewStatus": "source-checked"
+      }
+    ]
+  },
+  {
+    "id": "econ-consumer",
+    "title": "Consumer Rights",
+    "discipline": "Economics",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+    "topics": [
+      {
+        "id": "econ-consumer-market",
+        "title": "Project: consumers and unfair markets",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Consumers may have less information or bargaining power than sellers. Short measure, counterfeit goods, unsafe products and misleading advertising are examples of unfair practices. A project can document a pattern without assuming every seller behaves the same way.",
+        "recall": {
+          "prompt": "Give one example of an unfair practice and how a buyer could document it.",
+          "answer": "For a short-weight pack, compare the label’s declared quantity with reliable measurement and retain a dated photo and receipt. Other valid examples include a misleading claim, unsafe product or defective goods."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+            "printedPages": "75–77"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-consumer-movement",
+        "title": "Project: the consumer movement in India",
+        "scope": [
+          "project"
+        ],
+        "lesson": "When individuals cannot challenge unfair practices alone, awareness groups can share information, give advice and press institutions to protect buyers. The 1986 consumer protection law was a landmark discussed in the textbook; a new Consumer Protection Act was enacted in 2019. Separate the movement’s history from present-day procedures.",
+        "recall": {
+          "prompt": "Why can consumer groups be more effective than a single complaint?",
+          "answer": "Groups can collect evidence across cases, raise awareness, help buyers seek remedies and press for stronger protection."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+            "printedPages": "77–79"
+          },
+          {
+            "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/16103?view_type=browse",
+            "section": "Consumer Protection Act, 2019"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-consumer-rights",
+        "title": "Project: safety, information, choice and voice",
+        "scope": [
+          "project"
+        ],
+        "lesson": "A buyer should be protected from hazardous goods and services, receive accurate details, and be able to choose among alternatives where available. Consumers also need a chance to be heard, seek redress when wronged, and learn how to act on their rights. One case may engage more than one right.",
+        "recall": {
+          "prompt": "Which right is implicated when a product hides an important safety warning?",
+          "answer": "Both safety and information can be implicated: the buyer faces a potential hazard and lacks information needed to choose or use the product safely."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+            "printedPages": "78–85"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-consumer-labels",
+        "title": "Project: reading labels and marks",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Look for the packaged product’s quantity, price, dates and safety or ingredient details where applicable. Quality marks have specific meanings and do not replace checking the product: an ISI mark is associated with relevant BIS standards, AGMARK with grades for certain agricultural products, and hallmarking with precious-metal purity.",
+        "recall": {
+          "prompt": "What is the difference between reading a declared quantity and checking a standard mark?",
+          "answer": "Quantity tells how much product is claimed; a standard mark relates to conformity or grading within its particular certification scheme."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+            "printedPages": "80–85"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-consumer-redress",
+        "title": "Project: proof and redress",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Keep invoices, relevant correspondence and a short timeline. Explain the problem clearly and state what would resolve it. A school project can describe how a seller’s complaint channel and statutory consumer commissions play different roles; use India Code or the Department of Consumer Affairs for current official procedures.",
+        "recall": {
+          "prompt": "What should a well-organised complaint record include?",
+          "answer": "Evidence of the transaction, a dated account of what went wrong, communications and a clearly stated remedy sought."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+            "printedPages": "82–85"
+          },
+          {
+            "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/16103?view_type=browse",
+            "section": "Consumer Protection Act, 2019"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-consumer-consumer-project",
+        "title": "Consumer rights project checklist",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Suggested question: How clearly do two stores or product labels inform buyers about price, quantity and return terms? Use a small anonymised sample, choose three common criteria, record dated observations, identify which rights are relevant, propose two improvements and cite sources. Checklist: question, method, table or photos without personal details, findings, limits, next steps, bibliography.",
+        "recall": {
+          "prompt": "Why include your sample size and collection method?",
+          "answer": "Readers can judge whether your evidence supports the conclusion and avoid treating a small project as representative of all sellers."
+        },
+        "sources": [
+          {
+            "url": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+            "printedPages": "74–89"
+          },
+          {
+            "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+            "section": "Annexure III: Project Work"
+          }
+        ],
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess205.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-consumer-social-project",
+        "title": "Alternative project: social issues",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Choose one local issue, such as barriers to safe travel to school. Ask where and when the problem occurs and who is affected. Gather observations or voluntary anonymous responses, compare patterns, propose one realistic action, and describe a limitation. Checklist: question, ethical method, evidence table, findings, recommendation and citations.",
+        "recall": {
+          "prompt": "What protects students if you conduct a small survey?",
+          "answer": "Participation should be optional, with minimal data collection and no names or unnecessary personal details in the report."
+        },
+        "sources": [
+          {
+            "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+            "section": "Annexure III: Project Work"
+          }
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+        "reviewStatus": "source-checked"
+      },
+      {
+        "id": "econ-consumer-sustainable-project",
+        "title": "Alternative project: sustainable development",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Research question: Where could a school reduce avoidable waste without losing a useful service? Count one waste category using a small, consistent method, describe its likely source, test a change if your school permits, then compare counts. Checklist: starting measure, intervention, follow-up, drawbacks, conclusion and sources.",
+        "recall": {
+          "prompt": "What comparison would make a waste-reduction claim more convincing?",
+          "answer": "Compare baseline and follow-up counts made in comparable places and time periods, using the same counting method."
+        },
+        "sources": [
+          {
+            "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+            "section": "Annexure III: Project Work"
+          }
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf",
+        "reviewStatus": "source-checked"
+      }
+    ],
+    "items": []
+  }
+]

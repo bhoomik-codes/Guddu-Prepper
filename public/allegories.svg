@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" role="img" aria-labelledby="title desc"><title id="title">Two symbolic portraits</title><desc id="desc">Figure A wears a red Liberty cap; figure B wears a crown of oak leaves.</desc>
+<rect width="680" height="290" fill="#f2ecda"/>
+<rect x="20" y="20" width="310" height="250" rx="14" fill="#e6eadb"/><rect x="350" y="20" width="310" height="250" rx="14" fill="#e6eadb"/>
+<defs><g id="bust" fill="#203f34"><path d="M130 213q6-35 44-48v-13a42 42 0 1 1 43 0v13q38 13 44 48z"/><path d="M147 214h97v15h-97z"/></g></defs>
+<use href="#bust" transform="translate(-22,0)"/><use href="#bust" transform="translate(308,0)"/>
+<path d="M135 108c4-34 24-55 54-55 23 0 34 10 24 27-4 6-14 10-20 13l14 2 1 13z" fill="#b84638"/>
+<path d="M462 108q55-30 87 0" stroke="#a46424" stroke-width="7" fill="none"/>
+<g fill="#a46424"><path d="M477 101q-23-27-33-25 2 21 33 25z"/><path d="M488 96q-1-25-14-30-8 17 14 30z"/><path d="M501 94q2-31 17-35 7 16-17 35z"/><path d="M516 96q13-27 30-27-3 20-30 27z"/><path d="M529 100q22-19 34-14-9 17-34 14z"/></g>
+<text x="175" y="253" text-anchor="middle" fill="#203f34" font-size="18" font-weight="bold" font-family="sans-serif">FIGURE A</text><text x="505" y="253" text-anchor="middle" fill="#203f34" font-size="18" font-weight="bold" font-family="sans-serif">FIGURE B</text></svg>

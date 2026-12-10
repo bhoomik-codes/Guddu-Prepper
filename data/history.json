@@ -1,0 +1,2443 @@
+[
+  {
+    "id": "hist-europe",
+    "discipline": "History",
+    "title": "The Rise of Nationalism in Europe",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess301.pdf",
+    "topics": [
+      {
+        "id": "hist-europe-sorrieu",
+        "title": "Sorrieu imagines a world of nations",
+        "section": "Introduction",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In an 1848 print, Frédéric Sorrieu showed distinct peoples marching past a figure of Liberty. Flags and clothing marked their identities, while the shared procession expressed a hope for brotherhood. It pictured a future ideal, not the map of Europe at that time.",
+        "recall": {
+          "prompt": "Why is Sorrieu’s procession a vision rather than a record?",
+          "answer": "It imagines free national republics, including nations not yet politically unified."
+        }
+      },
+      {
+        "id": "hist-europe-france",
+        "title": "Revolution and French citizenship",
+        "section": "§1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The French Revolution shifted political authority from a monarch to a body of citizens. A new flag, civic ceremonies, a central administration and common laws helped people imagine that they belonged to one nation. Standard measures and the end of internal customs barriers helped knit the economy together.",
+        "recall": {
+          "prompt": "Who was now understood to hold sovereignty?",
+          "answer": "The French people as citizens of the nation, rather than the monarch."
+        }
+      },
+      {
+        "id": "hist-europe-napoleon",
+        "title": "Napoleon: reform and domination",
+        "section": "§1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The 1804 Civil Code removed birth-based privilege in law, established legal equality and protected property. Simplified administration and freer markets initially appealed to some people in conquered areas. Censorship, taxes and conscription soon made many resent French control.",
+        "recall": {
+          "prompt": "Why did some initial supporters turn against French rule?",
+          "answer": "The burdens of political control, including taxation, censorship and forced military service, outweighed the reforms for many."
+        }
+      },
+      {
+        "id": "hist-europe-empires",
+        "title": "A continent of dynastic states",
+        "section": "§2, before §2.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "European political boundaries did not match language or culture. The Habsburg Empire, for instance, contained numerous languages, peoples and regions under one dynasty. A nation-state was a different political ideal: people understood themselves as sharing a political identity.",
+        "recall": {
+          "prompt": "Why was the Habsburg Empire not a nation-state in this sense?",
+          "answer": "It was a dynastic empire with diverse populations, not a single political community united by national identity."
+        }
+      },
+      {
+        "id": "hist-europe-class",
+        "title": "Aristocrats and the middle classes",
+        "section": "§2.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Landowning aristocrats shared elite lifestyles across borders, while much of the population worked the land. Commerce and industrial growth produced workers and an educated middle class. The latter often backed national unity and constitutional government.",
+        "recall": {
+          "prompt": "Which emerging group often supported constitutional and nationalist ideas?",
+          "answer": "The educated and commercial middle classes."
+        }
+      },
+      {
+        "id": "hist-europe-liberal",
+        "title": "What liberal nationalism meant",
+        "section": "§2.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Many liberals wanted individual freedom, equality before the law and representative government. Their idea of political equality was incomplete: voting usually excluded women and men without property. Economically, liberals sought freer movement of goods and removal of trade barriers.",
+        "recall": {
+          "prompt": "What shows the gap between liberal ideals and political rights?",
+          "answer": "Legal equality was championed, but voting rights were often limited to property-owning men."
+        }
+      },
+      {
+        "id": "hist-europe-tariffs",
+        "title": "Zollverein and economic unity",
+        "section": "§2.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In 1834 a Prussian-led customs union removed tariff barriers among its participating German states and simplified currency arrangements. Railways made people and goods more mobile. A shared market gave practical support to political ideas of unity.",
+        "recall": {
+          "prompt": "How did Zollverein make trade easier?",
+          "answer": "It removed customs barriers among member states and reduced monetary complications."
+        }
+      },
+      {
+        "id": "hist-europe-vienna",
+        "title": "Conservatism and the Vienna settlement",
+        "section": "§2.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "After Napoleon’s defeat, European powers met in Vienna in 1815. They restored dynasties such as the Bourbons in France and changed borders to contain French expansion. Some conservatives still considered modern administration, an efficient army and a stronger economy useful to monarchy.",
+        "recall": {
+          "prompt": "Why did the powers strengthen territories around France?",
+          "answer": "They wanted to prevent future French expansion."
+        }
+      },
+      {
+        "id": "hist-europe-revolutionaries",
+        "title": "Mazzini and secret societies",
+        "section": "§2.4",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Restored monarchies restricted dissent, so some revolutionaries organized secretly. Giuseppe Mazzini set up Young Italy and Young Europe and envisaged a united Italian republic, not a collection of states dominated by dynasties.",
+        "recall": {
+          "prompt": "What kind of united Italy did Mazzini seek?",
+          "answer": "A republic, not a monarchy or an arrangement of separate dynastic territories."
+        }
+      },
+      {
+        "id": "hist-europe-revolts",
+        "title": "Revolutions in Belgium and Greece",
+        "section": "§3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The July Revolution of 1830 installed a constitutional monarchy in France, and a revolt led to Belgium breaking away from the Netherlands. Greece’s independence struggle against Ottoman rule attracted European sympathy and gained international recognition in 1832.",
+        "recall": {
+          "prompt": "Which political power did the Greek independence movement challenge?",
+          "answer": "The Ottoman Empire."
+        }
+      },
+      {
+        "id": "hist-europe-romanticism",
+        "title": "Romanticism, folk culture and language",
+        "section": "§3.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Romantic nationalists used poetry, folk traditions and music to create an emotional bond with a shared past. Herder valued folk culture, and Polish language and music became ways of asserting national identity under foreign domination.",
+        "recall": {
+          "prompt": "How could using Polish under foreign rule express nationalism?",
+          "answer": "It preserved a collective cultural identity when political independence was absent."
+        }
+      },
+      {
+        "id": "hist-europe-hardship",
+        "title": "Food prices, jobs and revolt",
+        "section": "§3.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Population growth increased competition for work. Town workers faced low wages and housing pressure, and rural producers faced machine-made imports and market insecurity. Rising food prices made these hardships political; the 1848 upheaval in France ended the monarchy and brought a republic.",
+        "recall": {
+          "prompt": "Why could higher food prices turn economic distress into protest?",
+          "answer": "Families already hit by unemployment or low pay struggled to afford essentials, making hardship more urgent."
+        }
+      },
+      {
+        "id": "hist-europe-frankfurt",
+        "title": "Frankfurt Parliament and its limits",
+        "section": "§3.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In 1848 elected representatives gathered in Frankfurt to plan a German constitutional nation. The Prussian king rejected the crown they offered. Aristocratic and military opposition, limited worker support and the exclusion of women from political participation exposed the movement’s weakness.",
+        "recall": {
+          "prompt": "Name one reason the Frankfurt Parliament failed.",
+          "answer": "The Prussian king rejected its constitutional crown; powerful elites opposed it or the assembly lost popular support."
+        }
+      },
+      {
+        "id": "hist-europe-germany",
+        "title": "Prussia leads German unification",
+        "section": "§4.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "After the liberal project failed, Prussia took the lead. Bismarck relied on the army and bureaucracy; victories over Denmark, Austria and France advanced unification. In January 1871 the German Empire was proclaimed at Versailles under William I.",
+        "recall": {
+          "prompt": "How did Bismarck’s route differ from the Frankfurt route?",
+          "answer": "He used Prussian state power and war rather than a national constitutional assembly."
+        }
+      },
+      {
+        "id": "hist-europe-italy",
+        "title": "The different forces behind Italian unity",
+        "section": "§4.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Italy was politically divided. Mazzini promoted republican unity, Cavour worked through Sardinia-Piedmont and diplomacy, and Garibaldi led volunteers who took much of southern Italy. Victor Emmanuel II became king of united Italy in 1861.",
+        "recall": {
+          "prompt": "How were Cavour’s and Garibaldi’s contributions different?",
+          "answer": "Cavour used state leadership and alliances; Garibaldi led volunteer military action in the south."
+        }
+      },
+      {
+        "id": "hist-europe-britain",
+        "title": "Britain’s gradual state formation",
+        "section": "§4.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The British nation-state formed through the growing dominance of England rather than a sudden national revolution. The 1707 Act of Union linked England and Scotland; Ireland was incorporated in 1801. A shared British identity privileged English institutions and symbols, sometimes at other identities’ expense.",
+        "recall": {
+          "prompt": "Which two realms were joined by the 1707 Act of Union?",
+          "answer": "England and Scotland."
+        }
+      },
+      {
+        "id": "hist-europe-allegory",
+        "title": "Marianne and Germania",
+        "section": "§5",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Artists personified abstract nations as women. Marianne represented France as a republic and appeared on public objects, while Germania represented the German nation. Details such as a Liberty cap or oak-leaf crown made the figures recognizable and gave them symbolic meaning.",
+        "recall": {
+          "prompt": "Why are Marianne and Germania allegories?",
+          "answer": "They are people-shaped symbols of nations or political ideals, not individual rulers."
+        }
+      },
+      {
+        "id": "hist-europe-balkans",
+        "title": "Balkan nationalism meets imperial rivalry",
+        "section": "§6",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "As Ottoman control weakened, different Balkan peoples used shared histories and national identities to claim independence. Groups’ territorial claims overlapped, while major powers competed for influence. These tensions fed the chain of conflicts that culminated in the First World War, alongside other causes.",
+        "recall": {
+          "prompt": "How did great-power rivalry make Balkan disputes more dangerous?",
+          "answer": "It drew outside powers with competing interests into regional disputes."
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "hist-europe-q-citizens",
+        "topic": "hist-europe-france",
+        "kind": "objective",
+        "prompt": "A government removes local tariffs, adopts common measures and uses one national flag. What is it most directly trying to build?",
+        "options": [
+          "Dynastic privilege",
+          "A collective national identity",
+          "A secret revolutionary society",
+          "Local autonomy"
+        ],
+        "answer": 1,
+        "explanation": "Shared public symbols and common rules encourage citizens to identify with one political community.",
+        "distractors": [
+          "Birth-based privileges were challenged.",
+          "Correct: institutions and symbols link citizens.",
+          "None of these measures implies a secret group.",
+          "The measures standardize across regions."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-europe-q-liberal-limits",
+        "topic": "hist-europe-liberal",
+        "kind": "objective",
+        "prompt": "Assertion: Nineteenth-century liberals did not always support universal voting. Reason: Many liberal governments restricted the vote to men with property.",
+        "options": [
+          "Both are true and R explains A",
+          "Both are true but R does not explain A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "The property restriction is a direct example of why these systems fell short of universal suffrage.",
+        "distractors": [
+          "Correct: R explains the limit.",
+          "The property qualification explains it.",
+          "The reason is historically grounded.",
+          "The assertion is true as well."
+        ],
+        "format": "Assertion–reason"
+      },
+      {
+        "id": "hist-europe-q-sequence",
+        "topic": "hist-europe-germany",
+        "kind": "objective",
+        "prompt": "Which sequence runs from earliest to latest?",
+        "options": [
+          "Congress of Vienna → Frankfurt Parliament → German Empire",
+          "Frankfurt Parliament → Congress of Vienna → German Empire",
+          "German Empire → Frankfurt Parliament → Congress of Vienna",
+          "Congress of Vienna → German Empire → Frankfurt Parliament"
+        ],
+        "answer": 0,
+        "explanation": "The three milestones were 1815, 1848 and 1871.",
+        "distractors": [
+          "Correct: 1815 → 1848 → 1871.",
+          "Frankfurt followed Vienna.",
+          "The German Empire came last.",
+          "Frankfurt preceded the empire."
+        ],
+        "format": "Chronology"
+      },
+      {
+        "id": "hist-europe-q-image",
+        "topic": "hist-europe-allegory",
+        "kind": "objective",
+        "prompt": "A French public monument shows a woman wearing the red Liberty cap. A German print shows a woman wearing an oak-leaf crown. Who do the two figures represent, respectively?",
+        "options": [
+          "Germania and Marianne",
+          "Marianne and Germania",
+          "Liberty and Victor Emmanuel",
+          "Two real queens"
+        ],
+        "answer": 1,
+        "explanation": "Marianne is the French republican figure; oak leaves are a familiar attribute of Germania.",
+        "distractors": [
+          "Those names are reversed.",
+          "Correct: Marianne first, Germania second.",
+          "Victor Emmanuel II was Italy’s king, not a German female allegory.",
+          "These are allegorical figures."
+        ],
+        "format": "Visual description"
+      },
+      {
+        "id": "hist-europe-q-napoleon",
+        "topic": "hist-europe-napoleon",
+        "kind": "written",
+        "prompt": "Give one reason some people welcomed Napoleon’s reforms and one reason some later resented French rule.",
+        "marks": 2,
+        "model": "A uniform legal framework protected property. But military conscription made many local residents resent the cost of French domination.",
+        "groups": [
+          {
+            "label": "Reason for welcome (any one)",
+            "cap": 1,
+            "points": [
+              {
+                "text": "The Civil Code established equality before the law.",
+                "marks": 1
+              },
+              {
+                "text": "Protection of property offered legal certainty.",
+                "marks": 1
+              },
+              {
+                "text": "Administrative changes or ending guild restrictions made trade easier.",
+                "marks": 1
+              },
+              {
+                "text": "Abolishing feudal burdens benefited peasants.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Reason for resentment (any one)",
+            "cap": 1,
+            "points": [
+              {
+                "text": "French authorities censored dissent.",
+                "marks": 1
+              },
+              {
+                "text": "Rising taxes burdened conquered territories.",
+                "marks": 1
+              },
+              {
+                "text": "Conscription forced residents into French armies.",
+                "marks": 1
+              },
+              {
+                "text": "French domination limited local political freedom.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-europe-q-compare-unity",
+        "topic": "hist-europe-germany",
+        "kind": "written",
+        "prompt": "Compare the Frankfurt Parliament’s route towards German unity with the route that led to the empire in 1871. Give two distinct differences and explain how the earlier attempt ended.",
+        "marks": 3,
+        "model": "Frankfurt relied on elected representatives and a constitutional offer. Prussia later used state power and wars. The Frankfurt bid collapsed when the Prussian king rejected the constitutional crown, among other pressures.",
+        "groups": [
+          {
+            "label": "Method comparison",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Frankfurt pursued unity by debate and a constitution; Bismarck relied on war and diplomacy backed by Prussian military power.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Who drove each route",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Frankfurt was led by elected, mainly middle-class liberal representatives; the later process was driven by the Prussian monarchy, army and bureaucracy.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Why Frankfurt failed (one reason)",
+            "cap": 1,
+            "points": [
+              {
+                "text": "The Prussian king refused its crown.",
+                "marks": 1
+              },
+              {
+                "text": "It lost popular support as sections of the middle class opposed workers’ and artisans’ demands.",
+                "marks": 1
+              },
+              {
+                "text": "The old aristocracy and military opposed it.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-europe-q-balkan-conflict",
+        "topic": "hist-europe-balkans",
+        "kind": "written",
+        "prompt": "Explain five distinct reasons Balkan nationalism became a source of international conflict.",
+        "marks": 5,
+        "model": "The weakening Ottoman Empire opened a struggle over its territories. National movements claimed self-rule, and they used differing histories to demand borders that overlapped. Balkan states competed for territories and influence. Rival European powers backed their own interests, making local conflicts international.",
+        "groups": [
+          {
+            "label": "Five distinct reasons",
+            "cap": 5,
+            "points": [
+              {
+                "text": "Weakening Ottoman authority left former territories politically contested.",
+                "marks": 1
+              },
+              {
+                "text": "Nationalist movements sought independent political states.",
+                "marks": 1
+              },
+              {
+                "text": "Movements used rival historical claims to justify incompatible borders.",
+                "marks": 1
+              },
+              {
+                "text": "Balkan states competed directly for land or influence.",
+                "marks": 1
+              },
+              {
+                "text": "Outside powers such as Russia and Austria-Hungary sought strategic influence, escalating disputes.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-europe-q-rev",
+        "topic": "hist-europe-france",
+        "kind": "date",
+        "prompt": "In which year did the French Revolution begin?",
+        "answer": "1789"
+      },
+      {
+        "id": "hist-europe-q-vienna",
+        "topic": "hist-europe-vienna",
+        "kind": "date",
+        "prompt": "In which year did the Congress of Vienna settle post-Napoleonic arrangements?",
+        "answer": "1815"
+      },
+      {
+        "id": "hist-europe-q-vienna-rev",
+        "topic": "hist-europe-vienna",
+        "kind": "date",
+        "prompt": "Which diplomatic settlement restored dynasties and redrew Europe in 1815?",
+        "answer": "Congress of Vienna"
+      },
+      {
+        "id": "hist-europe-q-zoll",
+        "topic": "hist-europe-tariffs",
+        "kind": "date",
+        "prompt": "In which year was the Zollverein formed under Prussian leadership?",
+        "answer": "1834"
+      },
+      {
+        "id": "hist-europe-q-frank",
+        "topic": "hist-europe-frankfurt",
+        "kind": "date",
+        "prompt": "In what year did representatives assemble in Frankfurt?",
+        "answer": "1848"
+      },
+      {
+        "id": "hist-europe-q-german",
+        "topic": "hist-europe-germany",
+        "kind": "date",
+        "prompt": "In what year was the German Empire proclaimed at Versailles?",
+        "answer": "1871"
+      },
+      {
+        "id": "hist-europe-q-german-rev",
+        "topic": "hist-europe-germany",
+        "kind": "date",
+        "prompt": "What event took place at Versailles in January 1871?",
+        "answer": "Proclamation of the German Empire"
+      },
+      {
+        "id": "hist-europe-q-italian",
+        "topic": "hist-europe-italy",
+        "kind": "date",
+        "prompt": "In which year was Victor Emmanuel II proclaimed king of united Italy?",
+        "answer": "1861"
+      },
+      {
+        "id": "hist-europe-q-rev-rev",
+        "topic": "hist-europe-france",
+        "kind": "date",
+        "prompt": "What political upheaval began in France in 1789?",
+        "answer": "French Revolution"
+      },
+      {
+        "id": "hist-europe-q-code",
+        "topic": "hist-europe-napoleon",
+        "kind": "date",
+        "prompt": "In which year was Napoleon’s Civil Code introduced?",
+        "answer": "1804"
+      },
+      {
+        "id": "hist-europe-q-italian-rev",
+        "topic": "hist-europe-italy",
+        "kind": "date",
+        "prompt": "Who was proclaimed king of united Italy in 1861?",
+        "answer": "Victor Emmanuel II"
+      }
+    ]
+  },
+  {
+    "id": "hist-india",
+    "discipline": "History",
+    "title": "Nationalism in India",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess302.pdf",
+    "topics": [
+      {
+        "id": "hist-india-war",
+        "title": "The First World War and hardship in India",
+        "section": "§1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The war raised colonial defence spending, leading to new taxes and heavier burdens. Prices rose and recruitment was often coercive in villages. Crop failures and an influenza epidemic increased suffering around the end of the war. These pressures helped widen discontent with British rule.",
+        "recall": {
+          "prompt": "Give one way the First World War imposed a cost on ordinary people in India.",
+          "answer": "Higher prices or taxes, or pressure to join the army, directly affected ordinary households."
+        }
+      },
+      {
+        "id": "hist-india-satyagraha",
+        "title": "Satyagraha and local struggles",
+        "section": "§1.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Satyagraha was Gandhi’s method of resisting injustice through truth and non-violence rather than force. In 1917 he intervened on behalf of indigo cultivators in Champaran. He then backed tax relief for peasants in Kheda and mill workers’ demands in Ahmedabad in 1918.",
+        "recall": {
+          "prompt": "What principle distinguishes satyagraha from violent coercion?",
+          "answer": "It seeks justice through truth and non-violent action rather than force."
+        }
+      },
+      {
+        "id": "hist-india-rowlatt",
+        "title": "The Rowlatt Act and Jallianwala Bagh",
+        "section": "§1.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The 1919 Rowlatt Act allowed detention without trial of political prisoners. Gandhi called a national protest. In Amritsar, General Dyer’s troops fired on a crowd assembled at Jallianwala Bagh on 13 April; some had come for the Baisakhi fair. The killings deepened opposition to British rule.",
+        "recall": {
+          "prompt": "What feature of the Rowlatt Act did nationalists find oppressive?",
+          "answer": "The power to detain people without a trial."
+        }
+      },
+      {
+        "id": "hist-india-ncm",
+        "title": "Khilafat and the case for non-cooperation",
+        "section": "§1.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "After the war, Indian Muslim leaders organized over the future of the Ottoman Caliph. Gandhi saw joint action on Khilafat and swaraj as a way to broaden anti-colonial cooperation. He argued that withdrawing Indian cooperation, including boycotting colonial institutions and foreign goods, could undermine British rule.",
+        "recall": {
+          "prompt": "How did non-cooperation aim to challenge British rule?",
+          "answer": "By withdrawing the participation, labour and legitimacy on which colonial institutions depended."
+        }
+      },
+      {
+        "id": "hist-india-towns",
+        "title": "Boycott in the towns",
+        "section": "§2.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Students and teachers left some government institutions, lawyers gave up practice, and foreign cloth faced boycotts. The campaign was hard to sustain where khadi cost more or Indian alternatives to schools and courts were limited. Participation varied with people’s resources and choices.",
+        "recall": {
+          "prompt": "Why did some poor buyers return to imported cloth?",
+          "answer": "Khadi could cost more than mill-made alternatives."
+        }
+      },
+      {
+        "id": "hist-india-peasants",
+        "title": "Rural meanings of swaraj",
+        "section": "§2.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In Awadh, peasants organized around rent, forced labour and landlord demands under figures such as Baba Ramchandra. In the Gudem Hills of Andhra, forest restrictions led to resistance under Alluri Sitarama Raju. Local struggles drew energy from nationalism but did not always follow Congress strategy or non-violence.",
+        "recall": {
+          "prompt": "Why did rural protesters not always interpret swaraj as Congress leaders did?",
+          "answer": "They tied freedom to immediate local struggles such as rent burdens or access to forests."
+        }
+      },
+      {
+        "id": "hist-india-plantations",
+        "title": "Swaraj on the Assam plantations",
+        "section": "§2.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Plantation workers associated freedom with being able to leave estates and return to their villages. The Inland Emigration Act restricted their movement. Some workers left when they heard of a national movement, showing how a common slogan carried a distinct local demand.",
+        "recall": {
+          "prompt": "What did swaraj mean to many plantation workers?",
+          "answer": "Freedom of movement, including the ability to leave the estates and go home."
+        }
+      },
+      {
+        "id": "hist-india-goals",
+        "title": "From non-cooperation to complete independence",
+        "section": "§3, before §3.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Gandhi withdrew the Non-Cooperation movement after violence at Chauri Chaura in 1922. Later protests met the all-British Simon Commission. Under Jawaharlal Nehru, the Lahore Congress in December 1929 formalized the goal of complete independence. A pledge was observed on 26 January 1930.",
+        "recall": {
+          "prompt": "What did Purna Swaraj mean?",
+          "answer": "Complete independence, rather than merely dominion status within the Empire."
+        }
+      },
+      {
+        "id": "hist-india-salt",
+        "title": "Salt March and civil disobedience",
+        "section": "§3.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Salt was needed by rich and poor, so the salt monopoly and tax gave resistance a widely understood focus. Gandhi marched to Dandi and broke the salt law in April 1930. Civil disobedience went beyond withholding cooperation: protesters openly broke selected colonial laws.",
+        "recall": {
+          "prompt": "What step made the Salt March an act of civil disobedience?",
+          "answer": "Making salt in defiance of colonial law at Dandi."
+        }
+      },
+      {
+        "id": "hist-india-pact",
+        "title": "Negotiation, the Pact and the movement’s return",
+        "section": "§3.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The Gandhi–Irwin Pact of 1931 paused the movement and brought Gandhi to the second Round Table Conference. No acceptable settlement emerged there. After he returned to India and encountered repression, civil disobedience resumed before losing momentum.",
+        "recall": {
+          "prompt": "What did Gandhi agree to do under the 1931 pact?",
+          "answer": "Call off the movement at that point and attend the Round Table Conference in London."
+        }
+      },
+      {
+        "id": "hist-india-participation",
+        "title": "Different groups in Civil Disobedience",
+        "section": "§3.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Rich peasants pressed for revenue relief, while some poorer peasants wanted rent relief. Business groups wanted protection against imports and fewer colonial constraints. Workers joined selectively, and women marched, made salt and picketed. Their objectives and access to leadership were not identical.",
+        "recall": {
+          "prompt": "How did a rich tenant or landowner’s demand differ from a poorer tenant’s demand?",
+          "answer": "Rich cultivating communities often sought lower government revenue; poorer tenants often sought relief from rent owed to landlords."
+        }
+      },
+      {
+        "id": "hist-india-limits",
+        "title": "Representation, caste and the movement’s limits",
+        "section": "§3.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "B. R. Ambedkar pressed for a stronger political voice for the Depressed Classes, including separate electorates. Gandhi opposed that electoral arrangement. The 1932 Poona Pact reserved seats for the Depressed Classes within a common electorate. Religious distrust and conflicting demands also made participation uneven.",
+        "recall": {
+          "prompt": "How did the Poona Pact differ from separate electorates?",
+          "answer": "It reserved seats but retained a shared electorate rather than a separate one."
+        }
+      },
+      {
+        "id": "hist-india-belonging",
+        "title": "Images, songs and collective belonging",
+        "section": "§4",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Nationalists used Bharat Mata, Vande Mataram, public flags, folklore and reinterpretations of the past to foster a common identity. Images could build solidarity, but symbols rooted chiefly in one community’s traditions could leave others feeling excluded.",
+        "recall": {
+          "prompt": "What caution belongs alongside the unifying power of symbols?",
+          "answer": "A symbol does not have to mean the same thing to every community, and some interpretations can exclude people."
+        }
+      },
+      {
+        "id": "hist-india-map-congress",
+        "title": "Map cue: Calcutta, Nagpur and Madras Congress sessions",
+        "section": "CBSE map list p. 7",
+        "scope": [
+          "map"
+        ],
+        "lesson": "The printed board-map list includes 1920 Calcutta (now Kolkata), 1920 Nagpur and 1927 Madras (now Chennai). Practise recognizing their positions on India’s map. Keep the map list distinct from the Lahore 1929 Congress discussed in theory.",
+        "recall": {
+          "prompt": "Where would you mark the 1927 Madras session today?",
+          "answer": "Chennai on the southeast coast of India."
+        }
+      },
+      {
+        "id": "hist-india-map-movements",
+        "title": "Map cue: early satyagraha, Amritsar and Dandi",
+        "section": "CBSE map list p. 7",
+        "scope": [
+          "map"
+        ],
+        "lesson": "Find Champaran in Bihar; Kheda and Ahmedabad in Gujarat; Jallianwala Bagh in Amritsar, Punjab; and Dandi on the Gujarat coast. Link each place with its event before trying blank-map practice.",
+        "recall": {
+          "prompt": "Why do you need to distinguish Ahmedabad and Kheda on the map?",
+          "answer": "Both are in Gujarat, but Ahmedabad is the mill workers’ action and Kheda the peasants’ revenue struggle."
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "hist-india-q-match",
+        "topic": "hist-india-satyagraha",
+        "kind": "objective",
+        "prompt": "Which set matches all three locations with the concerns Gandhi supported?",
+        "options": [
+          "Champaran–indigo; Kheda–revenue; Ahmedabad–mill wages",
+          "Champaran–mill wages; Kheda–indigo; Ahmedabad–revenue",
+          "Champaran–salt; Kheda–mill wages; Ahmedabad–indigo",
+          "Champaran–revenue; Kheda–salt; Ahmedabad–mill wages"
+        ],
+        "answer": 0,
+        "explanation": "Champaran involved indigo, Kheda rural revenue and Ahmedabad an industrial dispute.",
+        "distractors": [
+          "Correct: all three pairs match.",
+          "This rotates the three campaigns incorrectly.",
+          "The salt action was at Dandi.",
+          "Only the Ahmedabad pairing is right."
+        ],
+        "format": "Matching"
+      },
+      {
+        "id": "hist-india-q-statements",
+        "topic": "hist-india-towns",
+        "kind": "objective",
+        "prompt": "Which statements explain why boycott was difficult to sustain in some towns? I. Khadi could be costly. II. Alternative institutions were scarce. III. Indian mill goods had never existed.",
+        "options": [
+          "I and II only",
+          "I and III only",
+          "II and III only",
+          "All three"
+        ],
+        "answer": 0,
+        "explanation": "Households had to afford cloth, and replacements for government schools and courts were not always ready.",
+        "distractors": [
+          "Correct: I and II are supported.",
+          "III is false.",
+          "III is false; I is also supported.",
+          "III incorrectly denies the existence of Indian mill goods."
+        ],
+        "format": "Statement combination"
+      },
+      {
+        "id": "hist-india-q-salt",
+        "topic": "hist-india-salt",
+        "kind": "objective",
+        "prompt": "Which action best distinguishes civil disobedience from a boycott alone?",
+        "options": [
+          "Spinning local yarn",
+          "Refusing a school award",
+          "Making salt despite the salt law",
+          "Reading a political pamphlet"
+        ],
+        "answer": 2,
+        "explanation": "Making salt deliberately violated a colonial restriction rather than only withdrawing participation.",
+        "distractors": [
+          "Spinning is constructive work and need not break a law.",
+          "Refusal is a form of non-cooperation.",
+          "Correct: the act breached the salt law.",
+          "Reading alone is not this deliberate breach."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-india-q-reserved",
+        "topic": "hist-india-limits",
+        "kind": "objective",
+        "prompt": "After the Poona Pact, which arrangement applied to the Depressed Classes?",
+        "options": [
+          "Reserved seats with a common electorate",
+          "A legislature without any reserved seats",
+          "A separate country",
+          "Separate electorates for all reserved seats"
+        ],
+        "answer": 0,
+        "explanation": "The pact combined reservation of seats with a joint electorate.",
+        "distractors": [
+          "Correct: both features are necessary.",
+          "Seats were reserved.",
+          "The pact was about political representation.",
+          "Separate electorates were replaced by a common electorate."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-india-q-war-costs",
+        "topic": "hist-india-war",
+        "kind": "written",
+        "prompt": "State two distinct ways the First World War increased burdens on Indians.",
+        "marks": 2,
+        "model": "Colonial authorities raised revenue through taxes to fund defence expenditure. Rapid price increases reduced the purchasing power of ordinary households.",
+        "groups": [
+          {
+            "label": "Any two distinct mechanisms",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Higher taxes or customs duties financed war expenditure.",
+                "marks": 1
+              },
+              {
+                "text": "Price increases made ordinary goods less affordable.",
+                "marks": 1
+              },
+              {
+                "text": "Recruitment placed a coercive burden on rural families.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-india-q-liberty",
+        "topic": "hist-india-belonging",
+        "kind": "written",
+        "prompt": "Explain two ways that cultural symbols created national belonging, and one reason that belonging was not equally inclusive.",
+        "marks": 3,
+        "model": "Bharat Mata personified the nation, and flags made a common identity visible in demonstrations. Some deeply religious symbols did not speak equally to every community.",
+        "groups": [
+          {
+            "label": "Two distinct mechanisms",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Bharat Mata personified India so people could imagine devotion to a shared motherland.",
+                "marks": 1
+              },
+              {
+                "text": "Flags gave participants a common visual symbol in public action.",
+                "marks": 1
+              },
+              {
+                "text": "Folklore and songs preserved a common cultural memory or built a sense of connection.",
+                "marks": 1
+              },
+              {
+                "text": "Reinterpreting the past countered colonial portrayals of Indians as unable to govern.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Limitation",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Symbols associated mainly with one religious or cultural tradition could make people of other backgrounds feel excluded.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-india-q-salt-five",
+        "topic": "hist-india-salt",
+        "kind": "written",
+        "prompt": "Explain five ways in which salt helped turn Civil Disobedience into a mass political challenge.",
+        "marks": 5,
+        "model": "Salt was a daily necessity across classes, and taxation made the colonial monopoly tangible. Gandhi’s long public march gathered attention before he openly broke the law at Dandi. The simple act could be repeated elsewhere, helping spread disobedience.",
+        "groups": [
+          {
+            "label": "Five distinct grounds",
+            "cap": 5,
+            "points": [
+              {
+                "text": "Salt was used across economic classes, giving the movement broad relevance.",
+                "marks": 1
+              },
+              {
+                "text": "The tax and monopoly connected an everyday necessity to colonial control.",
+                "marks": 1
+              },
+              {
+                "text": "The march provided a visible campaign that drew public attention and support along the way.",
+                "marks": 1
+              },
+              {
+                "text": "Manufacturing salt at Dandi openly challenged a specific law, moving beyond boycott.",
+                "marks": 1
+              },
+              {
+                "text": "People could repeat salt-law defiance in other places, turning a single action into an accessible campaign.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-india-q-boycott-case",
+        "topic": "hist-india-towns",
+        "kind": "case",
+        "prompt": "Case: What held a boycott together?",
+        "passage": "In a town, volunteers persuade merchants to stop stocking imported cloth. Many households initially agree, but the locally spun cloth costs more. Some families also return to government schools because no nearby alternative is functioning. In a farming district, people instead ask why land revenue remains high after a poor season.",
+        "questions": [
+          {
+            "id": "hist-india-q-boycott-case-a",
+            "topic": "hist-india-towns",
+            "kind": "objective",
+            "prompt": "What barrier faced families that wanted to keep boycotting imported cloth?",
+            "options": [
+              "Locally spun cloth cost more.",
+              "Imported cloth was the only kind ever made.",
+              "The law banned local cloth.",
+              "Families did not wear cloth."
+            ],
+            "answer": 0,
+            "explanation": "The price difference is explicit in the passage.",
+            "distractors": [
+              "Correct: the passage names cost.",
+              "The passage says local cloth existed.",
+              "No such rule appears.",
+              "The evidence is about price."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "hist-india-q-boycott-case-b",
+            "topic": "hist-india-towns",
+            "kind": "objective",
+            "prompt": "Which additional barrier is explicitly mentioned?",
+            "options": [
+              "No markets",
+              "No nearby functioning alternative school",
+              "No volunteers",
+              "No foreign cloth"
+            ],
+            "answer": 1,
+            "explanation": "A boycott of government services needs institutions nearby to replace them.",
+            "distractors": [
+              "The text does not say this.",
+              "Correct: families returned for this reason.",
+              "Volunteers are present.",
+              "Imported cloth is available."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "hist-india-q-boycott-case-c",
+            "topic": "hist-india-peasants",
+            "kind": "written",
+            "prompt": "Using the passage and the chapter, explain one town concern and one farming-district concern to show why priorities varied.",
+            "marks": 2,
+            "model": "In town, cheaper cloth or schooling alternatives shaped the capacity to sustain boycott. In the district, reduced revenue after a poor season was more pressing.",
+            "groups": [
+              {
+                "label": "Town concern",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Affordability of local cloth limited the boycott.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Lack of accessible alternative schools made exit difficult.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Farming concern",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Peasants sought relief because high land revenue was hard to pay after a poor harvest.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-india-q-champaran",
+        "topic": "hist-india-satyagraha",
+        "kind": "date",
+        "prompt": "When did Gandhi intervene for indigo cultivators in Champaran?",
+        "answer": "1917"
+      },
+      {
+        "id": "hist-india-q-rowlatt-date",
+        "topic": "hist-india-rowlatt",
+        "kind": "date",
+        "prompt": "In which year was the Rowlatt Act passed?",
+        "answer": "1919"
+      },
+      {
+        "id": "hist-india-q-jallian",
+        "topic": "hist-india-rowlatt",
+        "kind": "date",
+        "prompt": "What exact date did the Jallianwala Bagh firing occur?",
+        "answer": "13 April 1919"
+      },
+      {
+        "id": "hist-india-q-jallian-rev",
+        "topic": "hist-india-rowlatt",
+        "kind": "date",
+        "prompt": "What event occurred at Amritsar on 13 April 1919?",
+        "answer": "Jallianwala Bagh massacre"
+      },
+      {
+        "id": "hist-india-q-chauri",
+        "topic": "hist-india-goals",
+        "kind": "date",
+        "prompt": "In which year did Gandhi withdraw Non-Cooperation after Chauri Chaura?",
+        "answer": "1922"
+      },
+      {
+        "id": "hist-india-q-lahore",
+        "topic": "hist-india-goals",
+        "kind": "date",
+        "prompt": "In which year did the Lahore Congress formalize complete independence?",
+        "answer": "1929"
+      },
+      {
+        "id": "hist-india-q-dandi",
+        "topic": "hist-india-salt",
+        "kind": "date",
+        "prompt": "In which year did Gandhi break the salt law at Dandi?",
+        "answer": "1930"
+      },
+      {
+        "id": "hist-india-q-poona",
+        "topic": "hist-india-limits",
+        "kind": "date",
+        "prompt": "Which agreement of 1932 combined reserved seats with a common electorate?",
+        "answer": "Poona Pact"
+      },
+      {
+        "id": "hist-india-q-kheda",
+        "topic": "hist-india-satyagraha",
+        "kind": "date",
+        "prompt": "What year did Gandhi back the peasants of Kheda and the mill workers of Ahmedabad?",
+        "answer": "1918"
+      },
+      {
+        "id": "hist-india-q-chauri-rev",
+        "topic": "hist-india-goals",
+        "kind": "date",
+        "prompt": "Which campaign did Gandhi call off in 1922 after Chauri Chaura?",
+        "answer": "Non-Cooperation Movement"
+      },
+      {
+        "id": "hist-india-q-dandi-rev",
+        "topic": "hist-india-salt",
+        "kind": "date",
+        "prompt": "Which protest in 1930 ended with Gandhi breaking the salt law on the Gujarat coast?",
+        "answer": "Dandi March"
+      },
+      {
+        "id": "hist-india-q-poona-year",
+        "topic": "hist-india-limits",
+        "kind": "date",
+        "prompt": "In what year was the Poona Pact signed?",
+        "answer": "1932"
+      }
+    ]
+  },
+  {
+    "id": "hist-world",
+    "discipline": "History",
+    "title": "The Making of a Global World",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess303.pdf",
+    "topics": [
+      {
+        "id": "hist-world-premodern",
+        "title": "Exchange before the modern world economy",
+        "section": "§1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Long before modern transport, travellers, merchants, pilgrims and migrants connected distant places. They carried goods and money, as well as crafts, ideas, foods and disease. Coastal trade and inland routes made real connections even when many people never travelled far themselves.",
+        "recall": {
+          "prompt": "What makes early long-distance exchange more than just trade?",
+          "answer": "Goods moved with people, technologies, beliefs and diseases."
+        }
+      },
+      {
+        "id": "hist-world-silk",
+        "title": "The Silk Routes: networks, not one road",
+        "section": "§1.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Land and sea routes connected parts of Asia with Europe and northern Africa. Silk and other goods moved in several directions, as did travellers and ideas. Buddhist teachers, Christian missionaries and Muslim preachers used long-distance routes, showing that cultural exchange accompanied commerce.",
+        "recall": {
+          "prompt": "Give one way the routes carried more than merchandise.",
+          "answer": "Travellers used them to spread teachings, beliefs or knowledge."
+        }
+      },
+      {
+        "id": "hist-world-food",
+        "title": "Food exchanges change diets",
+        "section": "§1.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "After the Americas became connected to Europe and Asia, crops including potatoes, maize and tomatoes spread far beyond their original regions. Potatoes helped sustain poor households in parts of Europe. Ireland’s dependence on the crop made potato disease in the 1840s devastating.",
+        "recall": {
+          "prompt": "How does the Irish case illustrate a risk of dependence?",
+          "answer": "If a staple crop fails, households relying on it have few affordable substitutes."
+        }
+      },
+      {
+        "id": "hist-world-disease",
+        "title": "Conquest, smallpox and new trade routes",
+        "section": "§1.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "European journeys opened regular routes to the Americas. Many Indigenous communities had little prior exposure to smallpox, and epidemics killed on a vast scale. Disease weakened resistance alongside conquest, while American silver and plantation commodities reshaped long-distance commerce.",
+        "recall": {
+          "prompt": "Why could smallpox aid conquest even without being wielded like a weapon?",
+          "answer": "Many Indigenous populations lacked immunity. Epidemics caused catastrophic mortality and weakened resistance."
+        }
+      },
+      {
+        "id": "hist-world-flows",
+        "title": "Nineteenth-century flows",
+        "section": "§2, before §2.1",
+        "scope": [
+          "project"
+        ],
+        "lesson": "International connections grew through trade in goods, migration of labour and flows of capital. One movement could drive another: overseas investment in railways and farms increased food exports and drew workers to new settlements.",
+        "recall": {
+          "prompt": "Name the three main economic flows.",
+          "answer": "Goods, labour and capital."
+        }
+      },
+      {
+        "id": "hist-world-world-food",
+        "title": "Grain, migration and overseas investment",
+        "section": "§2.1",
+        "scope": [
+          "project"
+        ],
+        "lesson": "After Britain repealed the Corn Laws, cheaper grain imports increased. Expansion of farms overseas needed land, workers, railways and ports. Project question: how could a change in a British import law create jobs elsewhere but harm some local farmers? Draw one causal chain and label its trade, labour and investment links.",
+        "recall": {
+          "prompt": "Why did the repeal affect farms outside Britain?",
+          "answer": "Higher British import demand made overseas grain cultivation and transport more profitable."
+        }
+      },
+      {
+        "id": "hist-world-technology",
+        "title": "Steam transport and refrigeration",
+        "section": "§2.2",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Railways, steamships and telegraphs changed the speed and predictability of exchange. Refrigerated shipping allowed meat to travel long distances rather than relying on transporting live animals. Compare this with a food transport link in your district and identify what transport constraint it solves.",
+        "recall": {
+          "prompt": "What practical change did refrigeration make in meat shipping?",
+          "answer": "It allowed preserved meat to be transported over long distances in place of shipping only live animals."
+        }
+      },
+      {
+        "id": "hist-world-colonial",
+        "title": "Colonial expansion and rinderpest",
+        "section": "§2.3 and Rinderpest subsection",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Colonial borders and control affected local economic choices. In late-nineteenth-century Africa, rinderpest destroyed herds on which households depended. Colonizers could use control of remaining cattle and other resources to push Africans into wage labour.",
+        "recall": {
+          "prompt": "Why was the loss of cattle also a political and economic shock?",
+          "answer": "It undermined independent livelihoods and increased pressure to work for colonial employers."
+        }
+      },
+      {
+        "id": "hist-world-indenture",
+        "title": "Indenture and migrant cultures",
+        "section": "§2.4",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Workers recruited in India went to plantations overseas on contracts, often without being told the full conditions. Restrictive contracts and harsh work limited freedom. Migrants nevertheless made new cultural practices and communities in places such as the Caribbean. Compare one promise with a documented outcome.",
+        "recall": {
+          "prompt": "How can a contract coexist with lack of practical freedom?",
+          "answer": "Deceptive recruitment and restricted ability to leave can undermine real consent and bargaining power."
+        }
+      },
+      {
+        "id": "hist-world-capital",
+        "title": "Indian entrepreneurs abroad",
+        "section": "§2.5",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Trading and credit networks followed migration and exchange. Groups such as the Shikaripuri shroffs and Nattukottai Chettiars financed trade and agriculture beyond India. Their role shows that colonial global networks were not built by Europeans alone.",
+        "recall": {
+          "prompt": "What did these merchants contribute besides transporting goods?",
+          "answer": "Credit and finance for trade and commercial agriculture."
+        }
+      },
+      {
+        "id": "hist-world-colonial-trade",
+        "title": "India, Britain and the trade surplus",
+        "section": "§2.6",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Industrial imports from Britain squeezed some Indian textile exports and producers. India exported more raw materials and foods; Britain’s trade surplus with India helped offset deficits elsewhere and meet colonial expenses. For a project, compare who controlled trade and who absorbed its costs.",
+        "recall": {
+          "prompt": "What does a British trade surplus with India mean?",
+          "answer": "Britain exported more by value to India than it imported from India."
+        }
+      },
+      {
+        "id": "hist-world-first-war",
+        "title": "War restructures the world economy",
+        "section": "§3.1",
+        "scope": [
+          "project"
+        ],
+        "lesson": "The First World War drew labour and industry into mass military production. Government borrowing rose, and lending patterns shifted as Britain borrowed heavily from the United States. After the war, economies faced debt and difficult shifts back to civilian production.",
+        "recall": {
+          "prompt": "Which country became a major international creditor through wartime lending?",
+          "answer": "The United States."
+        }
+      },
+      {
+        "id": "hist-world-recovery",
+        "title": "Uneven post-war recovery",
+        "section": "§3.2",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Britain faced wartime debt and overseas competition. Agricultural production had expanded outside Europe during the war; European recovery then brought extra output and lower grain prices. The consequences differed for importers, producers and workers.",
+        "recall": {
+          "prompt": "How did European grain recovery hurt producers overseas?",
+          "answer": "Added supply depressed prices in markets that overseas producers relied on."
+        }
+      },
+      {
+        "id": "hist-world-ford",
+        "title": "Assembly lines and mass consumption",
+        "section": "§3.3",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Henry Ford used a moving assembly line and broke production into repetitive jobs. Standardization lowered the time and cost per car while often making work more intense and monotonous. Wages, credit and advertising helped expand mass consumption.",
+        "recall": {
+          "prompt": "What trade-off came with Ford’s assembly-line production?",
+          "answer": "Lower costs and higher output came with stricter, repetitive work at machine-set speeds."
+        }
+      },
+      {
+        "id": "hist-world-depression",
+        "title": "Why the Great Depression spread",
+        "section": "§3.4",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Agricultural overproduction depressed prices. As lending from the United States fell and its banking crisis deepened, credit dried up abroad. Lower spending and tariffs further reduced markets, so falling demand, unemployment and debt reinforced each other.",
+        "recall": {
+          "prompt": "Why did a US credit shock travel internationally?",
+          "answer": "Other economies depended on US loans and demand for exports."
+        }
+      },
+      {
+        "id": "hist-world-india-depression",
+        "title": "The Depression in India",
+        "section": "§3.5",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Peasants sold crops at lower prices but still faced fixed revenue or debt obligations. Exports and imports fell, and some rural households had to borrow or sell assets. People with secure cash incomes did not face the same impact as indebted producers.",
+        "recall": {
+          "prompt": "Why could debt get harder to repay even if the amount owed stayed unchanged?",
+          "answer": "Farmers received less money for each unit of crop they sold."
+        }
+      },
+      {
+        "id": "hist-world-second-war",
+        "title": "Rebuilding after the Second World War",
+        "section": "§4 opening",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Wartime destruction made stable reconstruction a priority. The experience of depression and world conflict encouraged policies aimed at employment, stable exchange and cooperation rather than leaving recovery entirely to markets.",
+        "recall": {
+          "prompt": "Why did earlier economic instability shape plans for rebuilding?",
+          "answer": "The Depression showed that prolonged unemployment and financial crises could undermine societies and international cooperation."
+        }
+      },
+      {
+        "id": "hist-world-bretton",
+        "title": "Bretton Woods institutions and exchange rates",
+        "section": "§4.1",
+        "scope": [
+          "project"
+        ],
+        "lesson": "The 1944 Bretton Woods conference designed a framework for post-war economic stability. The IMF dealt with external payment difficulties, and the World Bank supported reconstruction and development. Fixed exchange relationships were organized around the US dollar, convertible to gold at an agreed rate.",
+        "recall": {
+          "prompt": "Which institution was meant to address external payment difficulties?",
+          "answer": "The International Monetary Fund (IMF)."
+        }
+      },
+      {
+        "id": "hist-world-growth",
+        "title": "Growth in the early post-war decades",
+        "section": "§4.2",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Western economies and Japan expanded rapidly in the early post-war period, supported by rising trade, technology and employment. The gains were uneven, especially for former colonies trying to meet their own development needs.",
+        "recall": {
+          "prompt": "Why does aggregate post-war growth not prove that all countries benefited equally?",
+          "answer": "Trade and output growth were concentrated unevenly, and countries differed in wealth, capacity and influence."
+        }
+      },
+      {
+        "id": "hist-world-decolon",
+        "title": "Decolonization, dependency and the G-77",
+        "section": "§4.3",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Newly independent countries needed development resources and faced continued economic dependence. The G-77 called for a New International Economic Order, seeking better prices and market access and greater control over natural resources.",
+        "recall": {
+          "prompt": "What was one aim of the proposed New International Economic Order?",
+          "answer": "Fairer trade conditions or greater control by developing countries over their resources."
+        }
+      },
+      {
+        "id": "hist-world-shift",
+        "title": "The end of Bretton Woods and new production networks",
+        "section": "§4.4",
+        "scope": [
+          "project"
+        ],
+        "lesson": "The fixed-rate system gave way to floating exchange rates as confidence in dollar-gold convertibility weakened. Production later spread to lower-wage locations through multinational companies. Investigate one product by tracing where it was designed, made and sold.",
+        "recall": {
+          "prompt": "What difference separates fixed and floating exchange rates?",
+          "answer": "Fixed rates target an agreed exchange value; floating rates can change with foreign-exchange markets."
+        }
+      },
+      {
+        "id": "hist-world-project",
+        "title": "Project checklist: follow a product from source to buyer",
+        "section": "CBSE Annexure III B",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Choose one familiar product, such as a shirt. Ask how capital, labour, technology and transport connect production and consumption, and who benefits or bears costs. Checklist: assign roles under teacher supervision; create a dated route or process diagram; use at least two documented sources; compare a historical and a modern connection; note one limitation; cite evidence and prepare a short explanation.",
+        "recall": {
+          "prompt": "How do the three disciplines contribute different evidence?",
+          "answer": "History traces change over time, geography maps transport links and economics tracks production decisions and effects on groups."
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "hist-world-q-network",
+        "topic": "hist-world-silk",
+        "kind": "objective",
+        "prompt": "A route carries silk, pottery and religious travellers across many centuries. What is the best conclusion?",
+        "options": [
+          "It supported cultural and commercial exchange.",
+          "It was a single route owned by one empire.",
+          "Only silk moved on it.",
+          "It was too early for ideas to circulate."
+        ],
+        "answer": 0,
+        "explanation": "Several connected routes transported commodities and people carrying beliefs.",
+        "distractors": [
+          "Correct: the example includes both types of movement.",
+          "The routes crossed changing political boundaries.",
+          "Pottery and people also travelled.",
+          "Ideas could travel without modern technologies."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-world-q-food",
+        "topic": "hist-world-food",
+        "kind": "objective",
+        "prompt": "A staple crop replaces several foods in low-income diets. What lesson from nineteenth-century Ireland best applies?",
+        "options": [
+          "All imported crops inevitably fail.",
+          "A productive crop can support people but dependence magnifies disease losses.",
+          "Poor households cannot benefit from new foods.",
+          "The potato arrived in Europe from Asia."
+        ],
+        "answer": 1,
+        "explanation": "The crop helped sustain many households, but dependence made harvest failure disastrous.",
+        "distractors": [
+          "Failure is not inevitable.",
+          "Correct: both benefit and vulnerability matter.",
+          "Cheaper or more available food can help.",
+          "The potato originated in the Americas."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-world-q-disease",
+        "topic": "hist-world-disease",
+        "kind": "objective",
+        "prompt": "Which pair correctly gives a historical process and its effect on conquest in the Americas?",
+        "options": [
+          "Smallpox epidemics → weakened resistance through high mortality",
+          "Silver imports → gave Europeans immunity to all diseases",
+          "Silk Routes → created the potato blight",
+          "Refrigerated shipping → initiated early Spanish conquest"
+        ],
+        "answer": 0,
+        "explanation": "Communities with little prior exposure suffered severely when smallpox spread.",
+        "distractors": [
+          "Correct: epidemics contributed to conquest.",
+          "Silver does not confer immunity.",
+          "These processes are unrelated.",
+          "Refrigerated shipping came centuries later."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-world-q-routes-two",
+        "topic": "hist-world-silk",
+        "kind": "written",
+        "prompt": "Give two distinct examples of exchange along the Silk Routes: one commercial and one cultural.",
+        "marks": 2,
+        "model": "Chinese silks moved west through trading networks. Buddhist teachings also travelled through parts of Asia with people who used those routes.",
+        "groups": [
+          {
+            "label": "One commercial example",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Chinese silk travelled westward.",
+                "marks": 1
+              },
+              {
+                "text": "Textiles or spices from India or Southeast Asia moved through the routes.",
+                "marks": 1
+              },
+              {
+                "text": "Gold or silver flowed from Europe toward Asia as part of exchange.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "One cultural example",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Buddhist teachings spread along Asian routes.",
+                "marks": 1
+              },
+              {
+                "text": "Christian missionaries travelled along connected routes.",
+                "marks": 1
+              },
+              {
+                "text": "Muslim preachers travelled across connected trading regions.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-world-q-food-three",
+        "topic": "hist-world-food",
+        "kind": "written",
+        "prompt": "Use the potato to explain one pre-modern global food exchange and one benefit and one vulnerability it produced in Europe.",
+        "marks": 3,
+        "model": "The potato moved from the Americas to Europe after transatlantic contact. It provided food for poorer households, but heavy reliance on it left some regions, especially Ireland, severely exposed to blight.",
+        "groups": [
+          {
+            "label": "Direction and context",
+            "cap": 1,
+            "points": [
+              {
+                "text": "The potato originated in the Americas and spread to Europe after contact across the Atlantic.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Benefit",
+            "cap": 1,
+            "points": [
+              {
+                "text": "It offered plentiful or affordable food that could sustain poorer households.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Vulnerability",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Dependence on the potato intensified the impact of crop disease or the famine in Ireland.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-world-q-contacts-five",
+        "topic": "hist-world-disease",
+        "kind": "written",
+        "prompt": "Explain five distinct ways connections before the nineteenth century changed the lives of people in distant regions. Include effects beyond goods.",
+        "marks": 5,
+        "model": "Trade moved silk and spices, while routes carried new beliefs such as Buddhism. American crops spread to other continents and changed diets. Smallpox brought lethal epidemics to the Americas. American silver then financed wider European trade with Asia.",
+        "groups": [
+          {
+            "label": "Five distinct processes",
+            "cap": 5,
+            "points": [
+              {
+                "text": "Goods such as Asian silk, textiles, spices or pottery reached distant markets.",
+                "marks": 1
+              },
+              {
+                "text": "Beliefs or knowledge spread with missionaries, teachers, pilgrims or traders.",
+                "marks": 1
+              },
+              {
+                "text": "Crops from the Americas, such as potatoes or maize, changed diets abroad.",
+                "marks": 1
+              },
+              {
+                "text": "Pathogens such as smallpox spread to people with little prior immunity, worsening mortality or weakening resistance to conquest.",
+                "marks": 1
+              },
+              {
+                "text": "American silver connected mining, European commerce and trade with Asia.",
+                "marks": 1
+              },
+              {
+                "text": "New settlement or plantation patterns linked the Americas to demand and labour flows elsewhere.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-world-q-irish",
+        "topic": "hist-world-food",
+        "kind": "date",
+        "prompt": "Which years are given for the Great Irish Potato Famine in the chapter’s illustration caption?",
+        "answer": "1845–1849"
+      },
+      {
+        "id": "hist-world-q-irish-rev",
+        "topic": "hist-world-food",
+        "kind": "date",
+        "prompt": "Which event is dated 1845–1849 in the chapter’s illustrated account of staple-crop failure?",
+        "answer": "Great Irish Potato Famine"
+      }
+    ]
+  },
+  {
+    "id": "hist-industry",
+    "discipline": "History",
+    "title": "The Age of Industrialisation",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess304.pdf",
+    "topics": [
+      {
+        "id": "hist-industry-proto",
+        "title": "Production before factories",
+        "section": "§1",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Merchants supplied materials to rural households that spun or wove for distant markets. Town guilds could restrict entry, while country households sought extra income. Large-scale production for markets therefore existed before work moved into factories.",
+        "recall": {
+          "prompt": "What makes proto-industrialization different from factory production?",
+          "answer": "Much of the work took place in dispersed households rather than a centralized factory."
+        }
+      },
+      {
+        "id": "hist-industry-factory",
+        "title": "Why factories emerged",
+        "section": "§1.1",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "New machinery could raise output and bring stages of cotton production together. Factories gathered machinery and workers under one roof, where owners could supervise quality and regulate work time more closely.",
+        "recall": {
+          "prompt": "What advantage did centralization give owners apart from higher output?",
+          "answer": "It made quality control and supervision easier."
+        }
+      },
+      {
+        "id": "hist-industry-pace",
+        "title": "Industrialization was uneven",
+        "section": "§1.2",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Cotton was an early lead industry, followed by rapid growth in iron and steel as railways expanded. Many workers and producers still used older technologies or worked outside the new industries. Industrialization spread unevenly instead of transforming everything at once.",
+        "recall": {
+          "prompt": "Why is growth in cotton mills not enough to describe the whole economy?",
+          "answer": "Many other occupations remained small-scale or used different technology."
+        }
+      },
+      {
+        "id": "hist-industry-hand",
+        "title": "When employers still wanted hand labour",
+        "section": "§2",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Labour was plentiful in parts of Britain, machinery was expensive, and seasonal demand made hiring temporary workers useful. Hand craft also suited varied designs and fine finish. In conditions of labour scarcity, such as in parts of the United States, incentives for mechanical production differed.",
+        "recall": {
+          "prompt": "Why would a firm with seasonal sales postpone machinery purchases?",
+          "answer": "Machines cost money even when idle; temporary hiring can expand or contract with demand."
+        }
+      },
+      {
+        "id": "hist-industry-workers",
+        "title": "Workers, unemployment and insecurity",
+        "section": "§2.1",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Moving to a town did not guarantee a job. Personal connections mattered, work might be seasonal, and wages did not describe how many weeks a person actually worked. Some workers resisted labour-saving machines because they feared losing jobs.",
+        "recall": {
+          "prompt": "Why can a daily wage overstate a worker’s standard of living?",
+          "answer": "Seasonal employment or long spells without work reduce actual annual earnings."
+        }
+      },
+      {
+        "id": "hist-industry-textiles",
+        "title": "Indian textiles and older trade networks",
+        "section": "§3.1",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Indian cotton and silk textiles had been widely traded. Merchants, bankers and ports connected inland weavers with overseas markets. As European companies gained power, some older ports and merchants lost ground to routes and settlements that those companies controlled.",
+        "recall": {
+          "prompt": "Name one group besides weavers that helped organize exports.",
+          "answer": "Merchants, bankers or intermediaries provided credit and trade connections."
+        }
+      },
+      {
+        "id": "hist-industry-weavers",
+        "title": "The Company and the gomasthas",
+        "section": "§3.2",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "The East India Company used paid agents to supervise weavers and arrange deliveries. Advances bound some producers to the Company, narrowing their ability to sell elsewhere. Clashes followed when agents imposed demands unfamiliar to earlier local trade relationships.",
+        "recall": {
+          "prompt": "Why could receiving an advance limit a weaver’s freedom?",
+          "answer": "It could oblige the weaver to deliver to the Company rather than choose another buyer."
+        }
+      },
+      {
+        "id": "hist-industry-manchester",
+        "title": "Manchester imports and the weavers’ squeeze",
+        "section": "§3.3",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "British manufactured cloth reached India in large quantities, increasing competition for local producers. The US Civil War disrupted cotton supplies, increasing demand for Indian raw cotton and raising input costs. Some weavers faced the double pressure of cheaper competing cloth and more expensive thread.",
+        "recall": {
+          "prompt": "What two pressures squeezed Indian weavers’ margins?",
+          "answer": "Competition from inexpensive imports and more expensive raw material."
+        }
+      },
+      {
+        "id": "hist-industry-mills",
+        "title": "The rise of Indian mills",
+        "section": "§4 opening",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Cotton mills appeared in Bombay in the mid-nineteenth century, and jute mills grew in Bengal. Factories spread across selected cities rather than evenly across India. Ports, capital and access to materials helped shape their locations.",
+        "recall": {
+          "prompt": "Which fibre was associated especially with the early mills of Bengal?",
+          "answer": "Jute."
+        }
+      },
+      {
+        "id": "hist-industry-entrepreneurs",
+        "title": "Industrialists and capital",
+        "section": "§4.1",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Businesspeople such as Dwarkanath Tagore, Dinshaw Petit and Jamsetji Tata accumulated capital in commerce or other enterprises. Trade experience and networks helped some shift into industry, although European managing agencies controlled important sectors.",
+        "recall": {
+          "prompt": "How could commerce help start a factory?",
+          "answer": "It provided capital, business experience and connections for investing in mills and managing trade."
+        }
+      },
+      {
+        "id": "hist-industry-jobbers",
+        "title": "How factories recruited workers",
+        "section": "§4.2",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Many workers came from nearby districts but retained rural ties. Mill owners often relied on jobbers to recruit workers through personal networks. Jobbers could secure work and sometimes housing or support, but their position also gave them influence over workers.",
+        "recall": {
+          "prompt": "What was a jobber’s main recruiting role?",
+          "answer": "To find and bring workers to a factory, often through village or personal connections."
+        }
+      },
+      {
+        "id": "hist-industry-war",
+        "title": "War changes Indian industrial markets",
+        "section": "§5",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "War reduced some British imports and increased government demand for items such as cloth and jute sacks. Indian mills faced more orders, worked longer hours and expanded some lines of production. Temporary wartime demand and longer-term industrial change are not the same thing.",
+        "recall": {
+          "prompt": "How did the First World War help Indian mills sell more?",
+          "answer": "It reduced import competition while opening demand for war supplies."
+        }
+      },
+      {
+        "id": "hist-industry-small",
+        "title": "Why small and handloom production survived",
+        "section": "§5.1",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "The factory sector did not employ most industrial workers. Some handloom producers improved productivity using tools such as the fly shuttle, while retaining advantages in specialized and varied fabrics. Adaptation helped craft and factory production coexist.",
+        "recall": {
+          "prompt": "What did the fly shuttle change for many weavers?",
+          "answer": "It made weaving faster, allowing more output per worker."
+        }
+      },
+      {
+        "id": "hist-industry-advertising",
+        "title": "Labels, calendars and the market for goods",
+        "section": "§6",
+        "scope": [
+          "periodic"
+        ],
+        "lesson": "Manufacturers used recognizable brands, illustrated labels and calendars to build trust and demand. Some imagery tied goods to religious or cultural familiarity. Swadeshi campaigns gave choosing Indian goods a political meaning as well as a commercial one.",
+        "recall": {
+          "prompt": "Why did printed labels and images matter to sellers?",
+          "answer": "They helped customers recognize a product and feel trust or an emotional connection to it."
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "hist-industry-q-older-production",
+        "topic": "hist-industry-proto",
+        "kind": "objective",
+        "prompt": "Which example describes proto-industrial production?",
+        "options": [
+          "A merchant supplies yarn to village households for cloth sold in distant markets.",
+          "A landlord grows grain only for family use.",
+          "A company installs all workers and machines in one building.",
+          "A town craft guild prohibits outsiders from making goods."
+        ],
+        "answer": 0,
+        "explanation": "Dispersed households making goods for a wider market under merchant coordination fit proto-industrialization.",
+        "distractors": [
+          "Correct: the pattern is rural, dispersed and market-oriented.",
+          "Production for own use is not the pattern described.",
+          "This is centralized factory production.",
+          "Guild barriers helped encourage the move to the countryside."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-industry-q-small-two",
+        "topic": "hist-industry-small",
+        "kind": "written",
+        "prompt": "Explain two reasons that handloom production did not disappear immediately when mills grew.",
+        "marks": 2,
+        "model": "Some weavers adopted the fly shuttle, which raised productivity. Others filled demand for specialized designs or fine fabrics that standardized mills did not serve well.",
+        "groups": [
+          {
+            "label": "Two distinct reasons",
+            "cap": 2,
+            "points": [
+              {
+                "text": "The fly shuttle or other adaptations raised handloom productivity.",
+                "marks": 1
+              },
+              {
+                "text": "Handlooms supplied specialized designs or fine fabrics that standardized mills did not readily reproduce.",
+                "marks": 1
+              },
+              {
+                "text": "Hand production could flexibly make varied or short-run orders that were uneconomical for machine production.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hist-print",
+    "discipline": "History",
+    "title": "Print Culture and the Modern World",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess305.pdf",
+    "topics": [
+      {
+        "id": "hist-print-east-asia",
+        "title": "Woodblock printing in China",
+        "section": "§1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Printers carved characters on wooden blocks, inked them and transferred the impression onto paper. In China, the state’s examination system supported demand for printed books. Later urban readers and commercial publishers extended print beyond official use.",
+        "recall": {
+          "prompt": "How did civil-service examinations encourage Chinese printing?",
+          "answer": "They created a large organized demand for books needed by examination candidates."
+        }
+      },
+      {
+        "id": "hist-print-japan",
+        "title": "Print reaches Japan",
+        "section": "§1.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Buddhist printing came to Japan from China. Printed texts and art later circulated in urban settings; illustrated works could portray ordinary city life as well as religious themes. This shows a technology first used in one setting developing many audiences.",
+        "recall": {
+          "prompt": "Which channel helped carry early printing to Japan?",
+          "answer": "Buddhist contact with China."
+        }
+      },
+      {
+        "id": "hist-print-europe",
+        "title": "From manuscripts to woodblocks in Europe",
+        "section": "§2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Before movable-type printing spread, European manuscripts were copied by hand. Rising demand put pressure on relatively slow and costly copying. Woodblocks already served purposes such as printing cards and images, while paper made new methods practical.",
+        "recall": {
+          "prompt": "What obstacle did manuscript copying create as demand grew?",
+          "answer": "Each copy took considerable skilled time, so supply was slow and costly to expand."
+        }
+      },
+      {
+        "id": "hist-print-gutenberg",
+        "title": "Movable type and Gutenberg",
+        "section": "§2.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Gutenberg adapted techniques for casting letters and used a press to print by arranging reusable metal type. Whole pages no longer had to be copied by hand or carved anew as one block. His Bible illustrates both increased reproducibility and the continued prestige of fine book-making.",
+        "recall": {
+          "prompt": "Why was reusable type useful?",
+          "answer": "Individual letters could be rearranged for different pages and books."
+        }
+      },
+      {
+        "id": "hist-print-readers",
+        "title": "Print and a new reading public",
+        "section": "§3.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "More copies reduced barriers to access, but not everyone could read. Some publishers used illustrated ballads and folk tales, and readers could share them aloud in groups. Print and oral culture therefore worked together rather than one replacing the other completely.",
+        "recall": {
+          "prompt": "How could printed books reach people who could not read?",
+          "answer": "They could hear them read aloud or follow illustrations and performances."
+        }
+      },
+      {
+        "id": "hist-print-luther",
+        "title": "Print, religious debate and the Reformation",
+        "section": "§3.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Printed copies of Martin Luther’s criticisms spread beyond a local discussion and helped fuel religious reform. The possibility of quick circulation worried religious and political authorities because ideas became harder to control. Printing magnified both dissent and responses to it.",
+        "recall": {
+          "prompt": "Why did print make a local religious dispute more consequential?",
+          "answer": "Multiple copies could carry arguments rapidly to readers far beyond the original place."
+        }
+      },
+      {
+        "id": "hist-print-dissent",
+        "title": "Readers can interpret texts differently",
+        "section": "§3.3",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "An Italian miller, Menocchio, drew conclusions from books that did not fit Church teaching. The case illustrates that access to books could lead readers to make new and sometimes unwelcome interpretations. Church censorship was one attempt to control such circulation.",
+        "recall": {
+          "prompt": "What does Menocchio’s case teach about readers?",
+          "answer": "Readers can combine texts with their own experiences and reach conclusions that authorities reject."
+        }
+      },
+      {
+        "id": "hist-print-mania",
+        "title": "Cheaper print and reading habits",
+        "section": "§4",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "As literacy grew in parts of Europe, cheap print reached wider audiences. Chapbooks, almanacs and periodicals offered entertaining, practical and political information. Regular issues made reading part of everyday life for more people.",
+        "recall": {
+          "prompt": "How is a periodical different from one standalone book?",
+          "answer": "A periodical appears at intervals, providing recurring issues and changing content."
+        }
+      },
+      {
+        "id": "hist-print-tyrants",
+        "title": "Books, debate and social improvement",
+        "section": "§4.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Some writers saw print as a way to spread knowledge, expose injustice and challenge inherited authority. Public debate could grow when readers shared books and pamphlets. These were hopes for print, not proof that every publication was liberating or accurate.",
+        "recall": {
+          "prompt": "What political potential did Enlightenment writers see in print?",
+          "answer": "It allowed ideas and criticism to circulate beyond established authorities."
+        }
+      },
+      {
+        "id": "hist-print-revolution",
+        "title": "Print and the French Revolution",
+        "section": "§4.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Print helped spread Enlightenment arguments, encouraged debate and carried satire that questioned royal authority. It also circulated texts opposed to reform. Printing helped create conditions for criticism but cannot by itself explain why the Revolution occurred.",
+        "recall": {
+          "prompt": "Why should you avoid saying print alone caused the Revolution?",
+          "answer": "Print spread competing ideas, and political and social events also shaped the Revolution."
+        }
+      },
+      {
+        "id": "hist-print-audiences",
+        "title": "Children, women and workers as audiences",
+        "section": "§5.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Expanded schooling helped build a market for children’s books. Women increasingly figured as both readers and writers, while lending libraries and new reading opportunities reached some workers. Different audiences encouraged different kinds of publication.",
+        "recall": {
+          "prompt": "Why did publishers begin making books specifically for children?",
+          "answer": "Wider schooling increased the number of young readers and the demand for suitable material."
+        }
+      },
+      {
+        "id": "hist-print-machines",
+        "title": "Faster presses and cheaper editions",
+        "section": "§5.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Machine improvements such as power-driven cylindrical presses increased output, and later techniques improved colour printing and production. Publishers reached new readers with serial instalments, affordable editions and wider distribution. The technology and the marketing worked together.",
+        "recall": {
+          "prompt": "How could publishing a story in instalments widen access?",
+          "answer": "Readers could buy smaller issues over time instead of paying for an entire book at once."
+        }
+      },
+      {
+        "id": "hist-print-manuscripts",
+        "title": "Manuscripts in India",
+        "section": "§6.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Texts could be copied on palm leaves or handmade paper and valued for design and scholarship. Copying took time, scripts could be difficult to read and fragile materials needed care. Access to learning could also rely on listening and memorizing.",
+        "recall": {
+          "prompt": "Name one practical difference between manuscripts and printed copies.",
+          "answer": "A manuscript is copied by hand; a press can produce many matching copies from the same setting."
+        }
+      },
+      {
+        "id": "hist-print-arrival",
+        "title": "Early printing in India",
+        "section": "§6.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Portuguese missionaries brought presses to Goa in the sixteenth century. Printed works appeared in several languages; later newspapers circulated commercial information and public criticism. James Augustus Hickey’s Bengal Gazette began in 1780.",
+        "recall": {
+          "prompt": "What became possible as periodical publishing grew?",
+          "answer": "Repeated public circulation of news, debate and information."
+        }
+      },
+      {
+        "id": "hist-print-reform",
+        "title": "Print and public religious debate in India",
+        "section": "§7",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Reformers and their opponents used printed tracts, translations and newspapers to argue about religious and social practice. Publication in languages understood by readers widened participation. Hindu and Muslim publishers used print for different reform, debate and education purposes.",
+        "recall": {
+          "prompt": "Why did familiar languages matter for public debate?",
+          "answer": "They let more people understand and respond rather than leaving discussion to a narrow scholarly readership."
+        }
+      },
+      {
+        "id": "hist-print-publishing",
+        "title": "New things to read and see",
+        "section": "§8",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Novels, lyrics, essays, visual prints, cartoons and caricatures gave readers new ways to discuss everyday life and politics. Cheap images and printed calendars brought visual material into homes and public spaces. Satire could criticize powerful figures through images rather than argument alone.",
+        "recall": {
+          "prompt": "How can a printed cartoon shape public opinion?",
+          "answer": "A recognizable visual joke can make criticism memorable and accessible."
+        }
+      },
+      {
+        "id": "hist-print-women",
+        "title": "Women write about their own experiences",
+        "section": "§8.1",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Debates over women’s education did not prevent all women from reading or writing. Rashsundari Devi learned at home and wrote an autobiography; writers such as Tarabai Shinde challenged forms of inequality. Print made experiences that could be dismissed as private available to wider audiences.",
+        "recall": {
+          "prompt": "Why do autobiographies matter for the history of reading?",
+          "answer": "They preserve accounts of who read or wrote, how they learned, and the restrictions they faced."
+        }
+      },
+      {
+        "id": "hist-print-poor",
+        "title": "Print beyond wealthy readers",
+        "section": "§8.2",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Inexpensive books and libraries widened access in some places. Jyotiba Phule and later writers used print to criticize caste inequality. Workers also wrote about exploitation and built reading communities, showing that poorer people were sometimes creators rather than only consumers.",
+        "recall": {
+          "prompt": "How did print give some marginalized groups more public voice?",
+          "answer": "It let them circulate their own experiences or critiques of inequality to readers beyond their immediate community."
+        }
+      },
+      {
+        "id": "hist-print-censorship",
+        "title": "Colonial censorship and nationalist newspapers",
+        "section": "§9",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Authorities increasingly tried to restrict reports and criticism. The Vernacular Press Act of 1878 targeted Indian-language publications and gave the government tools to act against content it disliked. Nationalist publications nonetheless continued to report opposition and criticize repression.",
+        "recall": {
+          "prompt": "Why were Indian-language newspapers important political targets?",
+          "answer": "They could reach local readers and spread criticism beyond English-speaking audiences."
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "hist-print-q-audience",
+        "topic": "hist-print-readers",
+        "kind": "objective",
+        "prompt": "A printer makes a cheap picture ballad that one literate buyer reads aloud to neighbours. What does this show?",
+        "options": [
+          "Oral and print culture could reinforce each other.",
+          "Only literate people could encounter print.",
+          "Printing ended all oral performance.",
+          "Illustrations always replace the written text."
+        ],
+        "answer": 0,
+        "explanation": "A printed object reaches listeners through shared reading and pictures.",
+        "distractors": [
+          "Correct: the two practices operate together.",
+          "Listening allowed non-readers to encounter material.",
+          "Reading aloud itself is an oral performance.",
+          "The visual and written material can coexist."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "hist-print-q-reformation",
+        "topic": "hist-print-luther",
+        "kind": "objective",
+        "prompt": "Assertion: Printing increased the reach of religious critics. Reason: Presses could make many copies of the same argument for distribution.",
+        "options": [
+          "Both are true and R explains A",
+          "Both are true but R does not explain A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "answer": 0,
+        "explanation": "Reproducibility allowed an argument to travel and reach wider audiences.",
+        "distractors": [
+          "Correct: R gives the mechanism.",
+          "The mechanism is directly explanatory.",
+          "The reason is true.",
+          "The assertion is also true."
+        ],
+        "format": "Assertion–reason"
+      },
+      {
+        "id": "hist-print-q-sequence",
+        "topic": "hist-print-censorship",
+        "kind": "objective",
+        "prompt": "Which sequence is earliest to latest?",
+        "options": [
+          "Gutenberg’s press → Hickey’s Bengal Gazette → Vernacular Press Act",
+          "Vernacular Press Act → Gutenberg’s press → Hickey’s Bengal Gazette",
+          "Hickey’s Bengal Gazette → Vernacular Press Act → Gutenberg’s press",
+          "Gutenberg’s press → Vernacular Press Act → Hickey’s Bengal Gazette"
+        ],
+        "answer": 0,
+        "explanation": "The events belong to the fifteenth century, 1780 and 1878 respectively.",
+        "distractors": [
+          "Correct: both Indian events follow Gutenberg and the Act comes last.",
+          "The Act was last.",
+          "Gutenberg came first.",
+          "Hickey’s Gazette preceded the Act."
+        ],
+        "format": "Chronology"
+      },
+      {
+        "id": "hist-print-q-caption",
+        "topic": "hist-print-publishing",
+        "kind": "objective",
+        "prompt": "A cheap calendar shows a memorable caricature of an official. Why could this transmit criticism beyond a formal essay?",
+        "options": [
+          "It makes the message more accessible through a familiar visual form.",
+          "Calendars had no political uses.",
+          "Caricatures require full formal literacy.",
+          "The picture proves every claim it makes."
+        ],
+        "answer": 0,
+        "explanation": "Visual humour on widely circulated objects can be understood or discussed without a long text.",
+        "distractors": [
+          "Correct: images and a common medium can widen access.",
+          "The example shows a possible political use.",
+          "A viewer may understand caricatures without reading an essay.",
+          "Images do not verify claims."
+        ],
+        "format": "Visual description"
+      },
+      {
+        "id": "hist-print-q-copy-two",
+        "topic": "hist-print-gutenberg",
+        "kind": "written",
+        "prompt": "Compare handwritten manuscripts with movable-type books on production and access. Give one contrast on each.",
+        "marks": 2,
+        "model": "A scribe had to copy each manuscript separately; printers reused arranged type for multiple impressions. More printed copies could reduce price and widen access, although literacy still mattered.",
+        "groups": [
+          {
+            "label": "Production contrast",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Manuscripts were copied individually by hand; printed books could produce many copies from reusable settings.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Access contrast",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Slow manuscript copying limited supply, while more printed copies could lower price and reach a wider public.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-print-q-france-three",
+        "topic": "hist-print-revolution",
+        "kind": "written",
+        "prompt": "Explain two ways print encouraged political criticism before the French Revolution and one reason print cannot be treated as its only cause.",
+        "marks": 3,
+        "model": "Works by Enlightenment thinkers questioned inherited authority and encouraged debate. Cheap satire undermined respect for royals. Readers received competing arguments, and political and economic conditions also mattered.",
+        "groups": [
+          {
+            "label": "Two different mechanisms",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Enlightenment works circulated reasoned criticism of established authority.",
+                "marks": 1
+              },
+              {
+                "text": "Printed arguments gave readers shared material for public discussion and disagreement.",
+                "marks": 1
+              },
+              {
+                "text": "Caricatures and satire portrayed royalty or privilege critically, undermining reverence.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "One causal limitation",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Print also carried conservative or conflicting arguments, so it did not determine what every reader believed.",
+                "marks": 1
+              },
+              {
+                "text": "Wider political, social or economic conditions helped cause the Revolution; printing alone cannot account for it.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-print-q-india-five",
+        "topic": "hist-print-reform",
+        "kind": "written",
+        "prompt": "Explain how print widened public debate in India in three ways, and explain two colonial responses that limited political writing.",
+        "marks": 5,
+        "model": "Vernacular publishing brought debates to wider language audiences. Reformers and opponents exchanged arguments about social customs, and newspapers helped circulate political criticism. The Vernacular Press Act targeted Indian-language papers; wartime controls separately required some newspapers to furnish financial securities.",
+        "groups": [
+          {
+            "label": "Any three distinct ways debate widened",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Publishing in familiar languages brought arguments to readers beyond a narrow elite.",
+                "marks": 1
+              },
+              {
+                "text": "Printed tracts and exchanges let reformers and opponents respond to each other publicly.",
+                "marks": 1
+              },
+              {
+                "text": "Newspapers shared political news and criticism across places and over time.",
+                "marks": 1
+              },
+              {
+                "text": "Women’s writing or anti-caste works put previously marginalized experiences into public view.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Any two distinct colonial responses",
+            "cap": 2,
+            "points": [
+              {
+                "text": "The Vernacular Press Act of 1878 expanded censorship of Indian-language publications, including the possibility of confiscating presses after warnings.",
+                "marks": 1
+              },
+              {
+                "text": "Defence of India Rules during the First World War required some newspapers to furnish financial securities, and some closed rather than comply.",
+                "marks": 1
+              },
+              {
+                "text": "Wartime censorship during the Second World War restricted reporting on war-related topics and could suppress reports about the Quit India movement.",
+                "marks": 1
+              },
+              {
+                "text": "Political writers could be punished personally, as when Tilak was imprisoned in 1908 after his reporting and criticism in Kesari.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-print-q-press-case",
+        "topic": "hist-print-readers",
+        "kind": "case",
+        "prompt": "Case: A pamphlet takes two journeys",
+        "passage": "In a European town, a printer produces many copies of a cheap pamphlet. A reader buys one and reads it to neighbours who cannot read. Copies are discussed in another town the next week. A local authority worries that criticism of existing institutions is spreading faster than officials can answer.",
+        "questions": [
+          {
+            "id": "hist-print-q-press-case-a",
+            "topic": "hist-print-readers",
+            "kind": "objective",
+            "prompt": "Which action helps the pamphlet reach non-readers?",
+            "options": [
+              "A neighbour reads it aloud.",
+              "Officials change the laws.",
+              "A press moves to another town.",
+              "The pamphlet becomes costly."
+            ],
+            "answer": 0,
+            "explanation": "The passage explicitly pairs reading aloud with listeners who cannot read.",
+            "distractors": [
+              "Correct: hearing solves the access barrier described.",
+              "No law changes are mentioned.",
+              "Copies travel; the press is not said to travel.",
+              "The pamphlet is cheap."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "hist-print-q-press-case-b",
+            "topic": "hist-print-tyrants",
+            "kind": "objective",
+            "prompt": "Which information shows that influence was not confined to a single neighbourhood?",
+            "options": [
+              "A reader buys a copy.",
+              "The printer uses a machine.",
+              "Another town discusses copies.",
+              "Officials are worried."
+            ],
+            "answer": 2,
+            "explanation": "Discussion in another town is direct evidence of wider geographic reach.",
+            "distractors": [
+              "Purchase alone is local.",
+              "Machine use does not show where copies go.",
+              "Correct: the audience extends to another town.",
+              "Concern alone does not establish where discussion occurred."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "hist-print-q-press-case-c",
+            "topic": "hist-print-luther",
+            "kind": "written",
+            "prompt": "Explain one feature of print that helped criticism spread and one reason officials might seek to control it.",
+            "marks": 2,
+            "model": "A press makes many copies rapidly, enabling distribution across towns. Officials may censor print when its criticism threatens their institutions or authority.",
+            "groups": [
+              {
+                "label": "Spread mechanism",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Production of many reproducible copies makes wide and rapid distribution possible.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Reason for control",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Officials fear widespread criticism weakening their authority or spreading views they cannot easily regulate.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hist-print-q-luther",
+        "topic": "hist-print-luther",
+        "kind": "date",
+        "prompt": "In which year did Martin Luther publish his Ninety-Five Theses?",
+        "answer": "1517"
+      },
+      {
+        "id": "hist-print-q-gazette",
+        "topic": "hist-print-arrival",
+        "kind": "date",
+        "prompt": "In which year did Hickey’s Bengal Gazette begin?",
+        "answer": "1780"
+      },
+      {
+        "id": "hist-print-q-act",
+        "topic": "hist-print-censorship",
+        "kind": "date",
+        "prompt": "In which year was the Vernacular Press Act passed?",
+        "answer": "1878"
+      },
+      {
+        "id": "hist-print-q-act-rev",
+        "topic": "hist-print-censorship",
+        "kind": "date",
+        "prompt": "Which 1878 colonial law targeted Indian-language publications?",
+        "answer": "Vernacular Press Act"
+      },
+      {
+        "id": "hist-print-q-luther-rev",
+        "topic": "hist-print-luther",
+        "kind": "date",
+        "prompt": "Which German reformer wrote the Ninety-Five Theses in 1517?",
+        "answer": "Martin Luther"
+      },
+      {
+        "id": "hist-print-q-gazette-rev",
+        "topic": "hist-print-arrival",
+        "kind": "date",
+        "prompt": "Which newspaper began appearing under James Augustus Hickey in 1780?",
+        "answer": "Bengal Gazette"
+      }
+    ]
+  }
+]

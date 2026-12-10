@@ -1,0 +1,2465 @@
+[
+  {
+    "id": "geo-resources",
+    "title": "Resources and Development",
+    "discipline": "Geography",
+    "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf",
+    "topics": [
+      {
+        "id": "geo-resources-resource",
+        "title": "What makes something a resource?",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Nature alone does not create useful resources. A material becomes useful when people can identify a need for it, have technology to access it, can afford to use it, and consider its use acceptable. A mineral deposit with no workable extraction method illustrates the role of technology.",
+        "recall": {
+          "prompt": "Why is a mineral deposit not automatically a usable resource?",
+          "answer": "People need workable technology, affordable extraction and socially acceptable use to make it useful."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=1"
+      },
+      {
+        "id": "geo-resources-classify",
+        "title": "Ways to classify resources",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A resource can have several labels at once. Origin separates living-derived biotic resources from abiotic ones. Renewability asks whether supplies replenish. Ownership distinguishes individual, community, national and international resources. Development status distinguishes potential, developed, stock and reserves.",
+        "recall": {
+          "prompt": "How could you classify a village pasture on two different bases?",
+          "answer": "It is biotic by origin (the grass) and community-owned if residents share the pasture."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=1"
+      },
+      {
+        "id": "geo-resources-sustain",
+        "title": "Resource development and sustainable use",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Unplanned use can exhaust a resource, concentrate control among a few people and create problems such as pollution or land degradation. Sustainable development means using resources to meet present needs without undermining future generations. The 1992 Rio Earth Summit agreed Agenda 21; it also encouraged local action for sustainable development.",
+        "recall": {
+          "prompt": "Why is greener technology alone insufficient for sustainable development?",
+          "answer": "It still needs fair access and planning to avoid overuse or passing environmental costs to later generations."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=2"
+      },
+      {
+        "id": "geo-resources-planning",
+        "title": "Resource planning in India",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Uneven distribution makes planning essential. First identify and inventory resources through surveying, mapping and estimation. Next develop skills, technology and institutions to use them. Finally fit regional resource plans into wider national development plans. Resource-rich regions may still lack capital, technology or institutions.",
+        "recall": {
+          "prompt": "Place these in order: align with national plans, inventory resources, build capabilities.",
+          "answer": "Inventory resources → build technical and institutional capacity → align with national plans."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=3"
+      },
+      {
+        "id": "geo-resources-land",
+        "title": "Land resources and land-use categories",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Land supports farming, forests, settlement, grazing and transport. Physical factors such as relief, soil and climate influence use; population, technology and culture also matter. Common categories include forests, non-agricultural or barren land, uncultivated land excluding fallow, fallow and net sown area. Net sown area counts each field once even if multiple crops are grown in a year.",
+        "recall": {
+          "prompt": "A one-hectare plot grows wheat and later rice in one year. How much does it add to net sown and gross cropped area?",
+          "answer": "One hectare to net sown area; two hectares to gross cropped area."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=4"
+      },
+      {
+        "id": "geo-resources-land-degradation",
+        "title": "Land degradation and conservation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Mining can leave pits and waste, overgrazing strips vegetation, and poor drainage under excessive irrigation can raise salinity. Effluents can contaminate farmland. Match the treatment to the cause: manage grazing, replant disturbed land, improve drainage, stabilise dunes or treat effluent.",
+        "recall": {
+          "prompt": "Why might extra irrigation damage soil instead of helping it?",
+          "answer": "Excess water can waterlog land and leave salts behind when drainage is poor."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=6"
+      },
+      {
+        "id": "geo-resources-soil-formation",
+        "title": "Soil formation and composition",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Soil forms as rock weathers and organic matter accumulates, with organisms and time shaping the result. Climate, relief and parent material influence its layers and properties. Soil forms slowly, so loss of fertile topsoil can outpace replacement.",
+        "recall": {
+          "prompt": "Name four factors affecting soil formation.",
+          "answer": "Any four of parent material, relief, climate, organisms and time."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=6"
+      },
+      {
+        "id": "geo-resources-alluvial",
+        "title": "Alluvial soil: khadar and bangar",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "River deposits form alluvial soils over the northern plains and some eastern coastal deltas. Khadar is younger, regularly replenished floodplain alluvium; bangar is older alluvium, often on higher ground and with more calcareous nodules. Floods can renew productive soils as well as cause damage.",
+        "recall": {
+          "prompt": "Which is newer: khadar or bangar?",
+          "answer": "Khadar."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=7"
+      },
+      {
+        "id": "geo-resources-black",
+        "title": "Black soil and moisture retention",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Black, clay-rich soil occurs extensively in the Deccan Trap region. It retains moisture and develops cracks as it dries. The cracks help aerate the soil; the moisture retention suits crops such as cotton. Wet black soil can be hard to work because it is sticky.",
+        "recall": {
+          "prompt": "Why is high clay content useful to cotton growers in black-soil regions?",
+          "answer": "The soil holds moisture between rains."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=7"
+      },
+      {
+        "id": "geo-resources-red-laterite",
+        "title": "Red and yellow soils versus laterite",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Iron gives red soil its colour; hydrated forms can appear yellow. Red and yellow soils commonly develop on crystalline rocks in areas with relatively low rainfall. Laterite develops where high heat and heavy rainfall cause intense leaching. Managed laterite areas can support crops such as tea, coffee or cashew.",
+        "recall": {
+          "prompt": "What process explains the loss of nutrients from laterite?",
+          "answer": "Leaching: rainfall carries soluble nutrients downward or away."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=9"
+      },
+      {
+        "id": "geo-resources-arid-forest",
+        "title": "Arid and forest soils",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Arid soils are often sandy and salty, with little moisture or humus; lower kankar layers can restrict water movement. Forest soils vary with elevation and slope: some valley soils are fine and fertile, while steep upper slopes can be coarse; soils below snow-covered areas can be acidic and low in humus.",
+        "recall": {
+          "prompt": "Why is forest soil not the same everywhere in the mountains?",
+          "answer": "Relief, altitude and local conditions change the balance of weathering, organic matter, transport and erosion."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=9"
+      },
+      {
+        "id": "geo-resources-erosion",
+        "title": "Erosion and soil conservation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Running water can remove a broad layer of topsoil (sheet erosion) or cut channels that deepen into gullies. Wind can lift exposed dry soil. Contour ploughing and terraces slow runoff; strips of vegetation interrupt wind and water; shelter belts reduce wind speed.",
+        "recall": {
+          "prompt": "A slope steadily loses a thin surface layer but has no deep channels. What kind of erosion is this?",
+          "answer": "Sheet erosion."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=10"
+      },
+      {
+        "id": "geo-resources-soil-map",
+        "title": "Map work: major soil belts",
+        "scope": [
+          "map"
+        ],
+        "lesson": "Use a thematic soil map: look for the Himalayan belt, northern river plains, the desert in the northwest and the Deccan interior. Colour patches are approximate zones, not proof that one soil covers an entire state.",
+        "recall": {
+          "prompt": "Which two broad soil belts are associated with the northern river plains and the Maharashtra Deccan?",
+          "answer": "Alluvial soils in the plains; black soils over much of the Maharashtra Deccan."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess101.pdf#page=8"
+      }
+    ],
+    "items": [
+      {
+        "id": "geo-resources-o1",
+        "topic": "geo-resources-planning",
+        "kind": "objective",
+        "format": "MCQ",
+        "prompt": "A region has mineral deposits but no inventory, trained workers or transport plan. What should it do first?",
+        "options": [
+          "Survey and map the deposits",
+          "Ramp up extraction before surveying",
+          "Adopt national output targets without local estimates",
+          "Assume it is resource-poor"
+        ],
+        "answer": 0,
+        "explanation": "An inventory establishes the location, quantity and quality available for planning.",
+        "distractors": [
+          "B. Extraction before the inventory can waste resources.",
+          "C. National goals need reliable local data.",
+          "D. The problem is missing information, not proven scarcity."
+        ]
+      },
+      {
+        "id": "geo-resources-o2",
+        "topic": "geo-resources-land",
+        "kind": "objective",
+        "format": "Data interpretation",
+        "prompt": "Look at this data: a farm has 3 hectares cropped in season 1 and the same 3 hectares cropped again in season 2. What are its net sown and gross cropped areas?",
+        "options": [
+          "6 ha and 3 ha",
+          "3 ha and 3 ha",
+          "3 ha and 6 ha",
+          "6 ha and 6 ha"
+        ],
+        "answer": 2,
+        "explanation": "Net sown counts land once; gross cropped area counts each cropping of that land.",
+        "distractors": [
+          "A. These are reversed.",
+          "B. This ignores the second crop in gross area.",
+          "D. Net sown area must not count the plot twice."
+        ]
+      },
+      {
+        "id": "geo-resources-o3",
+        "topic": "geo-resources-erosion",
+        "kind": "objective",
+        "format": "Assertion–reason",
+        "prompt": "Assertion: Contour ploughing helps conserve soil on a slope. Reason: Ploughing along elevation contours slows runoff.",
+        "options": [
+          "Both are true, and the reason explains the assertion",
+          "Both are true, but the reason does not explain it",
+          "The assertion is true; the reason is false",
+          "The assertion is false; the reason is true"
+        ],
+        "answer": 0,
+        "explanation": "Water flows more slowly across contour ridges, so it carries away less soil.",
+        "distractors": [
+          "B. The mechanism directly explains the outcome.",
+          "C. The mechanism is true.",
+          "D. The assertion is true."
+        ]
+      },
+      {
+        "id": "geo-resources-o4",
+        "topic": "geo-resources-black",
+        "kind": "objective",
+        "format": "Matching",
+        "prompt": "Which soil-and-process pair is correctly matched?",
+        "options": [
+          "Alluvial — chiefly made by river deposition",
+          "Laterite — little or no leaching under heavy rain",
+          "Black — sandy and unable to hold water",
+          "Arid — always rich in humus"
+        ],
+        "answer": 0,
+        "explanation": "River-transported silt, sand and clay form alluvial soils.",
+        "distractors": [
+          "B. Intense leaching is typical of laterite formation.",
+          "C. Black soil is clay-rich and moisture-retentive.",
+          "D. Humus is generally low in arid soils."
+        ]
+      },
+      {
+        "id": "geo-resources-w1",
+        "topic": "geo-resources-planning",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Explain the three steps of resource planning in India.",
+        "model": "First, survey, map and estimate resources. Next, build the necessary technology, skilled people and institutions. Finally, match local and regional plans with national development goals.",
+        "groups": [
+          {
+            "label": "Three steps",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Identify and inventory resources through surveying, mapping or estimating quality and quantity.",
+                "marks": 1
+              },
+              {
+                "text": "Create a planning structure with suitable technology, skills and institutions.",
+                "marks": 1
+              },
+              {
+                "text": "Match resource development plans with overall national development plans.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-resources-w2",
+        "topic": "geo-resources-land-degradation",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Name any two distinct ways land degrades and pair each with an appropriate measure.",
+        "model": "For example, overgrazing removes protective cover; regulated grazing lets it recover. Poor irrigation drainage can salt the soil; better drainage and controlled watering address that problem.",
+        "groups": [
+          {
+            "label": "Any two correct cause–measure pairs",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Overgrazing strips cover; regulate grazing or restore pasture.",
+                "marks": 1
+              },
+              {
+                "text": "Mining scars land or produces spoil; reclaim or revegetate mined land.",
+                "marks": 1
+              },
+              {
+                "text": "Over-irrigation causes waterlogging or salinity; improve drainage or regulate irrigation.",
+                "marks": 1
+              },
+              {
+                "text": "Industrial discharge pollutes land; treat effluent before release.",
+                "marks": 1
+              },
+              {
+                "text": "Wind moves loose sand; stabilise dunes or plant shelter belts.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-resources-w3",
+        "topic": "geo-resources-soil-formation",
+        "kind": "written",
+        "marks": 5,
+        "prompt": "Compare alluvial and black soils on formation, broad distribution, and one farming-relevant property for each. Then name a crop suited to each.",
+        "model": "Alluvium is deposited by rivers, especially across the northern plains. Its fertility supports crops such as wheat and rice. Black soil develops extensively over Deccan basalt, including Maharashtra. Its clay retains water and suits cotton.",
+        "groups": [
+          {
+            "label": "Origins and distribution",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Alluvial soil: river deposits; northern plains or eastern coastal river deltas.",
+                "marks": 1
+              },
+              {
+                "text": "Black soil: Deccan Trap/basalt parent material; Deccan plateau such as Maharashtra.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Properties and crop examples",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Farming-relevant alluvial property: fertile, with variation by deposit or frequent renewal in younger floodplains.",
+                "marks": 1
+              },
+              {
+                "text": "Black soil: clay-rich and retains moisture (cracks in summer can also aid aeration).",
+                "marks": 1
+              },
+              {
+                "text": "A correct crop for both: e.g. rice/wheat/sugarcane on alluvial and cotton on black soil.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-resources-c1",
+        "topic": "geo-resources-erosion",
+        "kind": "case",
+        "prompt": "A farm after the rains",
+        "passage": "Above a village, farmers ploughed straight downhill on bare slopes. After storms, small channels appeared and grew deeper each season. In a dry field nearby, gusts moved loose topsoil.",
+        "questions": [
+          {
+            "id": "geo-resources-c1a",
+            "topic": "geo-resources-erosion",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "What is the first field developing?",
+            "options": [
+              "Gully erosion",
+              "Wind deposition",
+              "Soil salinity",
+              "Leaching alone"
+            ],
+            "answer": 0,
+            "explanation": "Runoff has cut channels that deepen, indicating gullies.",
+            "distractors": [
+              "B. The passage describes runoff-cut channels.",
+              "C. The clue is channel formation, not salt.",
+              "D. Leaching moves soluble substances, not channels."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-resources-c1b",
+            "topic": "geo-resources-erosion",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which evidence supports wind erosion in the dry field?",
+            "options": [
+              "Heavy storms on the slope",
+              "Gusts moving loose topsoil",
+              "Deep channels in the upper field",
+              "Changes in crop price"
+            ],
+            "answer": 1,
+            "explanation": "The passage directly reports wind moving soil particles.",
+            "distractors": [
+              "A. Rain explains runoff in the other field.",
+              "C. Channels do not establish wind erosion.",
+              "D. The observation concerns soil movement."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-resources-c1c",
+            "topic": "geo-resources-erosion",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Suggest one improvement for each field and explain how it helps.",
+            "model": "Across the hill, contour ploughing can slow runoff. In the exposed dry field, shelter belts can lower wind speed and reduce soil removal.",
+            "groups": [
+              {
+                "label": "One justified measure for each field",
+                "cap": 2,
+                "points": [
+                  {
+                    "text": "Slope: contour ploughing, terracing or vegetative barriers slow runoff or shorten its uninterrupted path.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Dry field: shelter belts, strips of vegetation or ground cover reduce wind speed or keep particles anchored.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geo-forests",
+    "title": "Forest and Wildlife Resources",
+    "discipline": "Geography",
+    "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf",
+    "topics": [
+      {
+        "id": "geo-forests-biodiversity",
+        "title": "Biodiversity and ecological links",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Biodiversity includes variation in plants, animals and microorganisms, together with the systems they inhabit. Forests provide habitats and help protect soil and water. Losing a species can affect food webs, seed dispersal or pollination, so protecting one animal without its habitat is rarely enough.",
+        "recall": {
+          "prompt": "Why protect habitats as well as individual species?",
+          "answer": "A habitat supplies food, shelter and the ecological relationships that let species survive."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=1"
+      },
+      {
+        "id": "geo-forests-depletion",
+        "title": "Why forest and wildlife decline",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Forest clearance for farming, mining and other development removes or fragments habitats. Unsustainable wood extraction and heavy grazing can reduce regeneration, while poaching removes animals directly. Avoid treating every local use as equally harmful: scale, methods and management matter.",
+        "recall": {
+          "prompt": "How can heavy grazing reduce future forest cover?",
+          "answer": "It removes young plants or limits their regrowth, preventing trees from replacing older ones."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=1"
+      },
+      {
+        "id": "geo-forests-conservation",
+        "title": "Conservation and legal protection",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Conservation maintains species, habitats and ecological processes. The Wildlife (Protection) Act, 1972, strengthened legal protection for wildlife. National parks, wildlife sanctuaries and species-focused programmes complement measures against hunting and illegal trade. Protection also extends beyond large mammals to other living groups.",
+        "recall": {
+          "prompt": "Why would a protected plant or insect matter even if it has no tourist appeal?",
+          "answer": "It is part of biodiversity and can support processes such as pollination or food webs."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=2"
+      },
+      {
+        "id": "geo-forests-tiger",
+        "title": "Project Tiger and habitat protection",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Project Tiger began in 1973. It addresses threats such as habitat shrinkage and poaching by protecting tigers and the habitats and prey they depend on. The goal is more durable than simply moving individual tigers elsewhere.",
+        "recall": {
+          "prompt": "What links tiger protection to broader biodiversity?",
+          "answer": "Safeguarding a tiger landscape also protects prey, vegetation and other species sharing the habitat."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=2"
+      },
+      {
+        "id": "geo-forests-forest-types",
+        "title": "Reserved, protected and unclassed forests",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The NCERT categories are legal/administrative, not labels of biodiversity. Reserved and protected forests receive formal classification; reserved forests are treated as most valuable for conservation in the textbook account. Unclassed forests include other forests and wastelands, including areas held by government, communities or individuals.",
+        "recall": {
+          "prompt": "Why is “unclassed forest has no ecological value” wrong?",
+          "answer": "Unclassed is an administrative label, not a measure of species or ecosystem value."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=3"
+      },
+      {
+        "id": "geo-forests-community",
+        "title": "Community-led conservation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Some villages protect forests through local rules, sacred groves or movements against destructive felling. Examples include community protection in Rajasthan, sacred groves and the Chipko movement. Such efforts can combine local livelihoods, cultural values and habitat protection.",
+        "recall": {
+          "prompt": "What makes a sacred grove an example of conservation?",
+          "answer": "Community beliefs or customary rules protect a patch of habitat and its living species."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=4"
+      },
+      {
+        "id": "geo-forests-jfm",
+        "title": "Joint Forest Management",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Joint Forest Management shares protection and regeneration responsibilities between communities and forest departments, especially in degraded forests. In return, participating communities can benefit from forest produce or a share in benefits under the arrangements. It makes local knowledge and incentives part of conservation.",
+        "recall": {
+          "prompt": "What is the exchange at the heart of JFM?",
+          "answer": "Communities help protect and regenerate forests and receive specified forest benefits in return."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=5"
+      },
+      {
+        "id": "geo-forests-art",
+        "title": "Art integration: a local habitat story",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Use two sketches to show how a local habitat functions before and after one pressure such as excessive grazing or felling. Add labelled links between plants, wildlife and people. Checklist: name the place, distinguish observation from assumption, cite a source, show a conservation action and explain who would carry it out.",
+        "recall": {
+          "prompt": "What useful question might guide the display?",
+          "answer": "For example: How would managed grazing let seedlings recover while retaining a livelihood benefit?"
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess102.pdf#page=5"
+      }
+    ],
+    "items": [
+      {
+        "id": "geo-forests-o1",
+        "topic": "geo-forests-tiger",
+        "kind": "objective",
+        "format": "MCQ",
+        "prompt": "A project protects tiger habitat and its prey base instead of counting tigers alone. Why?",
+        "options": [
+          "Habitat and prey are necessary for tiger survival",
+          "Counting tigers automatically restores forest cover",
+          "Tigers need only protected boundary signboards",
+          "The health of prey is unrelated to wild tigers"
+        ],
+        "answer": 0,
+        "explanation": "A stable habitat and food supply support long-term survival.",
+        "distractors": [
+          "B. Monitoring does not restore habitat by itself.",
+          "C. Signs do not supply habitat or prey.",
+          "D. Prey availability matters to predators."
+        ]
+      },
+      {
+        "id": "geo-forests-o2",
+        "topic": "geo-forests-forest-types",
+        "kind": "objective",
+        "format": "Statement selection",
+        "prompt": "Which statement is valid?",
+        "options": [
+          "A forest can only be reserved if no species live there",
+          "Reserved, protected and unclassed are administrative categories",
+          "Unclassed forests are necessarily outside all local management",
+          "All protected forests have an identical level of biodiversity"
+        ],
+        "answer": 1,
+        "explanation": "The classification does not directly measure species richness.",
+        "distractors": [
+          "A. Reserved forests are classified for legal and management purposes.",
+          "C. Some unclassed forests are held or managed locally.",
+          "D. Species assemblages vary across forests."
+        ]
+      },
+      {
+        "id": "geo-forests-o3",
+        "topic": "geo-forests-jfm",
+        "kind": "objective",
+        "format": "MCQ",
+        "prompt": "A village helps regenerate degraded forest and has an agreed share of benefits. Which approach is this closest to?",
+        "options": [
+          "Open-access timber extraction",
+          "Ban on all public participation",
+          "Joint Forest Management",
+          "Commercial hunting"
+        ],
+        "answer": 2,
+        "explanation": "Joint Forest Management shares responsibilities and benefits.",
+        "distractors": [
+          "A. Open access has no such managed allocation.",
+          "B. The village participates in this example.",
+          "D. The project concerns forests, not hunting."
+        ]
+      },
+      {
+        "id": "geo-forests-w1",
+        "topic": "geo-forests-conservation",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Explain any three reasons that protecting forests and wildlife matters to people and ecosystems.",
+        "model": "Forests shelter animals and plants, keeping food webs functioning. Their cover slows runoff and protects the soil. They also support livelihoods through forest produce when access is sustainably managed.",
+        "groups": [
+          {
+            "label": "Any three distinct functions",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Forests provide habitats and maintain biodiversity or food webs.",
+                "marks": 1
+              },
+              {
+                "text": "Trees and ground cover help protect soil from erosion or regulate runoff and water.",
+                "marks": 1
+              },
+              {
+                "text": "Sustainable use supplies forest products or supports forest-dependent livelihoods.",
+                "marks": 1
+              },
+              {
+                "text": "Conservation protects ecological services such as pollination, seed dispersal or nutrient cycling.",
+                "marks": 1
+              },
+              {
+                "text": "Protecting genetic diversity preserves options for future food, materials or research.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-forests-w2",
+        "topic": "geo-forests-community",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Explain two differences between community-led conservation and a programme based only on legal restrictions.",
+        "model": "Community-led efforts can be organised around customary beliefs or locally agreed rules, whereas purely legal controls depend on statutory prohibitions. Joint management can share duties and benefits with residents; legal restrictions alone need not create those partnerships.",
+        "groups": [
+          {
+            "label": "Two dimensions of comparison",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Source of rules: local customs, agreements or organising versus statutory rules or formally designated restrictions.",
+                "marks": 1
+              },
+              {
+                "text": "Participation and incentives: residents protect/regenerate and may share benefits, whereas restrictions alone do not imply such partnership.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-forests-c1",
+        "topic": "geo-forests-community",
+        "kind": "case",
+        "prompt": "A community and a degraded forest",
+        "passage": "A village marks out a grove around a spring. Custom discourages cutting there. A separate forest patch outside the grove is regenerating: the forest department and the residents agree on protection duties and some shared produce benefits.",
+        "questions": [
+          {
+            "id": "geo-forests-c1a",
+            "topic": "geo-forests-community",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "What chiefly sustains protection of the grove in the passage?",
+            "options": [
+              "Community custom",
+              "A tiger survey",
+              "Commercial demand",
+              "A factory licence"
+            ],
+            "answer": 0,
+            "explanation": "The passage says custom discourages cutting.",
+            "distractors": [
+              "B. No survey is mentioned.",
+              "C. Demand could encourage extraction, and it is not stated.",
+              "D. No factory is involved."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-forests-c1b",
+            "topic": "geo-forests-jfm",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which detail most clearly distinguishes the second patch?",
+            "options": [
+              "Its proximity to the spring",
+              "Its trees are open to unrestricted cutting",
+              "Shared protection duties and agreed benefits",
+              "Its exact area"
+            ],
+            "answer": 2,
+            "explanation": "Shared duties and benefits connect the example to joint management.",
+            "distractors": [
+              "A. The spring is associated with the first patch.",
+              "B. Unrestricted cutting contradicts the agreement.",
+              "D. The area is not stated or decisive."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-forests-c1c",
+            "topic": "geo-forests-conservation",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Explain one environmental and one social benefit that could follow if this approach works.",
+            "model": "Forest recovery can restore habitat. The agreement also gives local people a stake in protection by sharing specified benefits.",
+            "groups": [
+              {
+                "label": "Distinct benefit types",
+                "cap": 2,
+                "points": [
+                  {
+                    "text": "Environmental: habitat recovery, reduced erosion, improved water protection or biodiversity support.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Social: livelihood support, participation in decisions or an incentive for sustained involvement.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geo-water",
+    "title": "Water Resources",
+    "discipline": "Geography",
+    "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf",
+    "topics": [
+      {
+        "id": "geo-water-scarcity",
+        "title": "Scarcity can occur even where it rains",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Water scarcity can result from insufficient rainfall, unreliable access, over-withdrawal or pollution. Urban demand, industry and irrigation may grow faster than water can be replenished. A rainy place can still face shortages if most rain runs off quickly or stored water becomes polluted.",
+        "recall": {
+          "prompt": "How can a town with a river still be water-scarce?",
+          "answer": "River water can be polluted, unreliable in dry months, unevenly distributed or over-allocated."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf#page=1"
+      },
+      {
+        "id": "geo-water-groundwater",
+        "title": "Groundwater, irrigation and conservation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Tube wells can support farms during dry periods, but frequent pumping can exceed aquifer recharge. In water-intensive cultivation, better irrigation efficiency and crop choices can reduce withdrawals. Rain recharge and demand reduction work together, rather than one replacing the other.",
+        "recall": {
+          "prompt": "What happens to the water table if withdrawal stays above recharge?",
+          "answer": "It tends to fall."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf#page=2"
+      },
+      {
+        "id": "geo-water-dams",
+        "title": "Multipurpose river projects",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A dam stores water behind a barrier. Integrated river projects can distribute irrigation water, generate hydropower, provide water for homes and industry and sometimes support flood moderation, fisheries or recreation. A project’s particular mix of goals depends on its design and operation.",
+        "recall": {
+          "prompt": "Why is the term multipurpose more accurate than hydroelectric for many dams?",
+          "answer": "Power generation is only one aim alongside uses such as irrigation, water supply or flood moderation."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf#page=4"
+      },
+      {
+        "id": "geo-water-dams-cost",
+        "title": "Costs and conflicts around dams",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Large reservoirs can displace settlements and submerge farmland or forests. Interrupting river flows changes sediment transport, habitats and fish movement. Excessive irrigation or poor drainage can cause salinity. Dams can also spark disputes about who bears the cost and who receives water or power.",
+        "recall": {
+          "prompt": "Give one reason a dam can reduce farm productivity downstream over time.",
+          "answer": "A reservoir may trap sediment that would otherwise replenish downstream floodplain soils, or poor canal drainage can cause salinity."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf#page=5"
+      },
+      {
+        "id": "geo-water-harvest",
+        "title": "Rainwater harvesting",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Rainwater harvesting stores rain or directs it into the ground. Rooftop water can be collected in tanks or passed to recharge structures. Traditional systems such as Rajasthan’s tankas store rain for dry periods; tanks, channels and small barriers can be fitted to local conditions.",
+        "recall": {
+          "prompt": "What is the difference between a storage tank and a recharge pit?",
+          "answer": "A tank keeps water for later use; a pit lets it seep into the ground and replenish groundwater."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf#page=7"
+      },
+      {
+        "id": "geo-water-traditions",
+        "title": "Traditional systems and local adaptation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Examples contrast different conditions: rooftop tanks store rain in dry Rajasthan; hillside channels such as guls or kuls divert water in the western Himalayas; bamboo drip systems guide water to roots in parts of Meghalaya. A method makes sense when it fits terrain, rainfall and available materials.",
+        "recall": {
+          "prompt": "Which method uses gravity to guide small flows to crops through bamboo channels?",
+          "answer": "The bamboo drip irrigation system used in parts of Meghalaya."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf#page=10"
+      },
+      {
+        "id": "geo-water-dam-map",
+        "title": "Map work: dams and their rivers",
+        "scope": [
+          "map"
+        ],
+        "lesson": "Match each listed dam to its river system and broad region first, then practise its location. For example, Bhakra Nangal belongs to the Sutlej system and Hirakud to the Mahanadi; their positions should be far apart on the map.",
+        "recall": {
+          "prompt": "Which river is associated with Hirakud?",
+          "answer": "The Mahanadi."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess103.pdf#page=6"
+      }
+    ],
+    "items": [
+      {
+        "id": "geo-water-o1",
+        "topic": "geo-water-scarcity",
+        "kind": "objective",
+        "format": "MCQ",
+        "prompt": "A city receives heavy monsoon rainfall, but several wells become unsafe beside an untreated sewage outfall. What most directly reduces its usable supply?",
+        "options": [
+          "The monsoon makes all water permanently safe",
+          "Loss of water quality",
+          "The shape of its municipal boundary",
+          "The type of crops grown in another region"
+        ],
+        "answer": 1,
+        "explanation": "Pollution reduces usable supply even if water remains physically present.",
+        "distractors": [
+          "A. Rainfall is not a guarantee of safe water.",
+          "C. A boundary shape does not explain the observation.",
+          "D. No evidence connects distant crops to these wells."
+        ]
+      },
+      {
+        "id": "geo-water-o2",
+        "topic": "geo-water-dams-cost",
+        "kind": "objective",
+        "format": "Assertion–reason",
+        "prompt": "Assertion: A dam may alter the fertility of a downstream floodplain. Reason: Reservoirs can trap sediment carried by the river.",
+        "options": [
+          "Both are true, and the reason explains the assertion",
+          "Both are true, but the reason does not explain it",
+          "The assertion is true; the reason is false",
+          "The assertion is false; the reason is true"
+        ],
+        "answer": 0,
+        "explanation": "If sediment is retained upstream, less can reach and replenish the floodplain.",
+        "distractors": [
+          "B. Sediment trapping gives a causal explanation.",
+          "C. Sediment trapping is real.",
+          "D. Changing sediment delivery can affect fertility."
+        ]
+      },
+      {
+        "id": "geo-water-o3",
+        "topic": "geo-water-harvest",
+        "kind": "objective",
+        "format": "Matching",
+        "prompt": "Match the method to what it directly does.",
+        "options": [
+          "Recharge pit — promotes infiltration",
+          "Tanka — prevents all runoff everywhere",
+          "Bamboo drip — pumps seawater uphill through electricity",
+          "Terrace farming — creates a nuclear reservoir"
+        ],
+        "answer": 0,
+        "explanation": "A recharge pit directs collected water into permeable ground.",
+        "distractors": [
+          "B. A tanka is a local storage structure, not a total runoff barrier.",
+          "C. Traditional bamboo drip can distribute water by gravity.",
+          "D. Terraces change the shape of land, not power generation."
+        ]
+      },
+      {
+        "id": "geo-water-w1",
+        "topic": "geo-water-dams",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Describe two benefits of multipurpose river projects and one distinct cost.",
+        "model": "Stored water can irrigate crops in dry months, and moving water can generate electricity. But the reservoir may submerge villages and farmland, requiring people to relocate.",
+        "groups": [
+          {
+            "label": "Any two benefits",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Canal water or releases support irrigation.",
+                "marks": 1
+              },
+              {
+                "text": "Flow through turbines generates hydropower.",
+                "marks": 1
+              },
+              {
+                "text": "Stored water can supply households or industry.",
+                "marks": 1
+              },
+              {
+                "text": "Planned storage can help moderate some floods.",
+                "marks": 1
+              },
+              {
+                "text": "The reservoir can support fisheries or recreation where suitable.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Any one cost",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Reservoirs can displace residents or submerge farmland or forests.",
+                "marks": 1
+              },
+              {
+                "text": "Dams alter sediment transport, river habitat or fish movement.",
+                "marks": 1
+              },
+              {
+                "text": "Project benefits and costs may be unevenly shared and create disputes.",
+                "marks": 1
+              },
+              {
+                "text": "Irrigated areas may suffer salinity or waterlogging if drainage is poor.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-water-w2",
+        "topic": "geo-water-scarcity",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Explain any two reasons a region with regular monsoons could still have a shortage of usable water.",
+        "model": "Rain may reach the region quickly but run away before it can be captured. Industry and farms can withdraw groundwater faster than rain recharges it. Polluted water and unequal distribution can also reduce access.",
+        "groups": [
+          {
+            "label": "Any two explained reasons",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Seasonal rainfall runs off before storage or leaves a long dry period.",
+                "marks": 1
+              },
+              {
+                "text": "Human use for towns, industries or irrigation exceeds dependable supply or recharge.",
+                "marks": 1
+              },
+              {
+                "text": "Untreated contaminants make existing water unsafe for use.",
+                "marks": 1
+              },
+              {
+                "text": "Unequal access or inadequate distribution prevents supply reaching some users.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-water-c1",
+        "topic": "geo-water-harvest",
+        "kind": "case",
+        "prompt": "A school water audit",
+        "passage": "A school receives most rain in a few months. Its roofs send runoff directly into the street. The borewell depth has increased; the school has also identified a suitable permeable ground patch away from contamination sources.",
+        "questions": [
+          {
+            "id": "geo-water-c1a",
+            "topic": "geo-water-scarcity",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which description fits the rainfall supply?",
+            "options": [
+              "Uniform all year",
+              "No seasonal variation",
+              "Concentrated in a few months",
+              "Absent in every season"
+            ],
+            "answer": 2,
+            "explanation": "The first sentence says most rain comes within a few months.",
+            "distractors": [
+              "A. The data are explicitly seasonal.",
+              "B. The stated concentration is a seasonal variation.",
+              "D. The school does receive rainfall."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-water-c1b",
+            "topic": "geo-water-groundwater",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "What clue suggests that groundwater is becoming harder to reach?",
+            "options": [
+              "The roof has an outlet",
+              "The borewell has been deepened",
+              "The street carries runoff only in winter",
+              "The school has windows"
+            ],
+            "answer": 1,
+            "explanation": "Needing a deeper well is a sign consistent with a falling water table.",
+            "distractors": [
+              "A. That identifies a chance to harvest rain.",
+              "C. The passage does not say this.",
+              "D. Not a water-table observation."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-water-c1c",
+            "topic": "geo-water-harvest",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Suggest two different uses of roof runoff at the school and explain their benefits.",
+            "model": "Collect suitably filtered runoff in a tank for appropriate non-drinking uses. Route another portion through a suitable recharge structure to help replenish groundwater.",
+            "groups": [
+              {
+                "label": "Two distinct uses",
+                "cap": 2,
+                "points": [
+                  {
+                    "text": "Store roof runoff in a suitable tank for later appropriate uses, reducing immediate dependence on the borewell.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Direct suitable filtered runoff to a recharge pit or trench to promote infiltration and help recharge the aquifer.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geo-agriculture",
+    "title": "Agriculture",
+    "discipline": "Geography",
+    "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf",
+    "topics": [
+      {
+        "id": "geo-agriculture-role",
+        "title": "Why agriculture matters",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Agriculture supplies staple food, work and income, and inputs for industries such as textiles, sugar and edible oils. Crop choices reflect the land, water, rainfall, labour and markets available. A bad harvest can affect both the farmer and downstream businesses.",
+        "recall": {
+          "prompt": "How does a fall in cotton output affect a textile-producing area?",
+          "answer": "It can reduce or raise the price of the raw material available to textile mills."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=1"
+      },
+      {
+        "id": "geo-agriculture-farming",
+        "title": "Primitive and intensive subsistence farming",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Subsistence farming primarily supports the household. Primitive subsistence methods may involve small plots, family labour, simple tools and dependence on rainfall and natural soil fertility; shifting cultivation is one example. Intensive subsistence farming uses more labour and often irrigation and other inputs to get more output from limited land.",
+        "recall": {
+          "prompt": "How can intensive and primitive subsistence farmers differ in their approach to land productivity?",
+          "answer": "Intensive farmers apply more labour and inputs to raise output per unit area, while primitive methods rely more on rain and natural soil fertility."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=1"
+      },
+      {
+        "id": "geo-agriculture-commercial",
+        "title": "Commercial farming and plantations",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Commercial farms mainly grow crops for sale; high-yield seeds, irrigation or other purchased inputs can raise output. Plantation farming is one commercial form: one crop is grown on a large area, using significant investment and labour, and linked to processing and markets. Tea and coffee are examples.",
+        "recall": {
+          "prompt": "Why might a tea estate have a processing unit close to its fields?",
+          "answer": "Freshly picked leaves have to be processed quickly to preserve quality."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=2"
+      },
+      {
+        "id": "geo-agriculture-seasons",
+        "title": "Rabi, kharif and zaid",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Rabi crops such as wheat and gram are sown in the cooler months and harvested in spring or early summer. Kharif crops such as rice and cotton are sown with or near the onset of the monsoon and harvested afterward. Zaid is the short summer season between them, with examples such as cucumber and watermelon. Some areas have multiple rice crops.",
+        "recall": {
+          "prompt": "A farmer sows paddy with monsoon rains and plants wheat in winter. Name the two seasons.",
+          "answer": "Paddy is kharif in this example; wheat is rabi."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=3"
+      },
+      {
+        "id": "geo-agriculture-rice-wheat",
+        "title": "Rice and wheat",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Rice typically needs hot, humid conditions and substantial water; irrigation enables production in drier parts of Punjab and Haryana. Wheat favours a cool growing season, brighter conditions at ripening and moderate moisture. A broad wheat belt covers much of north and northwest India, and wheat also grows in parts of central India.",
+        "recall": {
+          "prompt": "Why does a rice map show production in relatively dry northwestern areas?",
+          "answer": "Irrigation can supply the water that rainfall alone would not provide."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=5"
+      },
+      {
+        "id": "geo-agriculture-millets-maize",
+        "title": "Millets and maize",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Jowar, bajra and ragi are nutritious millets. They can grow in varied environments: bajra suits sandy or shallow black soils and ragi can grow in comparatively dry regions. Maize is eaten and used as feed, and can benefit from irrigation, improved seed and fertiliser. It is usually a kharif crop but is not limited to one season everywhere.",
+        "recall": {
+          "prompt": "Name two ways maize is used.",
+          "answer": "As food and as livestock feed."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=5"
+      },
+      {
+        "id": "geo-agriculture-pulses",
+        "title": "Pulses and soil fertility",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Examples of pulses include gram, tur and lentils. In many pulse crops, root bacteria fix atmospheric nitrogen; farmers may rotate pulses with cereals to maintain soil fertility. Pulses also provide dietary protein and often require less moisture than paddy.",
+        "recall": {
+          "prompt": "Why might a grower put a pulse crop between cereal crops?",
+          "answer": "Nitrogen fixation by associated root bacteria in many pulses can support soil fertility."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=7"
+      },
+      {
+        "id": "geo-agriculture-sugar-oil",
+        "title": "Sugarcane and oilseeds",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Sugarcane is a warm-climate crop needing sufficient moisture; mills make sugar and products such as gur from it. Oilseeds such as groundnut, mustard, sesame and soybean provide edible oils and materials for some non-food products. They do not all occupy the same cropping season.",
+        "recall": {
+          "prompt": "Which of groundnut or mustard is typically a winter crop in India?",
+          "answer": "Mustard is a rabi crop; groundnut is commonly kharif."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=7"
+      },
+      {
+        "id": "geo-agriculture-beverages",
+        "title": "Tea and coffee",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Tea needs warm, moist and frost-free conditions, a well-drained soil and regular showers; skilled picking and nearby processing help retain quality. Assam and parts of West Bengal are major examples. Indian coffee is grown mainly in the southern hill regions of Karnataka, Kerala and Tamil Nadu.",
+        "recall": {
+          "prompt": "Which textbook plantation example is strongly associated with Assam?",
+          "answer": "Tea."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=8"
+      },
+      {
+        "id": "geo-agriculture-horticulture",
+        "title": "Horticulture and local conditions",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Horticulture includes fruit and vegetable cultivation. Local conditions can favour distinct crops: temperate hill areas can support apples, while warm regions can grow mangoes or bananas. Many products spoil quickly, so handling and transport are important.",
+        "recall": {
+          "prompt": "Why would a fruit grower consider transport as well as soil and climate?",
+          "answer": "A rapidly perishable crop needs to reach processors or markets before losing quality."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=8"
+      },
+      {
+        "id": "geo-agriculture-rubber-fibre",
+        "title": "Rubber and fibre crops",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Rubber needs warm, wet conditions and is an important industrial material. Cotton favours warmth and a frost-free growing period and is associated with black soil in parts of the Deccan. Jute thrives in warm, fertile floodplains with renewed soil. Silk comes from silkworm cocoons; raising them is sericulture.",
+        "recall": {
+          "prompt": "How do jute and natural silk differ in source?",
+          "answer": "Jute fibre comes from a plant; silk fibre comes from silkworm cocoons."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=9"
+      },
+      {
+        "id": "geo-agriculture-reforms",
+        "title": "Technology and institutions in agriculture",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Land reforms and consolidation address ownership or fragmentation. Green Revolution packages combined improved seeds with irrigation and other inputs; benefits were uneven across regions. Banks and cooperatives, crop insurance, Kisan Credit Cards, weather information and support prices address different production and marketing risks. Operation Flood relates to dairying rather than crop yields.",
+        "recall": {
+          "prompt": "Why do insurance and irrigation solve different problems?",
+          "answer": "Insurance helps cover loss from specified risks; irrigation reduces dependence on rainfall during cultivation."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=10"
+      },
+      {
+        "id": "geo-agriculture-land-reform",
+        "title": "Bhoodan and Gramdan",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Vinoba Bhave promoted voluntary sharing of land. Bhoodan refers to land gifts, including the early example at Pochampally; Gramdan extended the idea toward village-level sharing or donation. These were voluntary initiatives rather than the same thing as government land ceilings.",
+        "recall": {
+          "prompt": "What made Bhoodan different from a compulsory land reform?",
+          "answer": "Land was offered voluntarily rather than taken under a legal ceiling or redistribution order."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=10"
+      },
+      {
+        "id": "geo-agriculture-crop-map",
+        "title": "Map work: major crop areas",
+        "scope": [
+          "map"
+        ],
+        "lesson": "For the board map, learn broad areas of rice and wheat and the prescribed major or largest producer states for sugarcane, tea, coffee, rubber, cotton and jute. Think in growing belts rather than assuming that only one state can grow a crop.",
+        "recall": {
+          "prompt": "Name the western state often used as a cotton example and the southern state often used for rubber.",
+          "answer": "Gujarat for cotton and Kerala for rubber."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess104.pdf#page=4"
+      }
+    ],
+    "items": [
+      {
+        "id": "geo-agriculture-o1",
+        "topic": "geo-agriculture-seasons",
+        "kind": "objective",
+        "format": "Matching",
+        "prompt": "Match the crop to its typical season. Which pair is correct?",
+        "options": [
+          "Wheat — rabi",
+          "Cucumber between harvest and monsoon — kharif",
+          "Paddy sown with monsoon — rabi",
+          "Winter gram — zaid"
+        ],
+        "answer": 0,
+        "explanation": "Wheat is generally sown in winter and harvested as the weather warms.",
+        "distractors": [
+          "B. The short inter-season period is zaid.",
+          "C. Monsoon sowing is the kharif clue.",
+          "D. Winter gram is commonly rabi."
+        ]
+      },
+      {
+        "id": "geo-agriculture-o2",
+        "topic": "geo-agriculture-rice-wheat",
+        "kind": "objective",
+        "format": "Data interpretation",
+        "prompt": "Area A is hot and humid, with assured water. Area B is cooler during growth and receives bright sunshine at ripening. Which is the best initial crop match?",
+        "options": [
+          "A wheat; B rice",
+          "A rice; B wheat",
+          "A apple; B rubber",
+          "A tea only; B jute only"
+        ],
+        "answer": 1,
+        "explanation": "Rice does well with high temperatures and moisture. Wheat favours cool growth and warm sunshine during ripening.",
+        "distractors": [
+          "A. The typical requirements are reversed.",
+          "C. Apple is associated with temperate conditions and rubber needs warmth.",
+          "D. These statements are unnecessarily exclusive and do not best match both clues."
+        ]
+      },
+      {
+        "id": "geo-agriculture-o3",
+        "topic": "geo-agriculture-pulses",
+        "kind": "objective",
+        "format": "Assertion–reason",
+        "prompt": "Assertion: Rotating pulses with cereals can benefit soil fertility. Reason: In many pulses, associated bacteria fix atmospheric nitrogen.",
+        "options": [
+          "Both are true, and the reason explains the assertion",
+          "Both are true, but the reason does not explain it",
+          "The assertion is true; the reason is false",
+          "The assertion is false; the reason is true"
+        ],
+        "answer": 0,
+        "explanation": "Biological nitrogen fixation explains part of the fertility benefit.",
+        "distractors": [
+          "B. The reason describes the relevant mechanism.",
+          "C. Nitrogen fixation is real.",
+          "D. The benefit of rotation is correctly stated."
+        ]
+      },
+      {
+        "id": "geo-agriculture-o4",
+        "topic": "geo-agriculture-reforms",
+        "kind": "objective",
+        "format": "Statement combination",
+        "prompt": "Which two measures address the described needs? (1) Farmers need protection against covered crop losses. (2) They need timely working credit.",
+        "options": [
+          "(1) crop insurance; (2) Kisan Credit Card",
+          "(1) contour ploughing; (2) crop insurance",
+          "(1) tea processing; (2) irrigation",
+          "(1) support price; (2) land ceiling"
+        ],
+        "answer": 0,
+        "explanation": "Insurance mitigates covered losses; a credit facility funds expenses.",
+        "distractors": [
+          "B. These do not match both needs.",
+          "C. Neither measure supplies the stated protection and credit.",
+          "D. Support prices and land ceilings solve different problems."
+        ]
+      },
+      {
+        "id": "geo-agriculture-w1",
+        "topic": "geo-agriculture-farming",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Give one distinction between primitive and intensive subsistence farming. Then identify one feature that separates a typical plantation from either of them.",
+        "model": "Primitive methods can use simple tools and family labour on small areas, while intensive subsistence farming uses more labour and inputs per unit land. Plantations generally grow one main crop over a large area for sale and are linked to processing.",
+        "groups": [
+          {
+            "label": "Subsistence comparison",
+            "cap": 1,
+            "points": [
+              {
+                "text": "A direct contrast on tools, inputs, output per area or labour intensity; do not credit that intensive subsistence is simply large-scale export farming.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Plantation feature",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Market-oriented cultivation of one main crop on a large estate; or a capital- and labour-intensive crop operation closely tied to processing and markets.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-agriculture-w2",
+        "topic": "geo-agriculture-reforms",
+        "kind": "written",
+        "marks": 5,
+        "prompt": "Explain five measures that address different challenges faced by Indian farmers.",
+        "model": "Consolidation can reduce scattered plots. Better seeds and reliable irrigation can raise output. Crop insurance protects against specified losses. Affordable institutional credit can finance inputs and reduce reliance on costly debt. Support prices can provide a price floor where procurement operates.",
+        "groups": [
+          {
+            "label": "Any five different measures matched to a challenge",
+            "cap": 5,
+            "points": [
+              {
+                "text": "Land reform or consolidation addresses ownership issues or fragmented holdings.",
+                "marks": 1
+              },
+              {
+                "text": "Improved seeds, irrigation or appropriate equipment help raise productivity or reduce rainfall risk.",
+                "marks": 1
+              },
+              {
+                "text": "Crop insurance offers protection against specified damage or loss.",
+                "marks": 1
+              },
+              {
+                "text": "Cooperative or institutional credit, including Kisan Credit Cards, helps finance operations at accessible rates.",
+                "marks": 1
+              },
+              {
+                "text": "Support prices and procurement can protect eligible sales from severe price collapse or exploitation.",
+                "marks": 1
+              },
+              {
+                "text": "Weather bulletins and extension advice improve timing and decisions.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-agriculture-c1",
+        "topic": "geo-agriculture-commercial",
+        "kind": "case",
+        "prompt": "A plantation and a nearby grain farm",
+        "passage": "A large hillside estate grows one beverage crop in moist, frost-free conditions. Workers pick tender leaves and take them to a nearby shed for quick processing. In a neighbouring plain a smallholder sows wheat in the cooler months and grows monsoon paddy using canal water when needed.",
+        "questions": [
+          {
+            "id": "geo-agriculture-c1a",
+            "topic": "geo-agriculture-beverages",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which crop does the estate most likely grow?",
+            "options": [
+              "Wheat",
+              "Tea",
+              "Bajra",
+              "Jute"
+            ],
+            "answer": 1,
+            "explanation": "Hand-picked tender leaves processed soon after harvest are distinguishing clues to tea.",
+            "distractors": [
+              "A. Wheat is harvested for grain.",
+              "C. Bajra is a millet.",
+              "D. Jute is mainly grown for stem fibre."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-agriculture-c1b",
+            "topic": "geo-agriculture-seasons",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which season applies to the smallholder’s wheat in this passage?",
+            "options": [
+              "Kharif",
+              "Zaid",
+              "Rabi",
+              "No season"
+            ],
+            "answer": 2,
+            "explanation": "Cool-season sowing and wheat are rabi clues.",
+            "distractors": [
+              "A. Kharif starts around the monsoon.",
+              "B. Zaid is the short summer season.",
+              "D. Both the crop and timing indicate a season."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-agriculture-c1c",
+            "topic": "geo-agriculture-commercial",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Give one sign of plantation farming from the passage and one reason canal water helps the paddy crop.",
+            "model": "The estate concentrates one crop over a large area. Paddy needs plentiful water; irrigation maintains moisture when monsoon rainfall is insufficient.",
+            "groups": [
+              {
+                "label": "Use both parts of the passage",
+                "cap": 2,
+                "points": [
+                  {
+                    "text": "Large estate focused on one crop or organised labour and nearby processing for sale, using a clue from the passage.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Canal irrigation supplements unreliable rainfall for a crop with high water needs.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geo-minerals",
+    "title": "Minerals and Energy Resources",
+    "discipline": "Geography",
+    "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf",
+    "topics": [
+      {
+        "id": "geo-minerals-definition",
+        "title": "Mineral, rock, ore and viability",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Minerals are naturally formed substances with recognisable composition and internal structure. Rocks can contain several minerals. An ore is mineral-bearing material that can be worked economically for a useful mineral. Concentration, extraction costs and the distance to markets all affect viability.",
+        "recall": {
+          "prompt": "Why might a deposit never become an operating mine?",
+          "answer": "The mineral may be too dilute, costly to extract or far from a viable market."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=2"
+      },
+      {
+        "id": "geo-minerals-veins",
+        "title": "Occurrence in cracks: veins and lodes",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Mineral-rich material can move through fractures and then cool or solidify. In igneous and metamorphic rocks NCERT describes smaller fracture deposits as veins and larger ones as lodes. Tin, copper, zinc and lead are examples that can occur this way.",
+        "recall": {
+          "prompt": "What distinguishes a lode from a vein in this textbook context?",
+          "answer": "A lode is the larger type of deposit filling a fracture."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=2"
+      },
+      {
+        "id": "geo-minerals-beds",
+        "title": "Occurrence in sedimentary beds",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Layered deposits can accumulate in sedimentary rocks. Coal forms from compacted plant material over long times. Some salts and gypsum can form when water evaporates in dry basins. The bed or layer is the clue rather than a thin fracture cutting across older rock.",
+        "recall": {
+          "prompt": "What process can leave a salt deposit in a dry basin?",
+          "answer": "Evaporation removes water and leaves dissolved minerals behind."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=2"
+      },
+      {
+        "id": "geo-minerals-residual-placer",
+        "title": "Residual deposits versus placer deposits",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In residual deposits, weathering and removal of soluble material leave less soluble material concentrated in place, as with bauxite. Placer deposits form when streams transport particles and concentrate resistant minerals in sand or gravel, as with some gold. The key difference is whether the valuable material stays or is carried.",
+        "recall": {
+          "prompt": "How would you distinguish a bauxite residue from gold-bearing stream gravel?",
+          "answer": "Bauxite can be enriched where the source rock weathers; gold can be transported and concentrated as a placer."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=3"
+      },
+      {
+        "id": "geo-minerals-ocean",
+        "title": "Minerals in seawater and ocean beds",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Seawater contains many dissolved substances, though not all are concentrated enough for profitable extraction. Volumes and extraction cost matter. Common salt, magnesium and bromine can be obtained from seawater, while manganese nodules are an ocean-floor example.",
+        "recall": {
+          "prompt": "Why is the mere presence of a mineral in seawater insufficient for commercial recovery?",
+          "answer": "It can be too diluted for extraction to be economical."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=3"
+      },
+      {
+        "id": "geo-minerals-ferrous",
+        "title": "Ferrous minerals and iron ore belts",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Ferrous minerals are iron-bearing or used importantly in iron-and-steel production in this chapter’s grouping. Magnetite has a high iron content; hematite is an important industrial ore. Main ore belts include Odisha–Jharkhand, Durg–Bastar–Chandrapur, Ballari–Chitradurga–Chikkamagaluru–Tumakuru and Maharashtra–Goa. Manganese is used in steelmaking and alloys.",
+        "recall": {
+          "prompt": "Why does iron ore availability influence steel plant location?",
+          "answer": "Iron ore is a major bulky raw material; transport cost and dependable supply matter."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=3"
+      },
+      {
+        "id": "geo-minerals-nonferrous",
+        "title": "Copper and bauxite",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Copper conducts electricity and is useful in cables and electronics. Examples of producing regions include Khetri and Singhbhum. Bauxite is the main ore of aluminium, valued for lightness and versatility; Odisha includes major deposits such as Panchpatmali. Compare the ore bauxite with its processed metal aluminium.",
+        "recall": {
+          "prompt": "Which metal is obtained principally from bauxite?",
+          "answer": "Aluminium."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=6"
+      },
+      {
+        "id": "geo-minerals-nonmetal",
+        "title": "Mica and limestone",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Mica can split into thin sheets and insulates electrically, which explains its use in electrical and electronic industries. Limestone is important for cement and can be used in iron smelting; its usefulness differs from mica’s physical and electrical properties.",
+        "recall": {
+          "prompt": "Why is mica used in electrical applications?",
+          "answer": "Its insulating properties and ability to split into thin sheets are useful."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=7"
+      },
+      {
+        "id": "geo-minerals-mining",
+        "title": "Mining risks and mineral conservation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Mining exposes workers to dust and accident hazards. Waste and operations may pollute water or degrade land. Mineral stocks regenerate on geological timescales, so safer methods, lower waste, efficient use, recycling metals and appropriate substitutes reduce damage and stretch supplies.",
+        "recall": {
+          "prompt": "Why recycle a metal if there are still deposits left?",
+          "answer": "Recycling reduces demand for fresh extraction and can save energy and prevent waste."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=8"
+      },
+      {
+        "id": "geo-minerals-coal",
+        "title": "Coal formation, grades and belts",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Coal forms from plant material subjected to compression and heat over long periods. Peat has high moisture and low heating value; lignite is low-grade brown coal; bituminous is widely used commercially; anthracite is high-grade hard coal. The Damodar Valley includes major coalfields; Neyveli is associated with lignite.",
+        "recall": {
+          "prompt": "Which type is associated with Neyveli?",
+          "answer": "Lignite."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=9"
+      },
+      {
+        "id": "geo-minerals-oil-gas",
+        "title": "Petroleum and natural gas",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Petroleum and gas can collect in traps in sedimentary rock, with gas generally above oil where both are present. Refineries provide fuels and feedstocks. Natural gas serves industries, power generation, transport and households; examples of producing belts include Mumbai High, Gujarat and Assam for petroleum, and gas also occurs offshore and in the Krishna–Godavari basin.",
+        "recall": {
+          "prompt": "What broad rock environment is most associated with petroleum traps?",
+          "answer": "Sedimentary basins, especially suitable structures and faults with trapping layers."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=11"
+      },
+      {
+        "id": "geo-minerals-electricity",
+        "title": "Thermal and hydel electricity",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Thermal stations burn fuels such as coal or gas to drive generation. Hydel stations use falling or flowing water, which replenishes naturally, though dams can have environmental and social costs. In the textbook grouping, both thermal and hydel electricity are conventional sources.",
+        "recall": {
+          "prompt": "Is conventional the same as non-renewable? Give an example.",
+          "answer": "No. Hydel is conventional in this chapter but uses renewable flowing water."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=11"
+      },
+      {
+        "id": "geo-minerals-solar-wind",
+        "title": "Solar, wind and biogas",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Photovoltaic cells convert sunlight into electricity. Wind turns turbines where dependable winds make them practical. Biogas forms when microbes break down organic matter in low-oxygen conditions; cattle dung is a common feedstock, and the residue can be used as manure. A suitable energy mix depends on local conditions.",
+        "recall": {
+          "prompt": "What two products from a cattle-dung biogas plant are useful to a farm?",
+          "answer": "Fuel gas and manure from the residue."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=13"
+      },
+      {
+        "id": "geo-minerals-other-energy",
+        "title": "Tidal, geothermal and nuclear energy",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Tidal generation uses movements of seawater; geothermal energy uses heat from within the earth. Nuclear power uses energy released from changes in atomic nuclei. NCERT discusses nuclear alongside non-conventional sources, but nuclear fuel is finite: non-conventional does not mean the same thing as renewable.",
+        "recall": {
+          "prompt": "What difference separates tidal and geothermal energy?",
+          "answer": "Tidal energy uses ocean water movement; geothermal uses heat from inside the Earth."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=14"
+      },
+      {
+        "id": "geo-minerals-energy-save",
+        "title": "Conserving energy",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Efficient appliances, turning off unused devices and shared or public transport reduce energy needed for everyday tasks. Expanding renewables helps diversify supply, but it does not make demand reduction unnecessary. Both choices can reduce pressure on finite fuels.",
+        "recall": {
+          "prompt": "Why are conservation and switching sources complementary?",
+          "answer": "Conservation lowers total energy needed; renewable sources reduce dependence on fossil fuels for the remaining demand."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=14"
+      },
+      {
+        "id": "geo-minerals-mine-map",
+        "title": "Map work: mines, oil fields and power stations",
+        "scope": [
+          "map"
+        ],
+        "lesson": "Sort the CBSE list into iron mines, coal mines, oil fields and thermal versus nuclear power stations. Some fields are offshore; an inland geology clue alone is not enough to place stations. Practise the exact task type shown by the map app.",
+        "recall": {
+          "prompt": "Which listed example is an offshore oil field: Mumbai High or Raniganj?",
+          "answer": "Mumbai High; Raniganj is a coal field."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess105.pdf#page=10"
+      }
+    ],
+    "items": [
+      {
+        "id": "geo-minerals-o1",
+        "topic": "geo-minerals-residual-placer",
+        "kind": "objective",
+        "format": "MCQ",
+        "prompt": "A stream carries and concentrates durable heavy grains in a gravel bar. Which deposit is this?",
+        "options": [
+          "Residual deposit",
+          "Vein in a crystalline rock",
+          "Placer deposit",
+          "Evaporite bed"
+        ],
+        "answer": 2,
+        "explanation": "The clue is concentration after transport and sorting by water.",
+        "distractors": [
+          "A. Residual material remains where source rock weathers.",
+          "B. A vein fills a fracture.",
+          "D. Evaporites form when water evaporates."
+        ]
+      },
+      {
+        "id": "geo-minerals-o2",
+        "topic": "geo-minerals-electricity",
+        "kind": "objective",
+        "format": "Statement selection",
+        "prompt": "Select the accurate statement about electrical generation.",
+        "options": [
+          "Hydel uses falling water and can be classed as conventional",
+          "All thermal stations are renewable",
+          "Nuclear fuel is infinite because the station is non-conventional",
+          "Hydel and thermal stations use the same energy source"
+        ],
+        "answer": 0,
+        "explanation": "Hydel relies on flowing water; the textbook classes it as conventional.",
+        "distractors": [
+          "B. Thermal generation can rely on finite fossil fuels.",
+          "C. A textbook grouping does not make the fuel renewable.",
+          "D. Water motion differs from heat from burned fuel."
+        ]
+      },
+      {
+        "id": "geo-minerals-o3",
+        "topic": "geo-minerals-nonmetal",
+        "kind": "objective",
+        "format": "Statement combination",
+        "prompt": "Which materials are correctly paired with their properties or uses? (1) Mica: electrical insulation. (2) Limestone: cement. (3) Copper: conductor in cables.",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 3,
+        "explanation": "Mica insulates, limestone is a cement raw material, and copper conducts electricity.",
+        "distractors": [
+          "A. Options 2 and 3 also apply.",
+          "B. Copper also applies.",
+          "C. Mica also applies."
+        ]
+      },
+      {
+        "id": "geo-minerals-o4",
+        "topic": "geo-minerals-coal",
+        "kind": "objective",
+        "format": "Ordering",
+        "prompt": "Put these in order from least mature plant matter to highest-grade hard coal.",
+        "options": [
+          "Bituminous, peat, anthracite, lignite",
+          "Peat, lignite, bituminous, anthracite",
+          "Lignite, anthracite, peat, bituminous",
+          "Anthracite, bituminous, lignite, peat"
+        ],
+        "answer": 1,
+        "explanation": "Increasing coal rank follows peat → lignite → bituminous → anthracite in this simplified sequence.",
+        "distractors": [
+          "A. Peat should begin the list.",
+          "C. Anthracite should end, not come before peat.",
+          "D. This is the reverse order."
+        ]
+      },
+      {
+        "id": "geo-minerals-w1",
+        "topic": "geo-minerals-residual-placer",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "For each of three modes of mineral occurrence, describe the process and give a matching example.",
+        "model": "Veins form when mineral material solidifies in rock cracks, for example copper. Residual weathering removes soluble constituents and leaves bauxite concentrated. Placer deposits form by sorting resistant particles such as gold into stream sediments.",
+        "groups": [
+          {
+            "label": "Any three distinct mechanism–example pairs",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Veins/lodes: minerals fill fractures in igneous or metamorphic rock; e.g. copper, tin, zinc or lead.",
+                "marks": 1
+              },
+              {
+                "text": "Sedimentary beds: deposits accumulate in layers or salts crystallise after evaporation; e.g. coal, gypsum or rock salt.",
+                "marks": 1
+              },
+              {
+                "text": "Residual: chemical weathering removes soluble material and leaves a residue; e.g. bauxite.",
+                "marks": 1
+              },
+              {
+                "text": "Placer: transport and sorting concentrate durable particles; e.g. gold, tin or platinum in sands.",
+                "marks": 1
+              },
+              {
+                "text": "Ocean: useful substances recovered from seawater or the ocean floor; e.g. common salt, bromine, magnesium or manganese nodules in the correct setting.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-minerals-w2",
+        "topic": "geo-minerals-energy-save",
+        "kind": "written",
+        "marks": 2,
+        "prompt": "Explain two measures that a town could use to reduce dependence on finite energy sources. State how each measure helps.",
+        "model": "An efficient bus service lowers fuel used per passenger when people switch from private cars. Rooftop solar generates some electricity locally, displacing part of fossil-fuel power demand.",
+        "groups": [
+          {
+            "label": "Any two distinct justified measures",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Public or shared transport can reduce fuel required per passenger journey.",
+                "marks": 1
+              },
+              {
+                "text": "Efficient devices or switching off equipment reduces electricity needed for the same services.",
+                "marks": 1
+              },
+              {
+                "text": "Locally suitable renewable power (e.g. rooftop solar or wind) can substitute for some fossil-generated electricity.",
+                "marks": 1
+              },
+              {
+                "text": "Biogas from organic waste can replace some conventional cooking fuels while using waste.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-minerals-c1",
+        "topic": "geo-minerals-solar-wind",
+        "kind": "case",
+        "prompt": "Two clean-energy options for a dairy village",
+        "passage": "A village receives substantial sunlight, and a dairy cooperative handles cattle dung every day. It needs cooking fuel for some households and electricity for a small daytime office. The site is far from the coast.",
+        "questions": [
+          {
+            "id": "geo-minerals-c1a",
+            "topic": "geo-minerals-solar-wind",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which option fits the electricity need using the sunlight clue?",
+            "options": [
+              "Tidal barrage",
+              "Photovoltaic panels",
+              "A coal shaft",
+              "A refinery"
+            ],
+            "answer": 1,
+            "explanation": "Panels convert sunlight into electricity suitable for a daytime load.",
+            "distractors": [
+              "A. The village is far from the coast.",
+              "C. A mine does not directly convert sunlight.",
+              "D. A refinery processes petroleum."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-minerals-c1b",
+            "topic": "geo-minerals-other-energy",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which option is least supported by the location information?",
+            "options": [
+              "Solar electricity",
+              "Dung-based biogas",
+              "Tidal power",
+              "Daytime electricity use"
+            ],
+            "answer": 2,
+            "explanation": "A site far from the coast has no stated tidal resource.",
+            "distractors": [
+              "A. Substantial sunlight supports this.",
+              "B. Regular dung supports a feedstock supply.",
+              "D. The passage expressly mentions daytime electricity."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-minerals-c1c",
+            "topic": "geo-minerals-solar-wind",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Explain why a biogas plant fits the village and name one useful by-product.",
+            "model": "The cooperative supplies regular organic feedstock that can decompose to produce gas for cooking. The remaining slurry can be used as manure.",
+            "groups": [
+              {
+                "label": "Fit and by-product",
+                "cap": 2,
+                "points": [
+                  {
+                    "text": "Regular cattle dung supplies organic material for biogas; the gas can serve the stated cooking need.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Digested slurry can be used as manure or soil nutrient.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geo-manufacturing",
+    "title": "Manufacturing Industries",
+    "discipline": "Geography",
+    "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf",
+    "topics": [
+      {
+        "id": "geo-manufacturing-importance",
+        "title": "Manufacturing and economic development",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Manufacturing transforms raw materials into products of greater usefulness and value, such as cotton into cloth. It supplies farm equipment and inputs, can absorb labour from other sectors and can earn foreign exchange through exports. Farming and manufacturing depend on each other rather than developing separately.",
+        "recall": {
+          "prompt": "How can a farm both supply industry and benefit from it?",
+          "answer": "It sells inputs such as cotton or sugarcane and uses industrial products such as pumps, tools or fertilisers."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=1"
+      },
+      {
+        "id": "geo-manufacturing-location",
+        "title": "Why industries locate where they do",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Factories weigh access to raw materials, labour, markets, power, water, capital and transport. Some cluster when shared suppliers, services, skills and infrastructure cut costs; these are agglomeration benefits. A factor that matters strongly to one industry may matter less for another.",
+        "recall": {
+          "prompt": "Why might a cement works be placed near a limestone source?",
+          "answer": "Transporting large volumes of bulky raw material is costly; locating near the source cuts that cost."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=2"
+      },
+      {
+        "id": "geo-manufacturing-classification",
+        "title": "How industries are classified",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "One factory can belong to several categories. Industries can be grouped by raw material (agro- or mineral-based), output use (basic or consumer goods), ownership (public, private, joint or cooperative), investment scale, and the weight of inputs and products. Basic industries supply materials for other industries.",
+        "recall": {
+          "prompt": "Can an industry be both privately owned and agro-based?",
+          "answer": "Yes. Private describes ownership; agro-based describes inputs."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=2"
+      },
+      {
+        "id": "geo-manufacturing-textiles",
+        "title": "Cotton textiles and value chains",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Cotton textile production links growers, ginners, spinners, weavers, dyeing and finishing workers, and clothing makers. Early mills concentrated in areas such as Mumbai with market and transport connections, capital and access to cotton. Spinning can concentrate in mills while much weaving is distributed among different types of units.",
+        "recall": {
+          "prompt": "What is the difference between spinning and weaving?",
+          "answer": "Spinning turns fibres into yarn; weaving interlaces yarn to make fabric."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=3"
+      },
+      {
+        "id": "geo-manufacturing-jute",
+        "title": "Jute around the Hugli",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Many jute mills developed along the Hugli in West Bengal because they could draw on nearby jute-growing areas, water, labour and a combination of river, road and rail transport, along with Kolkata’s market and port links. Jute is biodegradable, though alternatives and competing producers create pressure.",
+        "recall": {
+          "prompt": "Name two locational advantages of the Hugli jute belt.",
+          "answer": "Any two of nearby raw jute, water, labour, transport routes, port access or established facilities."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=5"
+      },
+      {
+        "id": "geo-manufacturing-sugar",
+        "title": "Sugar and the need for quick processing",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Sugar mills are linked to cane-growing areas because transporting bulky cane costs money and delay can reduce its recoverable sugar. Maharashtra and other southern or western areas can benefit from higher sucrose content, longer crushing seasons and effective cooperative units; Uttar Pradesh is also an important cane area.",
+        "recall": {
+          "prompt": "Why does a sugar processor often locate close to growers?",
+          "answer": "Cut cane is bulky and can lose sugar if processing is delayed."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=5"
+      },
+      {
+        "id": "geo-manufacturing-steel",
+        "title": "Iron and steel as a basic industry",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Steel supplies inputs to machinery, buildings, vehicles and many other industries. Production uses bulky inputs such as iron ore, coking coal and limestone; access to supplies, transport and market therefore matters. Several major plants are in or near eastern and central mineral belts, but not all steel plants are there.",
+        "recall": {
+          "prompt": "Why is iron and steel called a basic industry?",
+          "answer": "Other industries use steel as a material for machinery, infrastructure or products."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=5"
+      },
+      {
+        "id": "geo-manufacturing-aluminium",
+        "title": "Aluminium smelting",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Bauxite is the source of aluminium. Smelting requires a dependable electricity supply, making power a major location consideration. The resulting metal is light, conductive and corrosion-resistant under many uses, so it suits applications from electrical conductors to aircraft and utensils.",
+        "recall": {
+          "prompt": "Besides bauxite supply, which factor is especially important for an aluminium smelter?",
+          "answer": "A reliable supply of substantial electricity."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=7"
+      },
+      {
+        "id": "geo-manufacturing-chemicals",
+        "title": "Chemical and fertiliser industries",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Inorganic chemicals include substances such as soda ash and sulphuric acid. Organic chemicals include petrochemicals that feed plastics, synthetic fibres and other products; some plants cluster near refineries. Fertiliser plants supply nutrients such as nitrogen and phosphates, but not all fertiliser inputs can be sourced domestically.",
+        "recall": {
+          "prompt": "Why can one chemical factory’s product be another’s raw material?",
+          "answer": "Basic chemicals are processed further into other chemicals or materials."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=7"
+      },
+      {
+        "id": "geo-manufacturing-cement",
+        "title": "Cement and construction",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Cement is a key construction material. Limestone is the main bulky input, alongside materials such as silica-bearing substances and gypsum, so local resources and cheap transport influence plant siting. Reliable energy and access to building markets also matter.",
+        "recall": {
+          "prompt": "What two location factors are especially relevant to a cement plant?",
+          "answer": "Access to bulky raw materials, especially limestone, and transport/market access (energy also matters)."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=8"
+      },
+      {
+        "id": "geo-manufacturing-automobiles",
+        "title": "Automobiles, electronics and supply networks",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Vehicle production depends on networks of component suppliers, skilled workers, transport and buyers. Electronics covers consumer equipment and telecommunications among other products; technology centres benefit from skilled labour, infrastructure and related firms. These industries illustrate that expertise and network access can matter as much as raw materials.",
+        "recall": {
+          "prompt": "What common advantage can a cluster give to a vehicle maker or electronics firm?",
+          "answer": "Nearby specialised suppliers, workers and services can lower coordination or transport costs."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=8"
+      },
+      {
+        "id": "geo-manufacturing-pollution",
+        "title": "Industrial pollution: identify the pathway",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Air can be polluted by particulate matter, smoke and gases. Untreated effluent contaminates water; dumping damages land and may affect groundwater. Hot discharge can cause thermal pollution by raising water temperature, while machinery and equipment cause noise pollution. Match the control measure to the pollutant.",
+        "recall": {
+          "prompt": "What distinguishes thermal water pollution from chemical water pollution?",
+          "answer": "Thermal pollution raises water temperature; chemical pollution adds harmful substances."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=9"
+      },
+      {
+        "id": "geo-manufacturing-control",
+        "title": "Controlling environmental damage",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Industries can reduce water demand by recycling, harvest rainwater and treat water before discharge. Air pollution controls include filters, scrubbers and cleaner fuels; redesign and silencers help limit noise. Monitoring, better processes and enforcing standards help ensure that controls actually work.",
+        "recall": {
+          "prompt": "Why is removing solid particles from effluent not always sufficient?",
+          "answer": "Dissolved chemicals or biological contaminants may still need additional treatment."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=9"
+      },
+      {
+        "id": "geo-manufacturing-industry-map",
+        "title": "Map work: industry centres and technology parks",
+        "scope": [
+          "map"
+        ],
+        "lesson": "Practise the exact CBSE list of textile centres, iron and steel works and software technology parks. First group the places by category, then identify their locations. Watch for shared labels: Mumbai appears in both textile and technology-park lists.",
+        "recall": {
+          "prompt": "Which category includes Bhilai in the official board list?",
+          "answer": "Iron and steel plants."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess106.pdf#page=10"
+      }
+    ],
+    "items": [
+      {
+        "id": "geo-manufacturing-o1",
+        "topic": "geo-manufacturing-location",
+        "kind": "objective",
+        "format": "MCQ",
+        "prompt": "Which factor explains why many sugar mills are near growers?",
+        "options": [
+          "All cane is shipped overseas before crushing",
+          "Raw cane is bulky and delay can reduce recoverable sugar",
+          "Mills have to be located in port cities",
+          "Molasses has the same weight as unprocessed cane"
+        ],
+        "answer": 1,
+        "explanation": "Closeness reduces cane transport cost and time before crushing.",
+        "distractors": [
+          "A. Mills can process cane locally.",
+          "C. A port is not a requirement.",
+          "D. This does not explain mill proximity."
+        ]
+      },
+      {
+        "id": "geo-manufacturing-o2",
+        "topic": "geo-manufacturing-classification",
+        "kind": "objective",
+        "format": "Statement selection",
+        "prompt": "An independently owned factory turns cotton into fabric. Which pair of classifications both apply?",
+        "options": [
+          "Private and agro-based",
+          "Public and mineral-based",
+          "Joint and mineral-based",
+          "Public and cooperative"
+        ],
+        "answer": 0,
+        "explanation": "Ownership is private and the principal input is agricultural.",
+        "distractors": [
+          "B. Neither the ownership nor the input fits.",
+          "C. There is no evidence of joint ownership, and cotton is agricultural.",
+          "D. Independent ownership is not evidence of public or cooperative ownership."
+        ]
+      },
+      {
+        "id": "geo-manufacturing-o3",
+        "topic": "geo-manufacturing-pollution",
+        "kind": "objective",
+        "format": "MCQ",
+        "prompt": "A factory’s discharge contains no added chemicals but raises the receiving stream’s temperature substantially. What is the concern described?",
+        "options": [
+          "Noise pollution",
+          "Only solid waste pollution",
+          "Thermal pollution",
+          "Wind erosion"
+        ],
+        "answer": 2,
+        "explanation": "Industrial hot-water discharge can change stream ecosystems.",
+        "distractors": [
+          "A. Noise is not the described change.",
+          "B. There is no reported solid waste.",
+          "D. Water temperature is the clue."
+        ]
+      },
+      {
+        "id": "geo-manufacturing-o4",
+        "topic": "geo-manufacturing-control",
+        "kind": "objective",
+        "format": "Matching",
+        "prompt": "Match the control to the affected medium. Which combination is correct?",
+        "options": [
+          "Scrubbers — air emissions; effluent treatment — water",
+          "Silencers — chemical effluent; scrubbers — workplace noise",
+          "Water recycling — road noise; settling tanks — stack gases",
+          "Tree planting — all pollutants are completely eliminated"
+        ],
+        "answer": 0,
+        "explanation": "Scrubbers capture or absorb some pollutants in an exhaust stream; effluent treatment addresses wastewater.",
+        "distractors": [
+          "B. The devices are assigned to the wrong pollution types.",
+          "C. Water recycling targets water use, and settling tanks can remove wastewater solids.",
+          "D. Trees can help but cannot replace specific controls."
+        ]
+      },
+      {
+        "id": "geo-manufacturing-w1",
+        "topic": "geo-manufacturing-location",
+        "kind": "written",
+        "marks": 3,
+        "prompt": "Explain three factors that supported the concentration of jute mills in the Hugli belt.",
+        "model": "The mills were near supplying jute-growing areas. Inexpensive water and good routes by river, road and rail supported processing and distribution. Labour and Kolkata’s established port and financial services helped connect production to markets.",
+        "groups": [
+          {
+            "label": "Any three distinct locational factors justified",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Nearby jute-growing areas provide raw material with shorter freight distances.",
+                "marks": 1
+              },
+              {
+                "text": "Access to river, rail and road networks makes movement of inputs and outputs easier.",
+                "marks": 1
+              },
+              {
+                "text": "Water availability supports processing.",
+                "marks": 1
+              },
+              {
+                "text": "Workers were available from West Bengal and nearby states.",
+                "marks": 1
+              },
+              {
+                "text": "Kolkata port and related services connect the belt to markets.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-manufacturing-w2",
+        "topic": "geo-manufacturing-control",
+        "kind": "written",
+        "marks": 5,
+        "prompt": "Explain one control for each problem: smoke or dust in exhaust, dirty wastewater, hot cooling water, excessive freshwater use, and loud machinery.",
+        "model": "Capture particles or treat stack gases at the exhaust. Treat dirty wastewater according to its pollutants. Cool hot discharge before it reaches the river. Recirculate process water or harvest rain for suitable uses to cut fresh-water demand. Enclose or maintain noisy machinery to reduce sound.",
+        "groups": [
+          {
+            "label": "Air emissions",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Fit a suitable filter, precipitator or scrubber, or adopt a cleaner fuel; explain how the measure reduces emissions.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Contaminated wastewater",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Treat wastewater by an appropriate mechanical, chemical or biological method before discharge; match the treatment to the pollution.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Hot cooling water",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Cool or recirculate discharge to prevent temperature spikes in the receiving water.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Freshwater demand",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Recycle process water or collect rain for suitable uses so the same process needs less freshwater; count this separately only if the function is explained.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Noise",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Maintain or redesign machinery, fit silencers or enclosures, or isolate vibration to reduce noise.",
+                "marks": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geo-manufacturing-c1",
+        "topic": "geo-manufacturing-pollution",
+        "kind": "case",
+        "prompt": "A factory on a river",
+        "passage": "Residents report dust near a factory’s exhaust and warmer water downstream from a cooling outlet. Tests show relatively few new pollutants in the water, but aquatic life has changed. The factory plans to reuse some water and install a dust control device.",
+        "questions": [
+          {
+            "id": "geo-manufacturing-c1a",
+            "topic": "geo-manufacturing-pollution",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "What kind of water pollution does the passage suggest most directly?",
+            "options": [
+              "Soil erosion",
+              "Noise",
+              "Thermal",
+              "Bright lighting"
+            ],
+            "answer": 2,
+            "explanation": "The stated change is warmer downstream water.",
+            "distractors": [
+              "A. The passage describes heat, not soil movement.",
+              "B. Noise is unrelated to the water temperature clue.",
+              "D. No lighting effect is described."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-manufacturing-c1b",
+            "topic": "geo-manufacturing-control",
+            "kind": "objective",
+            "format": "MCQ",
+            "prompt": "Which listed measure most directly addresses the reported dust?",
+            "options": [
+              "Dust control in the exhaust",
+              "Water reuse alone",
+              "Cooling heated wastewater",
+              "Adding noise barriers"
+            ],
+            "answer": 0,
+            "explanation": "An exhaust particle control acts on the dust source.",
+            "distractors": [
+              "B. Reusing water reduces water demand, not stack dust directly.",
+              "C. Cooling water acts on thermal pollution.",
+              "D. Noise barriers address sound."
+            ],
+            "marks": 1
+          },
+          {
+            "id": "geo-manufacturing-c1c",
+            "topic": "geo-manufacturing-control",
+            "kind": "written",
+            "marks": 2,
+            "prompt": "Explain one direct measure for the cooling outlet and one benefit of the planned reuse.",
+            "model": "Cool and recirculate the outlet water before release to prevent a sudden warm discharge. Reuse lessens fresh-water withdrawal and can reduce discharged water volume.",
+            "groups": [
+              {
+                "label": "Both measures explained separately",
+                "cap": 2,
+                "points": [
+                  {
+                    "text": "Cool or recirculate hot outlet water before discharge to reduce downstream temperature change.",
+                    "marks": 1
+                  },
+                  {
+                    "text": "Recycling reduces freshwater withdrawal or effluent volume; explain the resulting benefit.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geo-lifelines",
+    "title": "Lifelines of National Economy",
+    "discipline": "Geography",
+    "source": "https://ncert.nic.in/textbook/pdf/jess107.pdf",
+    "topics": [
+      {
+        "id": "geo-lifelines-ports",
+        "title": "Board map: major sea ports",
+        "scope": [
+          "map"
+        ],
+        "lesson": "A port connects inland producers and markets with maritime trade. Practise the ten board-list ports by grouping them along the west and east coasts. Avoid assuming the location of each just from its state capital. Kandla and Kochi are west-coast entries; Paradip and Haldia are east-coast entries.",
+        "recall": {
+          "prompt": "Which listed port is on the east coast: Kochi or Paradip?",
+          "answer": "Paradip."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess107.pdf#page=9"
+      },
+      {
+        "id": "geo-lifelines-airports",
+        "title": "Board map: international airports",
+        "scope": [
+          "map"
+        ],
+        "lesson": "The syllabus uses city names together with particular airport names. Learn the city, the published airport name and its approximate location as a single link. For example, Raja Sansi/Sri Guru Ram Das Ji is listed with Amritsar.",
+        "recall": {
+          "prompt": "Which city goes with the listed Raja Sansi/Sri Guru Ram Das Ji airport?",
+          "answer": "Amritsar."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess107.pdf#page=9"
+      },
+      {
+        "id": "geo-lifelines-transport-project",
+        "title": "Project: compare transport modes",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Different modes perform different jobs. Roads can link villages and factories to terminals; rail handles many passengers and bulky freight; waterways can be efficient for heavy cargo; pipelines move products such as gas; aviation is valuable where time or terrain matters. Research question: Why might a cotton shirt use three modes before reaching another country? Checklist: sketch the route, explain each mode, note handoffs and trade-offs, and credit map/data sources.",
+        "recall": {
+          "prompt": "Why does reliable last-mile road access matter even if the longest part of a cargo journey is by ship?",
+          "answer": "Road connections carry cargo between origins or destinations and the port or terminal."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess107.pdf#page=2"
+      },
+      {
+        "id": "geo-lifelines-communication-project",
+        "title": "Project: information makes trade possible",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Communication connects suppliers, carriers and buyers while physical transport moves people and goods. Trace how a producer confirms a shipment, monitors movement and handles delays. Checklist: draw separate arrows for cargo and information, label each participant, include one disruption and record sources.",
+        "recall": {
+          "prompt": "Give one example of an information flow that matters when a parcel is delayed.",
+          "answer": "A carrier’s status update lets a seller inform the customer and reschedule the handover."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess107.pdf#page=8"
+      },
+      {
+        "id": "geo-lifelines-trade-project",
+        "title": "Project: international trade and global links",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Imports bring products or inputs into a country, while exports send them out. Compare the value of exports and imports for the same period and currency to discuss the balance of trade. Link logistics to postwar economic connections and multinational production. Checklist: choose one good, diagram its stages, use dated trade data, distinguish fact from inference, and explain one effect on workers or consumers.",
+        "recall": {
+          "prompt": "What does a trade deficit mean for a particular period?",
+          "answer": "The value of imports was greater than the value of exports over the stated period."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess107.pdf#page=10"
+      },
+      {
+        "id": "geo-lifelines-tourism-project",
+        "title": "Project: tourism as a service",
+        "scope": [
+          "project"
+        ],
+        "lesson": "Tourism links transport, communication, hospitality and local livelihoods. It can bring revenue and encourage heritage conservation, but heavier visitor traffic can also strain water, waste systems or fragile sites. Research question: How can a destination benefit from visitors without harming the place? Checklist: choose a site, identify at least two stakeholders, use one reliable source and recommend an improvement.",
+        "recall": {
+          "prompt": "Why can international tourism bring export-like earnings without shipping physical goods?",
+          "answer": "Foreign visitors pay local providers for services consumed during their visit."
+        },
+        "source": "https://ncert.nic.in/textbook/pdf/jess107.pdf#page=11"
+      }
+    ],
+    "items": []
+  }
+]

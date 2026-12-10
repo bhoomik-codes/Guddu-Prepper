@@ -1,0 +1,1336 @@
+{
+  "asset": "/india.svg",
+  "width": 640,
+  "height": 660,
+  "items": [
+    {
+      "id": "map-congress-sessions-calcutta-september-1920",
+      "chapter": "Nationalism in India",
+      "name": "Calcutta (September 1920)",
+      "category": "Congress sessions",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 437.88,
+          "y": 301.96
+        }
+      ],
+      "tolerance": 9,
+      "note": "Now Kolkata, West Bengal. Special session in September 1920."
+    },
+    {
+      "id": "map-congress-sessions-nagpur-december-1920",
+      "chapter": "Nationalism in India",
+      "name": "Nagpur (December 1920)",
+      "category": "Congress sessions",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 247.85,
+          "y": 331.07
+        }
+      ],
+      "tolerance": 9,
+      "note": "Maharashtra. Congress adopted the Non-Cooperation programme here in December 1920."
+    },
+    {
+      "id": "map-congress-sessions-madras-1927",
+      "chapter": "Nationalism in India",
+      "name": "Madras (1927)",
+      "category": "Congress sessions",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 272.03,
+          "y": 496.51
+        }
+      ],
+      "tolerance": 9,
+      "note": "Now Chennai, Tamil Nadu."
+    },
+    {
+      "id": "map-satyagraha-movements-kheda",
+      "chapter": "Nationalism in India",
+      "name": "Kheda",
+      "category": "Satyagraha movements",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 116.44,
+          "y": 298.27
+        }
+      ],
+      "tolerance": 9,
+      "note": "Gujarat. Peasants sought revenue relief after crop failure. The marker represents the Kheda area."
+    },
+    {
+      "id": "map-satyagraha-movements-champaran",
+      "chapter": "Nationalism in India",
+      "name": "Champaran",
+      "category": "Satyagraha movements",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 367.36,
+          "y": 218.32
+        },
+        {
+          "x": 358.75,
+          "y": 215.25
+        }
+      ],
+      "tolerance": 9,
+      "note": "North-west Bihar. Indigo cultivators were the focus. The first marker is Motihari in East Champaran; Bettiah in West Champaran is also accepted."
+    },
+    {
+      "id": "map-satyagraha-movements-ahmedabad-mill-workers",
+      "chapter": "Nationalism in India",
+      "name": "Ahmedabad mill workers",
+      "category": "Satyagraha movements",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 114.39,
+          "y": 292.53
+        }
+      ],
+      "tolerance": 9,
+      "note": "Ahmedabad, Gujarat. This satyagraha concerned textile mill workers."
+    },
+    {
+      "id": "map-mass-movement-sites-jallianwala-bagh",
+      "chapter": "Nationalism in India",
+      "name": "Jallianwala Bagh",
+      "category": "Mass movement sites",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 161.54,
+          "y": 116.44
+        }
+      ],
+      "tolerance": 9,
+      "note": "Amritsar, Punjab. The massacre happened in April 1919."
+    },
+    {
+      "id": "map-mass-movement-sites-dandi-march",
+      "chapter": "Nationalism in India",
+      "name": "Dandi March",
+      "category": "Mass movement sites",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 119.11,
+          "y": 336.4
+        }
+      ],
+      "tolerance": 9,
+      "note": "Dandi on the Gujarat coast, where Gandhi broke the salt law in April 1930; do not mark the start at Sabarmati."
+    },
+    {
+      "id": "map-major-soils-alluvial-soil",
+      "chapter": "Resources and Development",
+      "name": "Alluvial soil",
+      "category": "Major soils",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 285.98,
+          "y": 220.99
+        }
+      ],
+      "tolerance": 9,
+      "note": "This example is in the Indo-Gangetic plain. Also common in river valleys and coastal deltas."
+    },
+    {
+      "id": "map-major-soils-black-soil",
+      "chapter": "Resources and Development",
+      "name": "Black soil",
+      "category": "Major soils",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 170.97,
+          "y": 355.06
+        }
+      ],
+      "tolerance": 9,
+      "note": "This example is in the Deccan Trap region of Maharashtra. Black soil is associated with cotton."
+    },
+    {
+      "id": "map-major-soils-red-and-yellow-soil",
+      "chapter": "Resources and Development",
+      "name": "Red and yellow soil",
+      "category": "Major soils",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 328.41,
+          "y": 311.6
+        }
+      ],
+      "tolerance": 9,
+      "note": "This example is in the eastern Deccan fringe. Iron compounds account for the reddish colour."
+    },
+    {
+      "id": "map-major-soils-laterite-soil",
+      "chapter": "Resources and Development",
+      "name": "Laterite soil",
+      "category": "Major soils",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 185.93,
+          "y": 526.03
+        }
+      ],
+      "tolerance": 9,
+      "note": "This example is in the Western Ghats hills. Laterite occurs in patches across several high-rainfall belts."
+    },
+    {
+      "id": "map-major-soils-arid-soil",
+      "chapter": "Resources and Development",
+      "name": "Arid soil",
+      "category": "Major soils",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 80.15,
+          "y": 212.99
+        }
+      ],
+      "tolerance": 9,
+      "note": "This example is in the dry west of Rajasthan."
+    },
+    {
+      "id": "map-major-soils-forest-and-mountain-soil",
+      "chapter": "Resources and Development",
+      "name": "Forest and mountain soil",
+      "category": "Major soils",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 209.92,
+          "y": 127.1
+        }
+      ],
+      "tolerance": 9,
+      "note": "This example is in the Himalayas. Soil varies with altitude, terrain and vegetation."
+    },
+    {
+      "id": "map-dams-salal",
+      "chapter": "Water Resources",
+      "name": "Salal",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 160.11,
+          "y": 85.28
+        }
+      ],
+      "tolerance": 9,
+      "note": "Chenab, Jammu and Kashmir."
+    },
+    {
+      "id": "map-dams-bhakra-nangal",
+      "chapter": "Water Resources",
+      "name": "Bhakra Nangal",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 193.32,
+          "y": 120.74
+        }
+      ],
+      "tolerance": 9,
+      "note": "The marker is at Bhakra Dam on the Sutlej in Himachal Pradesh; Nangal is immediately downstream in Punjab."
+    },
+    {
+      "id": "map-dams-tehri",
+      "chapter": "Water Resources",
+      "name": "Tehri",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 235.34,
+          "y": 141.86
+        }
+      ],
+      "tolerance": 9,
+      "note": "Bhagirathi, Uttarakhand."
+    },
+    {
+      "id": "map-dams-rana-pratap-sagar",
+      "chapter": "Water Resources",
+      "name": "Rana Pratap Sagar",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 175.68,
+          "y": 253.79
+        }
+      ],
+      "tolerance": 9,
+      "note": "Chambal, Rajasthan."
+    },
+    {
+      "id": "map-dams-sardar-sarovar",
+      "chapter": "Water Resources",
+      "name": "Sardar Sarovar",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 138.38,
+          "y": 317.13
+        }
+      ],
+      "tolerance": 9,
+      "note": "Narmada, Gujarat."
+    },
+    {
+      "id": "map-dams-hirakud",
+      "chapter": "Water Resources",
+      "name": "Hirakud",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 345.84,
+          "y": 323.28
+        }
+      ],
+      "tolerance": 9,
+      "note": "Mahanadi, Odisha. CBSE spells it Hirakund in this list."
+    },
+    {
+      "id": "map-dams-nagarjuna-sagar",
+      "chapter": "Water Resources",
+      "name": "Nagarjuna Sagar",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 252.36,
+          "y": 424.76
+        }
+      ],
+      "tolerance": 9,
+      "note": "Krishna, Telangana–Andhra Pradesh border. CBSE lists Nagarjun Sagar."
+    },
+    {
+      "id": "map-dams-tungabhadra",
+      "chapter": "Water Resources",
+      "name": "Tungabhadra",
+      "category": "Dams",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 191.26,
+          "y": 451.61
+        }
+      ],
+      "tolerance": 9,
+      "note": "Tungabhadra River, near Hosapete in Karnataka."
+    },
+    {
+      "id": "map-food-grain-belts-major-rice-areas",
+      "chapter": "Agriculture",
+      "name": "Major rice areas",
+      "category": "Food grain belts",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 427.63,
+          "y": 288.23
+        },
+        {
+          "x": 282.9,
+          "y": 425.78
+        },
+        {
+          "x": 513.93,
+          "y": 230.42
+        }
+      ],
+      "tolerance": 9,
+      "note": "Representative areas: the lower Ganga plain in West Bengal, Krishna delta in Andhra Pradesh, Brahmaputra valley in Assam. Not an exhaustive boundary."
+    },
+    {
+      "id": "map-food-grain-belts-major-wheat-areas",
+      "chapter": "Agriculture",
+      "name": "Major wheat areas",
+      "category": "Food grain belts",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 181.42,
+          "y": 131.2
+        },
+        {
+          "x": 204.79,
+          "y": 156.21
+        },
+        {
+          "x": 227.14,
+          "y": 193.11
+        },
+        {
+          "x": 206.64,
+          "y": 289.05
+        }
+      ],
+      "tolerance": 9,
+      "note": "Representative areas: Punjab, Haryana, western Uttar Pradesh and central Madhya Pradesh. Not an exhaustive boundary."
+    },
+    {
+      "id": "map-crop-producer-states-sugarcane-uttar-pradesh",
+      "chapter": "Agriculture",
+      "name": "Sugarcane: Uttar Pradesh",
+      "category": "Crop producer states",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 285.98,
+          "y": 209.1
+        }
+      ],
+      "tolerance": 9,
+      "note": "Uttar Pradesh is a major producer; Maharashtra and Karnataka are also major producers. The pin represents the named state, not a farm."
+    },
+    {
+      "id": "map-crop-producer-states-tea-assam",
+      "chapter": "Agriculture",
+      "name": "Tea: Assam",
+      "category": "Crop producer states",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 528.7,
+          "y": 224.88
+        }
+      ],
+      "tolerance": 9,
+      "note": "Assam is a major producer; West Bengal is another. The pin represents the named state."
+    },
+    {
+      "id": "map-crop-producer-states-coffee-karnataka",
+      "chapter": "Agriculture",
+      "name": "Coffee: Karnataka",
+      "category": "Crop producer states",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 179.99,
+          "y": 490.97
+        }
+      ],
+      "tolerance": 9,
+      "note": "Karnataka is a major producer. The pin represents the named state."
+    },
+    {
+      "id": "map-crop-producer-states-rubber-kerala",
+      "chapter": "Agriculture",
+      "name": "Rubber: Kerala",
+      "category": "Crop producer states",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 198.03,
+          "y": 567.03
+        }
+      ],
+      "tolerance": 9,
+      "note": "Kerala is a major producer. The pin represents the named state."
+    },
+    {
+      "id": "map-crop-producer-states-cotton-gujarat",
+      "chapter": "Agriculture",
+      "name": "Cotton: Gujarat",
+      "category": "Crop producer states",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 95.33,
+          "y": 307.5
+        }
+      ],
+      "tolerance": 9,
+      "note": "Gujarat is a major producer, as is Maharashtra. The pin represents the named state."
+    },
+    {
+      "id": "map-crop-producer-states-jute-west-bengal",
+      "chapter": "Agriculture",
+      "name": "Jute: West Bengal",
+      "category": "Crop producer states",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 432.75,
+          "y": 288.02
+        }
+      ],
+      "tolerance": 9,
+      "note": "West Bengal is a major producer. The pin represents the named state."
+    },
+    {
+      "id": "map-iron-ore-mines-mayurbhanj",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Mayurbhanj",
+      "category": "Iron ore mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 392.37,
+          "y": 312.62
+        }
+      ],
+      "tolerance": 9,
+      "note": "Odisha. Marker represents Badampahar in the Mayurbhanj iron-ore area."
+    },
+    {
+      "id": "map-iron-ore-mines-durg",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Durg",
+      "category": "Iron ore mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 288.85,
+          "y": 342.76
+        }
+      ],
+      "tolerance": 9,
+      "note": "Durg iron-ore belt, Chhattisgarh. Marker represents Dalli-Rajhara, not Durg city."
+    },
+    {
+      "id": "map-iron-ore-mines-bailadila",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Bailadila",
+      "category": "Iron ore mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 291.51,
+          "y": 381.71
+        }
+      ],
+      "tolerance": 9,
+      "note": "Dantewada area, Chhattisgarh. The marker represents the Bailadila deposits."
+    },
+    {
+      "id": "map-iron-ore-mines-bellary",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Bellary",
+      "category": "Iron ore mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 196.18,
+          "y": 454.69
+        }
+      ],
+      "tolerance": 9,
+      "note": "Ballari iron-ore belt, Karnataka. The marker represents the mining belt, west of Ballari city."
+    },
+    {
+      "id": "map-iron-ore-mines-kudremukh",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Kudremukh",
+      "category": "Iron ore mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 169.12,
+          "y": 494.25
+        }
+      ],
+      "tolerance": 9,
+      "note": "Western Ghats in Karnataka. Listed as a map item; a map item is not a claim of present mining activity."
+    },
+    {
+      "id": "map-coal-mines-raniganj",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Raniganj",
+      "category": "Coal mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 412.46,
+          "y": 280.44
+        }
+      ],
+      "tolerance": 9,
+      "note": "Coalfield around Raniganj in West Bengal."
+    },
+    {
+      "id": "map-coal-mines-bokaro",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Bokaro",
+      "category": "Coal mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 387.65,
+          "y": 276.34
+        }
+      ],
+      "tolerance": 9,
+      "note": "Bokaro coalfield in Jharkhand. Do not confuse it with the steel plant at Bokaro Steel City."
+    },
+    {
+      "id": "map-coal-mines-talcher",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Talcher",
+      "category": "Coal mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 373.1,
+          "y": 335.17
+        }
+      ],
+      "tolerance": 9,
+      "note": "Talcher coalfield, Odisha."
+    },
+    {
+      "id": "map-coal-mines-neyveli",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Neyveli",
+      "category": "Coal mines",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 255.84,
+          "y": 527.87
+        }
+      ],
+      "tolerance": 9,
+      "note": "Tamil Nadu. Known for lignite."
+    },
+    {
+      "id": "map-oil-fields-digboi",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Digboi",
+      "category": "Oil fields",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 586.71,
+          "y": 203.15
+        }
+      ],
+      "tolerance": 7,
+      "note": "Upper Assam, east of Naharkatia."
+    },
+    {
+      "id": "map-oil-fields-naharkatia",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Naharkatia",
+      "category": "Oil fields",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 580.97,
+          "y": 205.2
+        }
+      ],
+      "tolerance": 7,
+      "note": "Upper Assam, west of Digboi. Also written Naharkatiya."
+    },
+    {
+      "id": "map-oil-fields-mumbai-high",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Mumbai High",
+      "category": "Oil fields",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 88.76,
+          "y": 366.54
+        }
+      ],
+      "tolerance": 7,
+      "note": "Offshore oil field in the Arabian Sea, farther offshore than Bassein."
+    },
+    {
+      "id": "map-oil-fields-bassein",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Bassein",
+      "category": "Oil fields",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 99.63,
+          "y": 373.92
+        }
+      ],
+      "tolerance": 7,
+      "note": "Vasai / South Bassein, off the Maharashtra coast, mostly known for gas. The CBSE list spells it Bassien."
+    },
+    {
+      "id": "map-oil-fields-kalol",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Kalol",
+      "category": "Oil fields",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 112.75,
+          "y": 288.23
+        }
+      ],
+      "tolerance": 7,
+      "note": "The Kalol north of Ahmedabad, Gujarat, not Kalol in Panchmahal."
+    },
+    {
+      "id": "map-oil-fields-ankleshwar",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Ankleshwar",
+      "category": "Oil fields",
+      "mode": "identify",
+      "targets": [
+        {
+          "x": 123.41,
+          "y": 321.44
+        }
+      ],
+      "tolerance": 7,
+      "note": "Gujarat, south of the Narmada. Also written Ankaleshwar."
+    },
+    {
+      "id": "map-thermal-power-plants-namrup",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Namrup",
+      "category": "Thermal power plants",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 580.97,
+          "y": 207.46
+        }
+      ],
+      "tolerance": 9,
+      "note": "Assam, at Namrup."
+    },
+    {
+      "id": "map-thermal-power-plants-singrauli",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Singrauli",
+      "category": "Thermal power plants",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 321.85,
+          "y": 270.6
+        }
+      ],
+      "tolerance": 9,
+      "note": "Singrauli power station at Shaktinagar, Uttar Pradesh, near the Madhya Pradesh border."
+    },
+    {
+      "id": "map-thermal-power-plants-ramagundam",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Ramagundam",
+      "category": "Thermal power plants",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 255.43,
+          "y": 380.27
+        }
+      ],
+      "tolerance": 9,
+      "note": "Telangana, near the Godavari."
+    },
+    {
+      "id": "map-nuclear-power-plants-narora",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Narora",
+      "category": "Nuclear power plants",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 233.9,
+          "y": 187.37
+        }
+      ],
+      "tolerance": 9,
+      "note": "Uttar Pradesh, near the Ganga."
+    },
+    {
+      "id": "map-nuclear-power-plants-kakrapar",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Kakrapar",
+      "category": "Nuclear power plants",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 130.17,
+          "y": 329.23
+        }
+      ],
+      "tolerance": 9,
+      "note": "Gujarat. CBSE uses the spelling Kakrapara."
+    },
+    {
+      "id": "map-nuclear-power-plants-tarapur",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Tarapur",
+      "category": "Nuclear power plants",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 116.03,
+          "y": 358.13
+        }
+      ],
+      "tolerance": 9,
+      "note": "Maharashtra, on the coast north of Mumbai."
+    },
+    {
+      "id": "map-nuclear-power-plants-kalpakkam",
+      "chapter": "Minerals and Energy Resources",
+      "name": "Kalpakkam",
+      "category": "Nuclear power plants",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 269.99,
+          "y": 507.17
+        }
+      ],
+      "tolerance": 9,
+      "note": "Tamil Nadu, on the coast south of Chennai."
+    },
+    {
+      "id": "map-cotton-textile-centres-mumbai",
+      "chapter": "Manufacturing Industries",
+      "name": "Mumbai",
+      "category": "Cotton textile centres",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 120.54,
+          "y": 373.51
+        }
+      ],
+      "tolerance": 9,
+      "note": "Maharashtra, on India’s west coast."
+    },
+    {
+      "id": "map-cotton-textile-centres-indore",
+      "chapter": "Manufacturing Industries",
+      "name": "Indore",
+      "category": "Cotton textile centres",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 181.63,
+          "y": 298.89
+        }
+      ],
+      "tolerance": 9,
+      "note": "Western Madhya Pradesh."
+    },
+    {
+      "id": "map-cotton-textile-centres-surat",
+      "chapter": "Manufacturing Industries",
+      "name": "Surat",
+      "category": "Cotton textile centres",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 119.51,
+          "y": 330.66
+        }
+      ],
+      "tolerance": 9,
+      "note": "Southern Gujarat, on the Tapi."
+    },
+    {
+      "id": "map-cotton-textile-centres-kanpur",
+      "chapter": "Manufacturing Industries",
+      "name": "Kanpur",
+      "category": "Cotton textile centres",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 273.26,
+          "y": 222.42
+        }
+      ],
+      "tolerance": 9,
+      "note": "Uttar Pradesh, on the Ganga."
+    },
+    {
+      "id": "map-cotton-textile-centres-coimbatore",
+      "chapter": "Manufacturing Industries",
+      "name": "Coimbatore",
+      "category": "Cotton textile centres",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 204.18,
+          "y": 538.74
+        }
+      ],
+      "tolerance": 9,
+      "note": "Western Tamil Nadu."
+    },
+    {
+      "id": "map-iron-and-steel-plants-durgapur",
+      "chapter": "Manufacturing Industries",
+      "name": "Durgapur",
+      "category": "Iron and steel plants",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 415.74,
+          "y": 282.08
+        }
+      ],
+      "tolerance": 9,
+      "note": "West Bengal, in the Damodar industrial belt."
+    },
+    {
+      "id": "map-iron-and-steel-plants-bokaro",
+      "chapter": "Manufacturing Industries",
+      "name": "Bokaro",
+      "category": "Iron and steel plants",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 392.16,
+          "y": 279.41
+        }
+      ],
+      "tolerance": 9,
+      "note": "Jharkhand. Locate the steel city rather than the coalfield."
+    },
+    {
+      "id": "map-iron-and-steel-plants-jamshedpur",
+      "chapter": "Manufacturing Industries",
+      "name": "Jamshedpur",
+      "category": "Iron and steel plants",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 393.6,
+          "y": 297.25
+        }
+      ],
+      "tolerance": 9,
+      "note": "Jharkhand, at the Subarnarekha and Kharkai river junction."
+    },
+    {
+      "id": "map-iron-and-steel-plants-bhilai",
+      "chapter": "Manufacturing Industries",
+      "name": "Bhilai",
+      "category": "Iron and steel plants",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 295.0,
+          "y": 330.05
+        }
+      ],
+      "tolerance": 9,
+      "note": "Chhattisgarh; the steel plant is east of Durg."
+    },
+    {
+      "id": "map-iron-and-steel-plants-vijayanagar",
+      "chapter": "Manufacturing Industries",
+      "name": "Vijayanagar",
+      "category": "Iron and steel plants",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 198.24,
+          "y": 453.87
+        }
+      ],
+      "tolerance": 9,
+      "note": "Karnataka; the steelworks are at Toranagallu near Ballari, not the historic ruins at Hampi."
+    },
+    {
+      "id": "map-iron-and-steel-plants-salem",
+      "chapter": "Manufacturing Industries",
+      "name": "Salem",
+      "category": "Iron and steel plants",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 226.93,
+          "y": 525.41
+        }
+      ],
+      "tolerance": 9,
+      "note": "Tamil Nadu; the plant is west of Salem city."
+    },
+    {
+      "id": "map-software-technology-parks-noida",
+      "chapter": "Manufacturing Industries",
+      "name": "Noida",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 211.97,
+          "y": 178.96
+        }
+      ],
+      "tolerance": 9,
+      "note": "Uttar Pradesh, on the edge of Delhi."
+    },
+    {
+      "id": "map-software-technology-parks-gandhinagar",
+      "chapter": "Manufacturing Industries",
+      "name": "Gandhinagar",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 115.62,
+          "y": 288.64
+        }
+      ],
+      "tolerance": 9,
+      "note": "Gujarat, north of Ahmedabad."
+    },
+    {
+      "id": "map-software-technology-parks-mumbai",
+      "chapter": "Manufacturing Industries",
+      "name": "Mumbai",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 120.54,
+          "y": 373.51
+        }
+      ],
+      "tolerance": 9,
+      "note": "Maharashtra, on India’s west coast."
+    },
+    {
+      "id": "map-software-technology-parks-pune",
+      "chapter": "Manufacturing Industries",
+      "name": "Pune",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 140.63,
+          "y": 384.99
+        }
+      ],
+      "tolerance": 9,
+      "note": "Maharashtra, inland from Mumbai."
+    },
+    {
+      "id": "map-software-technology-parks-hyderabad",
+      "chapter": "Manufacturing Industries",
+      "name": "Hyderabad",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 235.54,
+          "y": 408.15
+        }
+      ],
+      "tolerance": 9,
+      "note": "Telangana."
+    },
+    {
+      "id": "map-software-technology-parks-bengaluru",
+      "chapter": "Manufacturing Industries",
+      "name": "Bengaluru",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 217.1,
+          "y": 498.76
+        }
+      ],
+      "tolerance": 9,
+      "note": "Karnataka. Also written Bangalore."
+    },
+    {
+      "id": "map-software-technology-parks-chennai",
+      "chapter": "Manufacturing Industries",
+      "name": "Chennai",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 272.03,
+          "y": 496.51
+        }
+      ],
+      "tolerance": 9,
+      "note": "Tamil Nadu, on the Coromandel Coast."
+    },
+    {
+      "id": "map-software-technology-parks-thiruvananthapuram",
+      "chapter": "Manufacturing Industries",
+      "name": "Thiruvananthapuram",
+      "category": "Software technology parks",
+      "mode": "locate",
+      "targets": [
+        {
+          "x": 203.77,
+          "y": 589.99
+        }
+      ],
+      "tolerance": 9,
+      "note": "Southern Kerala. Also written Trivandrum."
+    },
+    {
+      "id": "map-major-seaports-kandla",
+      "chapter": "Lifelines of National Economy",
+      "name": "Kandla",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 66.01,
+          "y": 292.74
+        }
+      ],
+      "tolerance": 9,
+      "note": "Gulf of Kachchh, Gujarat. The port is now Deendayal Port."
+    },
+    {
+      "id": "map-major-seaports-mumbai",
+      "chapter": "Lifelines of National Economy",
+      "name": "Mumbai",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 119.92,
+          "y": 376.38
+        }
+      ],
+      "tolerance": 9,
+      "note": "Maharashtra. Mark Mumbai Port, not Jawaharlal Nehru Port across the harbour."
+    },
+    {
+      "id": "map-major-seaports-mormugao",
+      "chapter": "Lifelines of National Economy",
+      "name": "Mormugao",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 139.4,
+          "y": 448.74
+        }
+      ],
+      "tolerance": 9,
+      "note": "Goa, by the Zuari estuary. CBSE spells it Marmagao."
+    },
+    {
+      "id": "map-major-seaports-new-mangalore",
+      "chapter": "Lifelines of National Economy",
+      "name": "New Mangalore",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 160.31,
+          "y": 499.79
+        }
+      ],
+      "tolerance": 9,
+      "note": "Panambur on the Karnataka coast."
+    },
+    {
+      "id": "map-major-seaports-kochi",
+      "chapter": "Lifelines of National Economy",
+      "name": "Kochi",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 190.03,
+          "y": 560.47
+        }
+      ],
+      "tolerance": 9,
+      "note": "Kerala. Also written Cochin."
+    },
+    {
+      "id": "map-major-seaports-tuticorin",
+      "chapter": "Lifelines of National Economy",
+      "name": "Tuticorin",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 229.6,
+          "y": 585.27
+        }
+      ],
+      "tolerance": 9,
+      "note": "Southern Tamil Nadu. V.O. Chidambaranar Port at Thoothukudi."
+    },
+    {
+      "id": "map-major-seaports-chennai",
+      "chapter": "Lifelines of National Economy",
+      "name": "Chennai",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 272.65,
+          "y": 496.1
+        }
+      ],
+      "tolerance": 9,
+      "note": "Tamil Nadu, on the Bay of Bengal."
+    },
+    {
+      "id": "map-major-seaports-visakhapatnam",
+      "chapter": "Lifelines of National Economy",
+      "name": "Visakhapatnam",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 333.74,
+          "y": 401.8
+        }
+      ],
+      "tolerance": 9,
+      "note": "Andhra Pradesh, on the Bay of Bengal."
+    },
+    {
+      "id": "map-major-seaports-paradip",
+      "chapter": "Lifelines of National Economy",
+      "name": "Paradip",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 403.44,
+          "y": 349.32
+        }
+      ],
+      "tolerance": 9,
+      "note": "Odisha, off the Mahanadi delta."
+    },
+    {
+      "id": "map-major-seaports-haldia",
+      "chapter": "Lifelines of National Economy",
+      "name": "Haldia",
+      "category": "Major seaports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 432.35,
+          "y": 312.83
+        }
+      ],
+      "tolerance": 9,
+      "note": "West Bengal, near the mouth of the Hooghly estuary."
+    },
+    {
+      "id": "map-international-airports-amritsar",
+      "chapter": "Lifelines of National Economy",
+      "name": "Amritsar",
+      "category": "International airports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 159.9,
+          "y": 114.59
+        }
+      ],
+      "tolerance": 9,
+      "note": "Sri Guru Ram Dass Jee International Airport, also called Raja Sansi."
+    },
+    {
+      "id": "map-international-airports-delhi",
+      "chapter": "Lifelines of National Economy",
+      "name": "Delhi",
+      "category": "International airports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 207.05,
+          "y": 179.17
+        }
+      ],
+      "tolerance": 9,
+      "note": "Indira Gandhi International Airport."
+    },
+    {
+      "id": "map-international-airports-mumbai",
+      "chapter": "Lifelines of National Economy",
+      "name": "Mumbai",
+      "category": "International airports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 120.34,
+          "y": 373.3
+        }
+      ],
+      "tolerance": 9,
+      "note": "Chhatrapati Shivaji Maharaj International Airport."
+    },
+    {
+      "id": "map-international-airports-chennai",
+      "chapter": "Lifelines of National Economy",
+      "name": "Chennai",
+      "category": "International airports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 269.99,
+          "y": 498.35
+        }
+      ],
+      "tolerance": 9,
+      "note": "Chennai International Airport, Meenambakkam."
+    },
+    {
+      "id": "map-international-airports-kolkata",
+      "chapter": "Lifelines of National Economy",
+      "name": "Kolkata",
+      "category": "International airports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 439.73,
+          "y": 300.32
+        }
+      ],
+      "tolerance": 9,
+      "note": "Netaji Subhas Chandra Bose International Airport."
+    },
+    {
+      "id": "map-international-airports-hyderabad",
+      "chapter": "Lifelines of National Economy",
+      "name": "Hyderabad",
+      "category": "International airports",
+      "mode": "both",
+      "targets": [
+        {
+          "x": 234.32,
+          "y": 411.23
+        }
+      ],
+      "tolerance": 9,
+      "note": "Rajiv Gandhi International Airport at Shamshabad."
+    }
+  ]
+}

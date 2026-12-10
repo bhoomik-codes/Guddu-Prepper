@@ -1,0 +1,2009 @@
+[
+  {
+    "id": "civics-power",
+    "title": "Power-sharing",
+    "discipline": "Political Science",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess401.pdf",
+    "topics": [
+      {
+        "id": "civics-power-belgium",
+        "title": "Belgium: language and political tension",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Dutch speakers form a national majority; French speakers are the majority in Brussels. The wealth and influence of the historically better-off French-speaking minority fed tensions. A simple national majority rule could leave one group dominant nationally and another locally.",
+        "recall": {
+          "prompt": "Why did national and Brussels language majorities pose different problems?",
+          "answer": "Dutch speakers were the national majority, but French speakers were the Brussels majority, so each group could be vulnerable at a different level."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess401.pdf"
+      },
+      {
+        "id": "civics-power-sri-lanka",
+        "title": "Sri Lanka: majoritarianism",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Following independence in 1948, leaders favoured Sinhala speakers. In 1956 Sinhala became the only official language. Preferential policies in government jobs and university places and constitutional protection for Buddhism deepened many Tamils’ sense of exclusion. Demands for recognition, equal opportunity and autonomy were not adequately accommodated, and civil war followed.",
+        "recall": {
+          "prompt": "Name two Sri Lankan measures that illustrate majoritarianism.",
+          "answer": "Any two: Sinhala-only official language, preferences in university admission and government jobs, and special constitutional protection for Buddhism."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess401.pdf"
+      },
+      {
+        "id": "civics-power-settlement",
+        "title": "Belgium’s accommodation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Belgium used several safeguards at once. Its central cabinet has equal numbers of Dutch- and French-speaking ministers. Regional governments have their own powers. Brussels has equal representation of both communities in its government. A separate community government deals with cultural, educational and language affairs.",
+        "recall": {
+          "prompt": "Which Belgian institution deals with language, education and culture?",
+          "answer": "The community government."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess401.pdf"
+      },
+      {
+        "id": "civics-power-reasons",
+        "title": "Why share power?",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A prudential reason is about results: sharing can prevent group conflict and protect stability. A moral reason is about democratic rights: the people affected have a claim to participate in how they are governed. A shared decision can be slower to reach and still be justified on both grounds.",
+        "recall": {
+          "prompt": "A council gives affected residents a voice because they deserve one. Which reason is this?",
+          "answer": "The moral reason: people have a democratic right to participate."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess401.pdf"
+      },
+      {
+        "id": "civics-power-forms",
+        "title": "Four forms of power-sharing",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Horizontal sharing divides powers among organs at the same level, such as courts and Parliament. Vertical sharing divides them across territorial levels. Rules can guarantee a place to particular social groups, and coalitions, pressure groups and movements can distribute or influence political power.",
+        "recall": {
+          "prompt": "Classify a court reviewing a law and a state government managing police.",
+          "answer": "Court reviewing a law: horizontal sharing. State power over police: vertical sharing."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess401.pdf"
+      },
+      {
+        "id": "civics-power-india",
+        "title": "Compare India, Belgium and Sri Lanka",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "India combines constitutional divisions between Union and states, representative safeguards and checks between organs. Belgium designed safeguards around language communities and regions. The Sri Lankan example shows what can happen when the numerical majority is treated as entitled to permanent dominance instead of sharing power.",
+        "recall": {
+          "prompt": "Name an Indian power-sharing arrangement comparable to Belgium’s regional autonomy.",
+          "answer": "Constitutionally allocated powers of state governments, an example of vertical division."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess401.pdf"
+      }
+    ],
+    "items": [
+      {
+        "id": "civics-power-q-bel",
+        "topic": "civics-power-belgium",
+        "kind": "objective",
+        "prompt": "Why would national population shares alone be a poor model for governing Brussels?",
+        "options": [
+          "Language groups have the same shares everywhere.",
+          "The national Dutch-speaking majority and the local French-speaking majority differ.",
+          "Brussels has no French speakers.",
+          "Only judges use either language."
+        ],
+        "answer": 1,
+        "explanation": "The population balance in Brussels differs from that in Belgium as a whole.",
+        "distractors": [
+          "The chapter emphasises the opposite.",
+          "French speakers form the local majority.",
+          "Language communities include the wider public."
+        ],
+        "format": "Application"
+      },
+      {
+        "id": "civics-power-q-sl",
+        "topic": "civics-power-sri-lanka",
+        "kind": "objective",
+        "prompt": "Which action most closely resembles majoritarianism?",
+        "options": [
+          "Letting every community select cultural representatives.",
+          "Requiring impartial review of state decisions.",
+          "Giving a dominant language exclusive official status and ignoring minority claims.",
+          "Giving different provinces constitutional powers."
+        ],
+        "answer": 2,
+        "explanation": "Majoritarianism ignores minority wishes by treating majority preference as sufficient.",
+        "distractors": [
+          "This distributes authority.",
+          "Review constrains government.",
+          "Federalism distributes authority territorially."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-power-q-ar",
+        "topic": "civics-power-reasons",
+        "kind": "objective",
+        "prompt": "Assertion: Sharing power can reduce the risk of social conflict. Reason: People have a right to be consulted on decisions affecting them.",
+        "options": [
+          "Both true; reason explains assertion.",
+          "Both true; reason does not explain assertion.",
+          "Assertion true; reason false.",
+          "Assertion false; reason true."
+        ],
+        "answer": 1,
+        "explanation": "Both are valid grounds, but the reason states a moral principle, not how sharing lowers conflict risk.",
+        "distractors": [
+          "It confuses moral and prudential reasoning.",
+          "The right is a valid moral ground.",
+          "Conflict reduction is a valid prudential case."
+        ],
+        "format": "Assertion–reason"
+      },
+      {
+        "id": "civics-power-q-match",
+        "topic": "civics-power-forms",
+        "kind": "objective",
+        "prompt": "Match: 1. Court reviews a bill; 2. Regional government runs health services; 3. Guaranteed seats for a social group; 4. Parties jointly form a cabinet.",
+        "options": [
+          "1 horizontal; 2 vertical; 3 social groups; 4 coalition.",
+          "1 vertical; 2 horizontal; 3 coalition; 4 social groups.",
+          "1 coalition; 2 vertical; 3 horizontal; 4 social groups.",
+          "1 horizontal; 2 coalition; 3 vertical; 4 social groups."
+        ],
+        "answer": 0,
+        "explanation": "The institutions distinguish same-level checks, territorial levels, social inclusion and party bargaining.",
+        "distractors": [
+          "A court is a different organ, not level.",
+          "A court review is not a party alliance.",
+          "A regional government illustrates vertical power."
+        ],
+        "format": "Matching"
+      },
+      {
+        "id": "civics-power-q-why",
+        "topic": "civics-power-reasons",
+        "kind": "written",
+        "prompt": "Distinguish the prudential and moral reasons for power-sharing. Give one point for each.",
+        "marks": 2,
+        "groups": [
+          {
+            "label": "Prudential reason",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Explains a practical benefit such as reduced conflict, stability or a stronger basis for unity.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Moral reason",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Explains the democratic right of affected people to participate or be consulted.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Sharing power can reduce conflict and improve stability, which is a prudential benefit. It also respects people’s right to help govern themselves, which is a moral reason."
+      },
+      {
+        "id": "civics-power-q-four",
+        "topic": "civics-power-settlement",
+        "kind": "written",
+        "prompt": "Describe any three distinct safeguards in the Belgian accommodation model.",
+        "marks": 3,
+        "groups": [
+          {
+            "label": "Any three distinct safeguards",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Equal numbers of Dutch- and French-speaking ministers in the central cabinet.",
+                "marks": 1
+              },
+              {
+                "text": "Special laws need support from a majority in each linguistic group, so one group cannot decide alone.",
+                "marks": 1
+              },
+              {
+                "text": "Regional governments have substantial powers and are not subordinate to the central government in their sphere.",
+                "marks": 1
+              },
+              {
+                "text": "Brussels has equal representation for both communities in its government.",
+                "marks": 1
+              },
+              {
+                "text": "Community government addresses cultural, education and language matters.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "The central cabinet balances Dutch- and French-speaking ministers. Regional governments exercise constitutionally assigned powers. Separate community governments handle education, language and culture."
+      },
+      {
+        "id": "civics-power-q-compare",
+        "topic": "civics-power-india",
+        "kind": "written",
+        "prompt": "Compare the Belgian accommodation model with Sri Lankan majoritarian measures. Explain one consequence for each. Use five distinct points total.",
+        "marks": 5,
+        "groups": [
+          {
+            "label": "Belgian measures: any two",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Equal central cabinet representation for Dutch and French speakers.",
+                "marks": 1
+              },
+              {
+                "text": "Special-law safeguards protect both language groups.",
+                "marks": 1
+              },
+              {
+                "text": "Regions exercise their own powers.",
+                "marks": 1
+              },
+              {
+                "text": "Brussels balances the two communities in its government.",
+                "marks": 1
+              },
+              {
+                "text": "Community government has cultural, education and language powers.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Sri Lankan measures: any two",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Sinhala was made the only official language in 1956.",
+                "marks": 1
+              },
+              {
+                "text": "Preference for Sinhala applicants in public employment and university admission.",
+                "marks": 1
+              },
+              {
+                "text": "Buddhism received special constitutional protection.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Contrast outcomes",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Belgian arrangements helped avoid serious conflict; Sri Lankan exclusion deepened alienation and contributed to civil war. Both consequences required.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Belgium balanced language groups in its central cabinet and gave regions independent powers. This helped communities live together with less conflict. Sri Lanka privileged Sinhala as the official language and favoured Sinhala applicants in key opportunities. These decisions alienated many Tamils and contributed to conflict and civil war."
+      },
+      {
+        "id": "civics-power-q-1956",
+        "topic": "civics-power-sri-lanka",
+        "kind": "date",
+        "prompt": "In which year did Sri Lanka pass its Sinhala-only language law?",
+        "answer": "1956"
+      },
+      {
+        "id": "civics-power-q-amend",
+        "topic": "civics-power-settlement",
+        "kind": "date",
+        "prompt": "What happened to Belgium’s constitutional arrangements from 1970 to 1993?",
+        "answer": "Belgium amended its Constitution four times to create an arrangement for sharing power."
+      },
+      {
+        "id": "civics-power-q-district",
+        "topic": "civics-power-forms",
+        "kind": "case",
+        "prompt": "Different communities, shared decisions",
+        "passage": "In a fictional bilingual country, the national assembly is elected by the entire country. Each region sets its own school rules within constitutional limits. The highest court can review laws. In a bilingual city, seats on the culture committee are divided equally between speakers of both languages.",
+        "questions": [
+          {
+            "id": "civics-power-q-district-a",
+            "topic": "civics-power-forms",
+            "kind": "objective",
+            "prompt": "Which detail illustrates vertical power-sharing?",
+            "options": [
+              "Regions set school rules.",
+              "The court reviews laws.",
+              "Seats go to two language groups.",
+              "The assembly is elected."
+            ],
+            "answer": 0,
+            "explanation": "A regional tier has its own rule-making area.",
+            "distractors": [
+              "Court review is horizontal.",
+              "This is group-based inclusion.",
+              "Election alone does not identify allocation across levels."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-power-q-district-b",
+            "topic": "civics-power-forms",
+            "kind": "objective",
+            "prompt": "Which detail illustrates horizontal power-sharing?",
+            "options": [
+              "Regions set school rules.",
+              "Culture committee seats are divided.",
+              "A court can review laws.",
+              "Speakers live in one city."
+            ],
+            "answer": 2,
+            "explanation": "The judiciary checks the lawmaking organ.",
+            "distractors": [
+              "That is vertical.",
+              "That is social-group representation.",
+              "Residence is not an institutional check."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-power-q-district-c",
+            "topic": "civics-power-reasons",
+            "kind": "written",
+            "prompt": "Explain one prudential and one moral reason for equal representation on the committee.",
+            "marks": 2,
+            "groups": [
+              {
+                "label": "Prudential",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Links shared seats to reduced fears of group domination, less conflict or greater stability.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Moral",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Links shared seats to both affected communities having a democratic right to a voice.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "model": "Equal seats can reduce the fear that one group will impose cultural decisions. They also give both affected groups a voice they are entitled to in a democracy."
+          }
+        ]
+      },
+      {
+        "id": "civics-power-q-chronology",
+        "topic": "civics-power-sri-lanka",
+        "kind": "objective",
+        "format": "Chronology",
+        "prompt": "Order the three developments: A. Sri Lanka becomes independent; B. Sinhala-only language law passes; C. Belgium begins its series of constitutional amendments for power-sharing.",
+        "options": [
+          "C → B → A",
+          "B → A → C",
+          "A → C → B",
+          "A → B → C"
+        ],
+        "answer": 3,
+        "explanation": "Sri Lanka became independent in 1948, passed the language law in 1956, and Belgium’s amendment period began in 1970.",
+        "distractors": [
+          "The Belgian process was later.",
+          "Independence came before the law.",
+          "The Sri Lankan law predates the Belgian process."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civics-federal",
+    "title": "Federalism",
+    "discipline": "Political Science",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf",
+    "topics": [
+      {
+        "id": "civics-federal-features",
+        "title": "What makes a system federal?",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Federalism shares authority across two or more levels. The same citizens are governed by each level, but each has authority in a different sphere. A constitution fixes these powers, courts settle disputes, and revenue sources give each level the means to act. The centre cannot normally erase a constitutional tier by passing an ordinary law.",
+        "recall": {
+          "prompt": "Why is a national ministry with district offices not by itself federal?",
+          "answer": "The offices do not have constitutionally protected authority of their own."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-types",
+        "title": "Coming-together and holding-together federations",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "In a coming-together federation, independent units join voluntarily and usually retain comparable powers; the United States is an example. In a holding-together model a large country divides power between national and regional levels. India is an example; the Union is generally stronger and not all units have exactly the same status.",
+        "recall": {
+          "prompt": "How does the starting point differ in the two models?",
+          "answer": "Independent units unite in coming-together federations; an existing large country shares power in holding-together federations."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-lists",
+        "title": "India’s constitutional lists and courts",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The Union List covers matters such as defence and currency. Police and agriculture are examples in the State List. The Concurrent List includes education, where both levels can legislate; generally, a Union law prevails in a conflict. Unlisted or residuary subjects ordinarily belong to the Union. The higher judiciary interprets the division of powers.",
+        "recall": {
+          "prompt": "Who can legislate on education, and whose law generally prevails if they conflict?",
+          "answer": "Both Union and state; generally the Union law prevails."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-amend",
+        "title": "Changing federal powers and asymmetry",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Changing core federal provisions requires a special majority in Parliament and ratification by at least half the states. Federal units need not be identical: some states have special protections and Union Territories generally have fewer powers than states. These differences coexist with a common constitutional system.",
+        "recall": {
+          "prompt": "Can Parliament redraw the constitutional division of federal powers by an ordinary majority alone?",
+          "answer": "No. Core federal provisions need a special majority in Parliament and ratification by at least half the states."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-states",
+        "title": "Linguistic states",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Reorganisation created many states broadly around shared languages, though culture, ethnicity and geography mattered too. The creation of states for regional aspirations did not automatically split India; it made administration easier for many people and helped accommodate diversity within the Union.",
+        "recall": {
+          "prompt": "Why was linguistic reorganisation compatible with national unity?",
+          "answer": "It recognised regional identities within a common Union and made administration more accessible."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-language",
+        "title": "Language policy",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The Constitution does not declare a national language. Hindi is an official language of the Union, and English continues for official purposes alongside it. States may choose official languages for their own work. Avoiding forced replacement of English and recognising linguistic diversity reduced conflict.",
+        "recall": {
+          "prompt": "Is Hindi India’s national language?",
+          "answer": "No. Hindi is an official language of the Union, not a constitutionally declared national language."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-relations",
+        "title": "Centre–state relations and coalition politics",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Formal constitutional powers are only one part of federalism. Regional parties and coalition governments at the Union level gave state-based voices greater influence. More cooperative relationships and checks on arbitrary dismissal of state governments helped states exercise their powers in practice.",
+        "recall": {
+          "prompt": "How can a coalition at the centre strengthen federal practice?",
+          "answer": "National leaders may need support from regional parties and must negotiate more seriously with state-based voices."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-local",
+        "title": "Rural and urban local government",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The 1992 constitutional changes gave local government a stronger basis. A gram panchayat is the elected village-level body; the gram sabha brings together voters in its area. Panchayat samitis and zilla parishads work at block and district scale. Towns have municipalities and large cities municipal corporations.",
+        "recall": {
+          "prompt": "How do a gram sabha and a gram panchayat differ?",
+          "answer": "The sabha is the body of voters; the panchayat is the elected institution that carries out local governance."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      },
+      {
+        "id": "civics-federal-devolution",
+        "title": "Decentralisation: safeguards and limits",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Local government brings decisions closer to people. The constitutional changes provided for regular elections, reserved seats for disadvantaged groups and at least one-third reservation for women, independent State Election Commissions, and sharing of some powers and revenue. Practice differs among states, and local bodies need adequate funds and real authority to matter.",
+        "recall": {
+          "prompt": "Why do regular elections alone not guarantee strong local government?",
+          "answer": "Local bodies also need meaningful decision powers and enough revenue to act."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess402.pdf"
+      }
+    ],
+    "items": [
+      {
+        "id": "civics-federal-q-lists",
+        "topic": "civics-federal-lists",
+        "kind": "objective",
+        "prompt": "Match each subject with its usual constitutional list: police, currency, education.",
+        "options": [
+          "State, Union, Concurrent",
+          "Union, State, Concurrent",
+          "Concurrent, Union, State",
+          "State, Concurrent, Union"
+        ],
+        "answer": 0,
+        "explanation": "Police is in the State List, currency is in the Union List and education is concurrent.",
+        "distractors": [
+          "Police is not normally a Union subject.",
+          "Education is not State-only.",
+          "Currency is Union-only in this list division."
+        ],
+        "format": "Matching"
+      },
+      {
+        "id": "civics-federal-q-types",
+        "topic": "civics-federal-types",
+        "kind": "objective",
+        "prompt": "Independent provinces create a federation and retain comparable powers. What model is this?",
+        "options": [
+          "Holding together",
+          "Decentralised unitary administration",
+          "Coming together",
+          "Majoritarianism"
+        ],
+        "answer": 2,
+        "explanation": "The independent units create a larger common system by agreement.",
+        "distractors": [
+          "In holding together, one existing country distributes powers.",
+          "Administrative offices need not retain independent authority.",
+          "Majoritarianism concerns majority dominance."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-federal-q-language",
+        "topic": "civics-federal-language",
+        "kind": "objective",
+        "prompt": "Which pair of statements is correct? I. India has no constitutionally designated national language. II. States may have official languages of their own. III. English ceased to be used by the Union for official purposes.",
+        "options": [
+          "I and III",
+          "I and II",
+          "II and III",
+          "III only"
+        ],
+        "answer": 1,
+        "explanation": "I and II are correct. English continues for Union official purposes.",
+        "distractors": [
+          "III is incorrect.",
+          "III is incorrect.",
+          "English did not cease officially."
+        ],
+        "format": "Statement combinations"
+      },
+      {
+        "id": "civics-federal-q-local",
+        "topic": "civics-federal-local",
+        "kind": "objective",
+        "prompt": "Which institution consists of the voters in a village panchayat area?",
+        "options": [
+          "Zilla parishad",
+          "Municipal corporation",
+          "State Election Commission",
+          "Gram sabha"
+        ],
+        "answer": 3,
+        "explanation": "The gram sabha is the body of registered village voters.",
+        "distractors": [
+          "This is a district-level body.",
+          "This governs a large urban area.",
+          "This oversees local elections."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-federal-q-constitution",
+        "topic": "civics-federal-features",
+        "kind": "written",
+        "prompt": "Explain any three features that distinguish a federation from ordinary administrative delegation.",
+        "marks": 3,
+        "groups": [
+          {
+            "label": "Any three",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Two or more constitutionally recognised levels govern the same citizens.",
+                "marks": 1
+              },
+              {
+                "text": "Different levels have their own defined powers.",
+                "marks": 1
+              },
+              {
+                "text": "The constitution protects the basic division against unilateral changes.",
+                "marks": 1
+              },
+              {
+                "text": "Courts settle major disputes about constitutional jurisdiction.",
+                "marks": 1
+              },
+              {
+                "text": "Revenue powers or sources are allocated so governments can perform their functions.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Different constitutional levels share authority over the same population. Each has a legally assigned sphere. The centre cannot unilaterally withdraw a constitutionally reserved state power; courts can enforce the division."
+      },
+      {
+        "id": "civics-federal-q-practice",
+        "topic": "civics-federal-relations",
+        "kind": "written",
+        "prompt": "Explain three ways in which India strengthened federalism in practice.",
+        "marks": 3,
+        "groups": [
+          {
+            "label": "Linguistic states",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Recognition of regional languages or identities through state reorganisation improved accommodation or administration.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Language policy",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Explains continued use of English, state official languages or non-imposition of Hindi as accommodation.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Centre–state relations",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Explains how regional parties, coalition bargaining, or limits on dismissal enabled greater state influence.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Linguistic reorganisation acknowledged regional identities. A flexible language policy allowed English to continue and states to use their own languages. Regional parties gained a stronger negotiating role when coalition governments required their support."
+      },
+      {
+        "id": "civics-federal-q-devolution",
+        "topic": "civics-federal-devolution",
+        "kind": "written",
+        "prompt": "State the purpose of decentralisation and any four distinct constitutional measures that support local self-government.",
+        "marks": 5,
+        "groups": [
+          {
+            "label": "Purpose",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Local participation or local problem-solving improves by moving decision-making closer to residents.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Any four measures",
+            "cap": 4,
+            "points": [
+              {
+                "text": "Regular local elections are required.",
+                "marks": 1
+              },
+              {
+                "text": "Seats are reserved for Scheduled Castes, Scheduled Tribes and Other Backward Classes as applicable.",
+                "marks": 1
+              },
+              {
+                "text": "At least one-third of positions are reserved for women.",
+                "marks": 1
+              },
+              {
+                "text": "A State Election Commission oversees local elections.",
+                "marks": 1
+              },
+              {
+                "text": "States are required to share some powers and revenue with local institutions.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Local decisions should be made closer to the people affected. Regular elections and State Election Commissions protect representation. Reservations make room for disadvantaged groups and women. Sharing powers and revenue provides capacity to act."
+      },
+      {
+        "id": "civics-federal-q-1992",
+        "topic": "civics-federal-devolution",
+        "kind": "date",
+        "prompt": "In which year were constitutional changes made to strengthen local government in India?",
+        "answer": "1992"
+      },
+      {
+        "id": "civics-federal-q-village",
+        "topic": "civics-federal-local",
+        "kind": "case",
+        "prompt": "Two tiers decide how a road is repaired",
+        "passage": "An elected village body allocates funds for a footpath. At a meeting of the village’s registered voters, residents ask why a different road was prioritised. In the nearby large city, an elected urban institution discusses maintenance. A newspaper reports that both institutions struggle to collect local funds.",
+        "questions": [
+          {
+            "id": "civics-federal-q-village-a",
+            "topic": "civics-federal-local",
+            "kind": "objective",
+            "prompt": "Who is meeting to question the village decision?",
+            "options": [
+              "Union cabinet",
+              "Gram sabha",
+              "Panchayat samiti",
+              "Zilla parishad"
+            ],
+            "answer": 1,
+            "explanation": "Registered voters assemble as the gram sabha.",
+            "distractors": [
+              "The national executive is not a village voters’ body.",
+              "A samiti is block-level.",
+              "A parishad is district-level."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-federal-q-village-b",
+            "topic": "civics-federal-local",
+            "kind": "objective",
+            "prompt": "What is the appropriate elected institution for the large city?",
+            "options": [
+              "Gram panchayat",
+              "Gram sabha",
+              "Municipal corporation",
+              "Zilla parishad"
+            ],
+            "answer": 2,
+            "explanation": "Municipal corporations serve large urban areas.",
+            "distractors": [
+              "A panchayat serves villages.",
+              "A sabha is a village voter body.",
+              "A parishad works at rural district level."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-federal-q-village-c",
+            "topic": "civics-federal-devolution",
+            "kind": "written",
+            "prompt": "Use the report to explain one benefit and one limit of decentralisation.",
+            "marks": 2,
+            "groups": [
+              {
+                "label": "Benefit",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Residents can question priorities directly in the voters’ meeting, strengthening local accountability.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Limit",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Poor revenue limits the local institutions’ ability to repair roads or carry out decisions.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "model": "Local residents can hold decision-makers to account about works that affect them. But scarce funds can leave elected bodies unable to provide the services they were created to manage."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civics-identity",
+    "title": "Gender, Religion and Caste",
+    "discipline": "Political Science",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf",
+    "topics": [
+      {
+        "id": "civics-identity-gender",
+        "title": "Gender and the public/private division",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Gender expectations often assign housework and care mainly to women while treating paid work and politics as mainly men’s domains. This division is social, not a rule of biology. Unpaid work is valuable and needs time and effort, even when it is not counted as paid employment.",
+        "recall": {
+          "prompt": "Why is an unequal division of housework described as social rather than biological?",
+          "answer": "Roles are learned and enforced by social expectations; people of different genders can perform the same tasks."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-inequality",
+        "title": "Gender inequality and feminist action",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Unequal access to education, differences in pay and gendered expectations limit opportunity. Women’s movements organised to demand equal rights and changes in family and public life. Public action can turn problems once treated as private matters into issues that citizens and governments must address.",
+        "recall": {
+          "prompt": "Give one example of a private experience that becomes a public equality issue.",
+          "answer": "An example is unpaid care work or violence at home becoming part of debate on rights, protection and access to public life."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-representation",
+        "title": "Women’s political representation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Underrepresentation can mean that some experiences and policy needs receive less attention. Reserved seats in panchayats and municipalities opened a route into elected office for women; at least one-third is required by the constitutional local-government provisions, and several states provide more. Representation also depends on the ability to exercise power independently. Separately, the 2023 Women’s Reservation Act provides for one-third reservation in the Lok Sabha, state legislative assemblies and Delhi’s assembly after the stipulated census-based delimitation; do not confuse that provision with seats already reserved in local bodies.",
+        "recall": {
+          "prompt": "What is the constitutional minimum reservation for women in local elected bodies?",
+          "answer": "At least one-third."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-religion",
+        "title": "Religion in politics is not always communal",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Religious traditions can inform moral views, and people can ask government to protect them from religious discrimination. Such claims can be democratic if compatible with equal rights for all. They differ from claiming that one religion should control the state or that followers of different religions cannot share political interests.",
+        "recall": {
+          "prompt": "Can a religious minority asking for equal protection make a non-communal demand?",
+          "answer": "Yes. The demand is for equal protection and does not claim superior rights for one community."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-communal",
+        "title": "Forms of communalism",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Communalism treats religious identity as the main determinant of political interests and can assert one community’s dominance. It can appear as everyday prejudices, a drive for political dominance, campaigns that mobilise voters using religious fear or symbols, and communal violence.",
+        "recall": {
+          "prompt": "Name a form of communalism that does not involve physical violence.",
+          "answer": "Any one: religious stereotypes, demands for community dominance, or mobilisation of voters using religious fear."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-secular",
+        "title": "The secular state",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "India has no official religion. Individuals can profess, practise and propagate religion subject to constitutional limits, and the state cannot discriminate on religious grounds. Equal citizenship does not require the state to ignore discriminatory practices; it may intervene to secure equality, as in prohibiting untouchability.",
+        "recall": {
+          "prompt": "Does secularism mean the state can never intervene in religious practices?",
+          "answer": "No. It can intervene consistently with constitutional rights to end discrimination and secure equality."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-caste",
+        "title": "Caste hierarchy, change and inequality",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Caste historically tied inherited status to occupation, marriage and social contact. Urbanisation, education, mobility, reform movements and constitutional prohibitions weakened some restrictions. Inequality still matters because new opportunities begin from unequal resources, social networks and experiences of exclusion.",
+        "recall": {
+          "prompt": "Why does the weakening of hereditary occupations not end caste inequality?",
+          "answer": "Different groups still have unequal resources, networks and access to education or livelihoods."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-caste-votes",
+        "title": "Caste in politics",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Parties consider local caste composition while selecting candidates or seeking alliances. But no caste is a single guaranteed vote bank: voters also care about performance, leadership and other identities, and parties often need support across groups. Universal voting rights give historically excluded groups political bargaining power.",
+        "recall": {
+          "prompt": "Give one reason caste alone cannot predict an election result.",
+          "answer": "A party usually needs support from multiple groups, and voters of the same caste can choose different parties."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      },
+      {
+        "id": "civics-identity-politics-caste",
+        "title": "Politics in caste",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Political competition affects caste identities, not just the reverse. Groups may organise for representation, broaden alliances, or build new coalitions. Giving a voice to excluded groups can make democracy more inclusive, while exclusive mobilisation can deepen rivalry or distract from shared needs.",
+        "recall": {
+          "prompt": "How can politics change rather than simply reflect caste identities?",
+          "answer": "Groups can build wider alliances or organise under new shared political identities to gain representation."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess403.pdf"
+      }
+    ],
+    "items": [
+      {
+        "id": "civics-identity-q-gender",
+        "topic": "civics-identity-gender",
+        "kind": "objective",
+        "prompt": "Two siblings split housework regardless of gender. Which claim does this illustrate?",
+        "options": [
+          "Only paid jobs involve work.",
+          "Occupation is always hereditary.",
+          "Gendered work roles are social practices, not fixed abilities.",
+          "Political representation is automatic."
+        ],
+        "answer": 2,
+        "explanation": "Sharing tasks illustrates that social expectations, not gender itself, dictate the conventional division.",
+        "distractors": [
+          "Housework is valuable work.",
+          "The example concerns gendered expectations.",
+          "Housework doesn’t determine seat allocation."
+        ],
+        "format": "Application"
+      },
+      {
+        "id": "civics-identity-q-religion",
+        "topic": "civics-identity-religion",
+        "kind": "objective",
+        "prompt": "Which demand is compatible with secular democratic politics?",
+        "options": [
+          "Ban public office for people of a minority faith.",
+          "Protect students of all religions from bullying.",
+          "Declare one faith the only basis of citizenship.",
+          "Assume all members of a faith must vote alike."
+        ],
+        "answer": 1,
+        "explanation": "Equal protection across faiths respects secular citizenship.",
+        "distractors": [
+          "It excludes on grounds of religion.",
+          "It makes citizenship unequal.",
+          "Citizens can have diverse political interests."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-identity-q-forms",
+        "topic": "civics-identity-communal",
+        "kind": "objective",
+        "prompt": "Which is an example of communal political mobilisation?",
+        "options": [
+          "Campaigning over water supply across communities.",
+          "Organising a public debate on budgets.",
+          "Helping all groups register to vote.",
+          "Seeking votes by claiming followers of another faith are a threat."
+        ],
+        "answer": 3,
+        "explanation": "Fear-based appeals around a religious identity are communal mobilisation.",
+        "distractors": [
+          "Shared services need not be communal.",
+          "A budget debate is not a religious appeal.",
+          "Supporting universal participation promotes equal rights."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-identity-q-caste",
+        "topic": "civics-identity-caste-votes",
+        "kind": "objective",
+        "prompt": "Assertion: Parties may consider caste when nominating candidates. Reason: Every voter in a caste always supports the same party.",
+        "options": [
+          "Both true; reason explains assertion.",
+          "Both true; reason does not explain assertion.",
+          "Assertion true; reason false.",
+          "Assertion false; reason true."
+        ],
+        "answer": 2,
+        "explanation": "Candidate choice can reflect social composition, but voters from one caste need not vote together.",
+        "distractors": [
+          "The reason is false.",
+          "The reason is false.",
+          "The assertion is true and the reason is false."
+        ],
+        "format": "Assertion–reason"
+      },
+      {
+        "id": "civics-identity-q-representation",
+        "topic": "civics-identity-representation",
+        "kind": "written",
+        "prompt": "Give two reasons why local reservation for women can improve democratic participation.",
+        "marks": 2,
+        "groups": [
+          {
+            "label": "Any two distinct effects",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Opens a route to elected office for groups historically underrepresented.",
+                "marks": 1
+              },
+              {
+                "text": "Helps bring women’s experiences or local priorities into decision-making.",
+                "marks": 1
+              },
+              {
+                "text": "Creates opportunities to gain political experience and participate in public institutions.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Reservation increases opportunities for women to enter elected office. It can also bring issues that were previously neglected into local deliberation."
+      },
+      {
+        "id": "civics-identity-q-secular",
+        "topic": "civics-identity-secular",
+        "kind": "written",
+        "prompt": "Explain any three constitutional features that make India a secular state.",
+        "marks": 3,
+        "groups": [
+          {
+            "label": "Any three distinct constitutional features",
+            "cap": 3,
+            "points": [
+              {
+                "text": "No official state religion.",
+                "marks": 1
+              },
+              {
+                "text": "Freedom to profess, practise and propagate religion, within constitutional limits.",
+                "marks": 1
+              },
+              {
+                "text": "Prohibits discrimination on religious grounds.",
+                "marks": 1
+              },
+              {
+                "text": "Allows state intervention to uphold equality where necessary, for example ending untouchability.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "India does not adopt an official religion. Individuals have constitutionally protected religious freedom. Citizens cannot be excluded from rights because of their religion."
+      },
+      {
+        "id": "civics-identity-q-caste-politics",
+        "topic": "civics-identity-politics-caste",
+        "kind": "written",
+        "prompt": "Explain two ways caste shapes politics, two ways politics reshapes caste identities, and one reason not to reduce elections to caste alone.",
+        "marks": 5,
+        "groups": [
+          {
+            "label": "Caste shapes politics: any two",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Parties may weigh caste composition in choosing candidates.",
+                "marks": 1
+              },
+              {
+                "text": "Parties may appeal to social groups or negotiate electoral alliances.",
+                "marks": 1
+              },
+              {
+                "text": "Groups mobilise around caste experiences to seek representation.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Politics reshapes caste: any two",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Groups may bring subgroups together under a broader identity.",
+                "marks": 1
+              },
+              {
+                "text": "Different caste groups can form coalitions to gain political influence.",
+                "marks": 1
+              },
+              {
+                "text": "Political competition can create new groupings such as broader backward or forward categories.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Election limit",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Voters consider performance, leadership or other interests, or voters of one caste support different parties.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Caste composition influences whom some parties nominate, and group interests can influence campaigning. Over time, politics encourages previously separate groups to form coalitions and smaller groups to organise under wider identities. Voters still disagree within castes and make choices based on other concerns too."
+      },
+      {
+        "id": "civics-identity-q-council",
+        "topic": "civics-identity-representation",
+        "kind": "case",
+        "prompt": "Who gets heard at a council meeting?",
+        "passage": "In a fictional ward, a reserved seat enables a woman to contest the council election. A group from several religions later petitions the council to make a public park accessible to all residents. A rival campaign tells voters that only members of one religion are fit to lead.",
+        "questions": [
+          {
+            "id": "civics-identity-q-council-a",
+            "topic": "civics-identity-religion",
+            "kind": "objective",
+            "prompt": "Which act respects secular citizenship?",
+            "options": [
+              "The public-park petition seeking access for everyone.",
+              "The rival campaign excluding other faiths.",
+              "Denying the park to non-voters.",
+              "Assigning places by religion."
+            ],
+            "answer": 0,
+            "explanation": "The petition demands equal access rather than advantages for one religion.",
+            "distractors": [
+              "Exclusion on faith grounds conflicts with equality.",
+              "This does not follow from the passage.",
+              "This can create unequal treatment."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-identity-q-council-b",
+            "topic": "civics-identity-communal",
+            "kind": "objective",
+            "prompt": "What makes the rival slogan communal?",
+            "options": [
+              "It talks about public parks.",
+              "It is about campaigning in general.",
+              "It makes religious identity the condition for legitimate leadership.",
+              "It promotes equal rights across communities."
+            ],
+            "answer": 2,
+            "explanation": "The slogan claims political leadership should belong to only one faith.",
+            "distractors": [
+              "The issue is the appeal to religion.",
+              "Campaigns are not communal by definition.",
+              "The slogan excludes other groups."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-identity-q-council-c",
+            "topic": "civics-identity-representation",
+            "kind": "written",
+            "prompt": "Link one detail to increased representation and one detail to equal citizenship.",
+            "marks": 2,
+            "groups": [
+              {
+                "label": "Representation",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The reserved seat made it possible for a woman to contest, expanding access to office.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Equal citizenship",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "Residents of multiple religions jointly seek park access for all without faith-based preference.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "model": "The reserved seat creates a route for women into the council. The petition uses the same standard of park access for all residents regardless of religion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civics-parties",
+    "title": "Political Parties",
+    "discipline": "Political Science",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf",
+    "topics": [
+      {
+        "id": "civics-parties-meaning",
+        "title": "Parties, members and partisanship",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "A political party is an organised group that seeks power through elections and advances policies it broadly agrees on. Leaders, active members and followers play different roles. Partisanship means attachment to a side; useful commitment to a programme need not justify unfairness to opponents.",
+        "recall": {
+          "prompt": "How does a party differ from a group that campaigns on just one public issue?",
+          "answer": "A party seeks elected power and takes positions across public issues; a single-issue group can influence policy without seeking to govern."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-functions",
+        "title": "Party functions before and after elections",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Parties nominate candidates, offer programmes to voters and organise legislators. Winners form and run governments. Opposition parties criticise and scrutinise the government. Parties also shape opinion through campaigns and connect people to public offices and programmes.",
+        "recall": {
+          "prompt": "Give one party function outside of contesting elections.",
+          "answer": "Any one: organising legislators, running government, scrutinising government, shaping opinion, or connecting people to public programmes."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-necessity",
+        "title": "Why representative democracies need parties",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Individual candidates could contest without parties, but it would be harder for voters to choose a coherent programme or hold a governing group responsible. Parties coordinate representatives, form governments and provide a visible opposition, especially in large societies.",
+        "recall": {
+          "prompt": "Why are individual candidates alone not enough to organise stable representative government?",
+          "answer": "They may lack a shared programme, stable majority and clear collective accountability."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-systems",
+        "title": "One-party, two-party and multi-party systems",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The classification concerns how many parties can realistically compete for national power, not simply how many are legally registered. A one-party system restricts meaningful competition. Two parties dominate in a two-party system, though smaller ones may exist. In a multi-party system, several can matter and coalitions can bring them together.",
+        "recall": {
+          "prompt": "Can smaller parties exist in a two-party system?",
+          "answer": "Yes. The label means that two parties dominate the contest for government, not that other parties are illegal."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-recognition",
+        "title": "Recognition: national and state parties",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The Election Commission registers parties; some also qualify as recognised parties based on electoral performance. Recognition gives electoral facilities such as a reserved symbol. The NCERT gives vote-and-seat examples of routes to national and state recognition; ECI rules also permit alternate routes. A state party can still influence national coalitions.",
+        "recall": {
+          "prompt": "How does registering as a party differ from being recognised?",
+          "answer": "Registration brings a party onto the Election Commission’s register; recognition depends on qualifying electoral performance and brings additional facilities."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-examples",
+        "title": "National and state party examples",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The NCERT illustrates national recognition with the Election Commission’s 2023 listing of AAP, BSP, BJP, CPI(M), INC and NPP. Use this as a time-stamped example rather than a timeless list. A party may be important in a particular state or region without being a nationally recognised party.",
+        "recall": {
+          "prompt": "What electoral body determines whether a party qualifies for national or state recognition?",
+          "answer": "The Election Commission of India."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-challenges",
+        "title": "Four recurring challenges",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Parties can face weak internal democracy, family-based succession, dependence on money or influential candidates, and limited meaningful policy choice for voters. For example, if only leaders decide nominations without consulting members, influence concentrates even when the country holds regular elections.",
+        "recall": {
+          "prompt": "How is family-based succession related to weak internal democracy?",
+          "answer": "Concentrated decision-making can let leaders favour relatives rather than allowing open competition for leadership."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-reforms",
+        "title": "Reforms and their limits",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Anti-defection provisions address legislators switching parties in specified circumstances, but can constrain independent dissent. Candidate affidavits disclose assets and criminal cases. Election authorities require organisational elections and financial disclosures. Laws alone are not enough: voters and ordinary members can demand openness and take part in party life.",
+        "recall": {
+          "prompt": "What can an affidavit improve that it cannot guarantee?",
+          "answer": "It improves voter information about a candidate but does not by itself ensure honest behaviour or fair party decisions."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      },
+      {
+        "id": "civics-parties-citizens",
+        "title": "Informed voting and participation",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "The right to vote lets eligible citizens choose and replace representatives. Citizens can compare manifestos, check public candidate disclosures, judge past performance and reject appeals based only on prejudice. Between elections they can petition, attend public discussions and demand explanations.",
+        "recall": {
+          "prompt": "What is one action an informed voter can take before voting?",
+          "answer": "Compare manifestos or check the candidate’s public disclosures and track record."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess404.pdf"
+      }
+    ],
+    "items": [
+      {
+        "id": "civics-parties-q-fun",
+        "topic": "civics-parties-functions",
+        "kind": "objective",
+        "prompt": "A losing party questions a minister’s budget in the legislature. Which function is it performing?",
+        "options": [
+          "Party registration",
+          "Judicial review",
+          "Opposition scrutiny",
+          "Candidate reservation"
+        ],
+        "answer": 2,
+        "explanation": "Parties in opposition challenge decisions and examine the government’s work.",
+        "distractors": [
+          "Registration concerns the election authority.",
+          "Constitutional judicial review is performed by courts.",
+          "No seat reservation is described."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-parties-q-system",
+        "topic": "civics-parties-systems",
+        "kind": "objective",
+        "prompt": "Four parties win seats, and three agree to share ministries. Identify the arrangement.",
+        "options": [
+          "One-party regime",
+          "Two-party duopoly",
+          "Separate ward election",
+          "Coalition government"
+        ],
+        "answer": 3,
+        "explanation": "Several parties cooperate to form and run government.",
+        "distractors": [
+          "Several parties are participating.",
+          "The key fact is a negotiated government.",
+          "The scenario is about who forms a government."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-parties-q-recognise",
+        "topic": "civics-parties-recognition",
+        "kind": "objective",
+        "prompt": "What is a benefit of electoral recognition described in NCERT?",
+        "options": [
+          "Winning every constituency automatically.",
+          "A reserved official election symbol.",
+          "Exemption from all financial disclosure.",
+          "The right to run the Election Commission."
+        ],
+        "answer": 1,
+        "explanation": "Voters can identify the recognised party’s candidates by its reserved symbol.",
+        "distractors": [
+          "Recognition does not guarantee victory.",
+          "It does not remove public obligations.",
+          "Recognition does not confer control over the regulator."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-parties-q-ar",
+        "topic": "civics-parties-challenges",
+        "kind": "objective",
+        "prompt": "Assertion: Weak internal democracy can reduce ordinary party members’ influence. Reason: When a small leadership group controls nominations, members have fewer chances to shape decisions.",
+        "options": [
+          "Both true; reason explains assertion.",
+          "Both true; reason does not explain assertion.",
+          "Assertion true; reason false.",
+          "Assertion false; reason true."
+        ],
+        "answer": 0,
+        "explanation": "Concentrated nomination power is a direct example of weakened member influence.",
+        "distractors": [
+          "The reason identifies a mechanism.",
+          "The reason is true.",
+          "The assertion is true."
+        ],
+        "format": "Assertion–reason"
+      },
+      {
+        "id": "civics-parties-q-need",
+        "topic": "civics-parties-necessity",
+        "kind": "written",
+        "prompt": "Explain why political parties are necessary in a large representative democracy. Give any three distinct reasons.",
+        "marks": 3,
+        "groups": [
+          {
+            "label": "Any three",
+            "cap": 3,
+            "points": [
+              {
+                "text": "They aggregate issues and present a coherent programme voters can compare.",
+                "marks": 1
+              },
+              {
+                "text": "They coordinate elected representatives to form stable governments.",
+                "marks": 1
+              },
+              {
+                "text": "They make collective responsibility and accountability possible.",
+                "marks": 1
+              },
+              {
+                "text": "They provide organised opposition and scrutiny.",
+                "marks": 1
+              },
+              {
+                "text": "They organise participation and connect citizens with representatives.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Parties give voters a choice between competing programmes. They coordinate legislators so governments can form and act. Voters can then hold a governing group responsible rather than chasing individual promises alone."
+      },
+      {
+        "id": "civics-parties-q-challenges",
+        "topic": "civics-parties-challenges",
+        "kind": "written",
+        "prompt": "Explain how lack of internal democracy and dynastic succession can each weaken a party.",
+        "marks": 2,
+        "groups": [
+          {
+            "label": "Internal democracy",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Decisions made by a few leaders reduce ordinary members’ say or ability to contest decisions.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Dynastic succession",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Family ties can determine access to positions instead of merit or open competition.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "When a few leaders make all important choices, members cannot hold leadership to account. If posts pass to relatives, capable outsiders have less chance to compete."
+      },
+      {
+        "id": "civics-parties-q-reform",
+        "topic": "civics-parties-reforms",
+        "kind": "written",
+        "prompt": "Explain three distinct reforms or formal rules discussed in NCERT and two limits of legal reforms alone.",
+        "marks": 5,
+        "groups": [
+          {
+            "label": "Any three formal measures",
+            "cap": 3,
+            "points": [
+              {
+                "text": "Anti-defection law addresses specified changes of party allegiance by elected legislators.",
+                "marks": 1
+              },
+              {
+                "text": "Sworn candidate affidavits disclose details such as assets and criminal cases.",
+                "marks": 1
+              },
+              {
+                "text": "Election authority requires parties to hold organisational elections and file financial returns or returns required by it.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Any two distinct limitations",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Anti-defection rules can discourage independent dissent by legislators.",
+                "marks": 1
+              },
+              {
+                "text": "Information disclosure gives voters material to judge but does not automatically change candidate behaviour.",
+                "marks": 1
+              },
+              {
+                "text": "Internal election or financial-reporting requirements may be followed only formally without real member participation.",
+                "marks": 1
+              },
+              {
+                "text": "Law alone cannot replace public pressure and participation, and rules can be evaded or poorly enforced.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Anti-defection rules limit certain party switches. Affidavits disclose relevant information about candidates. Organisational elections and returns promote formal accountability. Yet restrictions may deter dissent, and filing disclosures does not itself make parties internally democratic."
+      },
+      {
+        "id": "civics-parties-q-assembly",
+        "topic": "civics-parties-functions",
+        "kind": "case",
+        "prompt": "After an election in a fictional state",
+        "passage": "No party wins a majority. Two parties publish a common programme and form the government together. An opposition group asks why money promised for schools was not spent. Several voters compare this debate with the campaign promises before the next election.",
+        "questions": [
+          {
+            "id": "civics-parties-q-assembly-a",
+            "topic": "civics-parties-systems",
+            "kind": "objective",
+            "prompt": "What did the two governing parties form?",
+            "options": [
+              "A one-party state",
+              "A coalition",
+              "A judiciary",
+              "A gram sabha"
+            ],
+            "answer": 1,
+            "explanation": "They jointly formed the government after an election.",
+            "distractors": [
+              "More than one party is governing.",
+              "A judiciary interprets laws.",
+              "A gram sabha is a local voters’ body."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-parties-q-assembly-b",
+            "topic": "civics-parties-functions",
+            "kind": "objective",
+            "prompt": "Which function appears when the opposition asks about school funds?",
+            "options": [
+              "Selecting a symbol",
+              "Registering a party",
+              "Scrutinising government decisions",
+              "Interpreting the Constitution as a court"
+            ],
+            "answer": 2,
+            "explanation": "The opposition is challenging the government’s spending record.",
+            "distractors": [
+              "No symbol is discussed.",
+              "It is not party registration.",
+              "The group is acting politically, not as a court."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-parties-q-assembly-c",
+            "topic": "civics-parties-citizens",
+            "kind": "written",
+            "prompt": "Explain one way the common programme helps voters and one way the debate helps them vote responsibly.",
+            "marks": 2,
+            "groups": [
+              {
+                "label": "Programme",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "It sets out shared commitments against which voters can judge the coalition.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Debate",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "It gives voters evidence about the spending record or whether campaign promises were kept.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "model": "A common programme tells voters what the coalition promised to do. The debate gives them evidence to compare those promises with the actual school spending."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civics-outcomes",
+    "title": "Outcomes of Democracy",
+    "discipline": "Political Science",
+    "source": "https://www.ncert.nic.in/textbook/pdf/jess405.pdf",
+    "topics": [
+      {
+        "id": "civics-outcomes-assessment",
+        "title": "How to assess outcomes",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Compare what democracy promises with what an actual government delivers. Democracy is a framework for choice, public discussion and correction, not a guarantee that every outcome will be good. Judge multiple dimensions: decision quality, economic well-being, inequality, diversity and rights.",
+        "recall": {
+          "prompt": "Why can one high-growth year not settle whether democracy is working well?",
+          "answer": "Growth is one outcome; accountability, distribution, inclusion, dignity and freedom also matter."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess405.pdf"
+      },
+      {
+        "id": "civics-outcomes-accountability",
+        "title": "Accountable, responsive and legitimate government",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Accountability means leaders must explain decisions and can face scrutiny or replacement. Responsiveness means attending to people’s needs; elections alone do not guarantee it. Legitimacy comes from authority seen as rightfully chosen and exercised through accepted rules. Public debate can take time, but helps test decisions and makes procedures visible.",
+        "recall": {
+          "prompt": "Distinguish accountable from responsive.",
+          "answer": "An accountable government explains decisions and answers for them; a responsive government acts on people’s needs."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess405.pdf"
+      },
+      {
+        "id": "civics-outcomes-growth",
+        "title": "Growth and development",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Economic growth depends on several conditions, including resources, population, global circumstances and policy choices. Comparing different countries’ growth rates without considering these factors can mislead. Fast growth under any regime does not establish that it also respects rights or distributes gains fairly.",
+        "recall": {
+          "prompt": "Why does one fast-growing dictatorship not prove dictatorships always grow faster?",
+          "answer": "It is one example and other conditions affect growth, so it does not establish a general causal rule."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess405.pdf"
+      },
+      {
+        "id": "civics-outcomes-inequality",
+        "title": "Reducing inequality and poverty",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Democracy recognises equal political standing, but unequal income and wealth can persist. A growing economy may enrich some groups more than others. To assess reductions in poverty, ask whether people at the bottom gained access to essentials and opportunities, not just whether total national income rose.",
+        "recall": {
+          "prompt": "Can equal voting rights coexist with high economic inequality?",
+          "answer": "Yes. Political equality does not automatically equalise wealth or income."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess405.pdf"
+      },
+      {
+        "id": "civics-outcomes-diversity",
+        "title": "Accommodating social diversity",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Democracy can manage disagreements through participation, negotiation and rights. Majority rule should mean a majority reached on a decision, not permanent rule by a fixed religious, linguistic or ethnic majority. Minority voices and rights must remain protected even when their position loses a vote.",
+        "recall": {
+          "prompt": "What distinguishes majority decision-making from rule by a permanent majority community?",
+          "answer": "A decision majority can change with the issue and still respect minorities; permanent group rule denies others an equal chance to govern."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess405.pdf"
+      },
+      {
+        "id": "civics-outcomes-dignity",
+        "title": "Dignity, freedom and correcting mistakes",
+        "scope": [
+          "theory"
+        ],
+        "lesson": "Democracy rests on recognising citizens as equals. This supports demands against discrimination, including gender and caste discrimination. Freedom to criticise leaders or organise for change lets people expose problems and demand correction. Complaints may show that citizens expect fair treatment, not that they reject democracy.",
+        "recall": {
+          "prompt": "Why might citizens publicly criticising unfair treatment be evidence of democratic strength?",
+          "answer": "They can speak, organise and demand accountability, using freedoms that help correct injustice."
+        },
+        "source": "https://www.ncert.nic.in/textbook/pdf/jess405.pdf"
+      }
+    ],
+    "items": [
+      {
+        "id": "civics-outcomes-q-acc",
+        "topic": "civics-outcomes-accountability",
+        "kind": "objective",
+        "prompt": "Residents obtain records explaining how a council allocated its funds. What does this most directly improve?",
+        "options": [
+          "Transparency and accountability",
+          "Economic growth",
+          "Automatic income equality",
+          "Permanent majority rule"
+        ],
+        "answer": 0,
+        "explanation": "Records make the decision traceable and help residents demand explanations.",
+        "distractors": [
+          "The data concern procedural openness.",
+          "Records do not distribute income.",
+          "Review does not give one group permanent authority."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-outcomes-q-growth",
+        "topic": "civics-outcomes-growth",
+        "kind": "objective",
+        "prompt": "Country A grows faster than Country B in one decade. What is the soundest conclusion?",
+        "options": [
+          "A’s regime always produces better outcomes.",
+          "B has no legitimate government.",
+          "Growth differs, but factors other than regime type may account for it.",
+          "A must also have less poverty."
+        ],
+        "answer": 2,
+        "explanation": "Growth comparisons need context and do not by themselves establish cause or distribution.",
+        "distractors": [
+          "One comparison is insufficient.",
+          "Growth does not measure legitimacy directly.",
+          "How gains are distributed is separate."
+        ],
+        "format": "Data interpretation"
+      },
+      {
+        "id": "civics-outcomes-q-diversity",
+        "topic": "civics-outcomes-diversity",
+        "kind": "objective",
+        "prompt": "Which procedure best accommodates diversity?",
+        "options": [
+          "Let one identity group win every issue by default.",
+          "Consult affected groups, retain equal rights and allow coalitions to change between issues.",
+          "Remove voting rights from groups that lose a motion.",
+          "Avoid discussing disagreement publicly."
+        ],
+        "answer": 1,
+        "explanation": "Changing coalitions and protected rights prevent permanent exclusion.",
+        "distractors": [
+          "Permanent group dominance is majoritarian.",
+          "Rights do not depend on winning a vote.",
+          "Public discussion is part of negotiated accommodation."
+        ],
+        "format": "MCQ"
+      },
+      {
+        "id": "civics-outcomes-q-dignity",
+        "topic": "civics-outcomes-dignity",
+        "kind": "objective",
+        "prompt": "Assertion: Public criticism can coexist with a successful democracy. Reason: Citizens can use freedoms to point out and correct unfair practices.",
+        "options": [
+          "Both true; reason explains assertion.",
+          "Both true; reason does not explain assertion.",
+          "Assertion true; reason false.",
+          "Assertion false; reason true."
+        ],
+        "answer": 0,
+        "explanation": "The opportunity to criticise and seek remedies helps democracy improve.",
+        "distractors": [
+          "It directly explains why criticism can be constructive.",
+          "The reason is true.",
+          "The assertion is true."
+        ],
+        "format": "Assertion–reason"
+      },
+      {
+        "id": "civics-outcomes-q-outcomes",
+        "topic": "civics-outcomes-accountability",
+        "kind": "written",
+        "prompt": "Distinguish accountable, responsive and legitimate government. Give one indication of each.",
+        "marks": 3,
+        "groups": [
+          {
+            "label": "Accountable",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Government can be made to explain its conduct, e.g. records, scrutiny or electoral replacement.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Responsive",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Government listens to and addresses people’s needs, e.g. acts on documented service complaints.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Legitimate",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Government’s authority is accepted as rightful because it follows democratic rules or is freely chosen.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "An accountable government publishes its reasons and answers to citizens. A responsive one uses complaints to improve services. A legitimate government exercises authority through procedures that people recognise as rightful."
+      },
+      {
+        "id": "civics-outcomes-q-growth-poverty",
+        "topic": "civics-outcomes-inequality",
+        "kind": "written",
+        "prompt": "Explain two reasons why growth can coexist with poverty.",
+        "marks": 2,
+        "groups": [
+          {
+            "label": "Two distinct mechanisms",
+            "cap": 2,
+            "points": [
+              {
+                "text": "The additional income can be concentrated among already wealthy households.",
+                "marks": 1
+              },
+              {
+                "text": "People may still lack access to jobs, services or other opportunities needed to share the gains.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "Growth may primarily benefit owners or higher-income groups, leaving poorer households with little of the gain. People shut out of decent work or basic services may still lack opportunities despite a higher national income."
+      },
+      {
+        "id": "civics-outcomes-q-div",
+        "topic": "civics-outcomes-diversity",
+        "kind": "written",
+        "prompt": "Evaluate how democracy can accommodate social diversity. Explain two conditions, two ways to make them work, and give a reasoned judgement.",
+        "marks": 5,
+        "groups": [
+          {
+            "label": "Conditions",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Majority and minority groups must work together rather than treating the minority as permanently excluded.",
+                "marks": 1
+              },
+              {
+                "text": "Majority rule is a majority for a decision, not permanent rule by one religious, racial or linguistic community.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Any two methods",
+            "cap": 2,
+            "points": [
+              {
+                "text": "Consult and negotiate with affected communities.",
+                "marks": 1
+              },
+              {
+                "text": "Protect equal rights and freedom to organise.",
+                "marks": 1
+              },
+              {
+                "text": "Create representative arrangements or fair participation for excluded groups.",
+                "marks": 1
+              },
+              {
+                "text": "Use constitutional safeguards or independent institutions to enforce equal treatment.",
+                "marks": 1
+              }
+            ]
+          },
+          {
+            "label": "Judgement",
+            "cap": 1,
+            "points": [
+              {
+                "text": "Democracy provides ways to resolve disagreement peacefully, but its success depends on respecting rights and sharing power in practice.",
+                "marks": 1
+              }
+            ]
+          }
+        ],
+        "model": "A democratic majority can change across issues and must work with those who disagree. Permanent dominance by one social community violates this principle. Consultation and enforceable rights enable groups to participate. Democracy can manage differences peacefully when those arrangements are actually used."
+      },
+      {
+        "id": "civics-outcomes-q-report",
+        "topic": "civics-outcomes-assessment",
+        "kind": "case",
+        "prompt": "Read the district performance report",
+        "passage": "A fictional district reports these changes: annual output index 100 → 110; lowest-income household index 100 → 100; service complaints answered 30 of 100 → 70 of 100. The council held an open hearing where residents could question its choices.",
+        "questions": [
+          {
+            "id": "civics-outcomes-q-report-a",
+            "topic": "civics-outcomes-inequality",
+            "kind": "objective",
+            "prompt": "Which finding is directly supported by the figures?",
+            "options": [
+              "The lower-income index rose by ten points.",
+              "Output and lower-income household index both fell.",
+              "Output rose while the lower-income household index stayed flat.",
+              "Inequality has definitely disappeared."
+            ],
+            "answer": 2,
+            "explanation": "The two series show different movements: 100→110 and 100→100.",
+            "distractors": [
+              "That increase belongs to output.",
+              "Neither index fell.",
+              "The evidence does not establish the distribution across all households."
+            ],
+            "format": "Data interpretation",
+            "marks": 1
+          },
+          {
+            "id": "civics-outcomes-q-report-b",
+            "topic": "civics-outcomes-accountability",
+            "kind": "objective",
+            "prompt": "Which detail most directly allowed public scrutiny?",
+            "options": [
+              "The open hearing.",
+              "The output increase.",
+              "The name of the district.",
+              "The unchanged household index."
+            ],
+            "answer": 0,
+            "explanation": "Residents could publicly question decisions at the hearing.",
+            "distractors": [
+              "Output alone does not provide an opportunity for scrutiny.",
+              "A name is not a procedure.",
+              "A figure alone is not a questioning process."
+            ],
+            "format": "MCQ",
+            "marks": 1
+          },
+          {
+            "id": "civics-outcomes-q-report-c",
+            "topic": "civics-outcomes-assessment",
+            "kind": "written",
+            "prompt": "Give one positive finding and one limitation of the district’s outcomes, each backed by data from the report.",
+            "marks": 2,
+            "groups": [
+              {
+                "label": "Positive",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "More complaints were answered, 30 to 70 out of 100, indicating improved response; or the open hearing gave residents a way to scrutinise choices.",
+                    "marks": 1
+                  }
+                ]
+              },
+              {
+                "label": "Limitation",
+                "cap": 1,
+                "points": [
+                  {
+                    "text": "The lowest-income index remained 100 while output rose, so growth did not translate into improvement for that group in this measure.",
+                    "marks": 1
+                  }
+                ]
+              }
+            ],
+            "model": "The council replied to 70 of 100 complaints instead of 30, suggesting better responsiveness. Yet the lowest-income index did not rise even as output increased, so gains did not show up for that group."
+          }
+        ]
+      }
+    ]
+  }
+]
