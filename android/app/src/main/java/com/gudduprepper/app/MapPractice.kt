@@ -24,7 +24,7 @@ internal fun MainActivity.openMap(
 ) {
     val q = items[index]
     progress.position(key,index)
-    frame(q.chapter,back)
+    frame(q.chapter,back=back)
     eyebrow(body,"MAP PRACTICE")
     val tools = row()
     body.addView(tools)
@@ -35,6 +35,7 @@ internal fun MainActivity.openMap(
         val value = progress.toggle(q.id)
         (tools.getChildAt(1) as android.widget.TextView).text = if(value) "★ Saved" else "☆ Bookmark"
     }
+    practiceMeter(index+1,items.size)
     val modes = row()
     val view = stack(9)
     body.addView(modes)
@@ -102,10 +103,10 @@ internal fun MainActivity.openMap(
             if (mode=="identify") redrawChoices()
             progress.record(q.id, if(correct) 1.0 else 0.0)
             check.visibility=View.GONE
-            val state = card(view,MINT)
+            val state = card(view,SURFACE2)
             heading(state,(if(correct) "Correct · " else "Review · ") + q.name,17f)
             if(q.note.isNotBlank()) paragraph(state,q.note)
-            paragraph(state,"Green marks show the reference location; an orange mark is your tap.")
+            paragraph(state,"Blue marks show the reference location; a red mark is your tap.")
             button(state,"Try this again") { show(mode) }
             view.removeView(confidence)
             view.addView(confidence)
@@ -175,12 +176,12 @@ private class TouchMap(
             val path = Path()
             poly.forEachIndexed { i,p -> if(i==0)path.moveTo(p.x,p.y) else path.lineTo(p.x,p.y) }
             path.close()
-            paint.color=0x66248A51
+            paint.color=0x66547df1
             c.drawPath(path,paint)
         }
         val targets = if(checked) q.targets else if(identify)q.targets.take(1) else emptyList()
-        targets.forEach { marker(c,it,Color.rgb(21,113,69)) }
-        pin?.let { marker(c,it,Color.rgb(182,73,44)) }
+        targets.forEach { marker(c,it,Color.rgb(29,71,199)) }
+        pin?.let { marker(c,it,Color.rgb(171,33,59)) }
         c.restore()
     }
     private fun marker(c:Canvas,p:XY,color:Int){

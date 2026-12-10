@@ -19,6 +19,7 @@ import android.view.WindowInsets
 import android.view.WindowManager
 import android.widget.Button
 import android.widget.EditText
+import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
@@ -28,12 +29,16 @@ import org.json.JSONObject
 
 private const val EXPORT_BACKUP = 12
 private const val IMPORT_BACKUP = 13
-internal val PAPER = Color.rgb(244,245,235)
-internal val INK = Color.rgb(26,44,37)
-internal val MUTED = Color.rgb(73,91,81)
-internal val PINE = Color.rgb(33,78,60)
-internal val MINT = Color.rgb(229,240,218)
-internal val LIME = Color.rgb(211,239,163)
+internal val PAPER = Color.rgb(13,19,37)
+internal val INK = Color.rgb(239,244,255)
+internal val MUTED = Color.rgb(172,186,212)
+internal val BLUE = Color.rgb(55,91,226)
+internal val AURA = Color.rgb(155,179,255)
+internal val ROSE = Color.rgb(255,109,129)
+internal val SURFACE = Color.rgb(22,32,56)
+internal val SURFACE2 = Color.rgb(29,44,74)
+internal val BORDER = Color.rgb(56,74,112)
+internal val RED_PANEL = Color.rgb(61,30,54)
 
 class MainActivity : Activity() {
     internal val indiaMap by lazy { requireNotNull(assets.open("india-map.png").use { android.graphics.BitmapFactory.decodeStream(it) }) }
@@ -52,7 +57,7 @@ class MainActivity : Activity() {
         window.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
         if (Build.VERSION.SDK_INT >= 30) window.setDecorFitsSystemWindows(false)
         @Suppress("DEPRECATION")
-        window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR or View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
+        window.decorView.systemUiVisibility = 0
         val prefs = getSharedPreferences("guddu", MODE_PRIVATE)
         board = prefs.getBoolean("board", true)
         progress = Progress(prefs)
@@ -75,7 +80,7 @@ class MainActivity : Activity() {
     override fun onBackPressed() { backAction?.invoke() ?: super.onBackPressed() }
 
     internal fun dp(n: Int): Int = (n * resources.displayMetrics.density + 0.5f).toInt()
-    internal fun panel(bg: Int = Color.WHITE, radius: Int = 18, stroke: Int? = null): GradientDrawable =
+    internal fun panel(bg: Int = SURFACE, radius: Int = 18, stroke: Int? = null): GradientDrawable =
         GradientDrawable().apply { setColor(bg); cornerRadius = dp(radius).toFloat(); stroke?.let { setStroke(dp(1), it) } }
     internal fun stack(gap: Int = 0): LinearLayout = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
@@ -88,15 +93,15 @@ class MainActivity : Activity() {
         setLineSpacing(dp(3).toFloat(), 1f)
     }
     internal fun heading(to: LinearLayout, text: String, size: Float = 24f) { to.addView(label(text,size,INK,true)) }
-    internal fun eyebrow(to: LinearLayout, text: String) = to.addView(label(text, 12f, PINE, true).apply { letterSpacing = .13f })
+    internal fun eyebrow(to: LinearLayout, text: String) = to.addView(label(text, 11f, AURA, true).apply { letterSpacing = .13f })
     internal fun paragraph(to: LinearLayout, text: String, color: Int = MUTED) { to.addView(label(text,16f,color)) }
-    internal fun card(to: LinearLayout, tint: Int = Color.WHITE): LinearLayout = stack(9).apply {
-        background = panel(tint)
+    internal fun card(to: LinearLayout, tint: Int = SURFACE): LinearLayout = stack(10).apply {
+        background = panel(tint,20,BORDER)
         setPadding(dp(16), dp(15), dp(16), dp(15))
         to.addView(this, LinearLayout.LayoutParams(-1,-2))
     }
     internal fun button(to: LinearLayout, title: String, primary: Boolean = false, weighted: Boolean = false, action: () -> Unit): Button {
-        val color = if (primary) PINE else Color.WHITE
+        val color = if (primary) BLUE else SURFACE2
         return Button(this).apply {
             text = title
             isAllCaps = false
@@ -106,13 +111,13 @@ class MainActivity : Activity() {
             minHeight = dp(48)
             minWidth = dp(48)
             setPadding(dp(12), dp(10), dp(12), dp(10))
-            setTextColor(ColorStateList(arrayOf(intArrayOf(-android.R.attr.state_enabled), intArrayOf()), intArrayOf(if (primary) LIME else MUTED, if (primary) Color.WHITE else INK)))
-            background = RippleDrawable(ColorStateList.valueOf(0x28398361), panel(color,14), null)
+            setTextColor(ColorStateList(arrayOf(intArrayOf(-android.R.attr.state_enabled), intArrayOf()), intArrayOf(if (primary) Color.rgb(204,216,253) else MUTED, INK)))
+            background = RippleDrawable(ColorStateList.valueOf(0x40aabcff), panel(color,14,if(primary) null else BORDER), null)
             setOnClickListener { action() }
             to.addView(this, if (weighted) LinearLayout.LayoutParams(0,-2,1f).apply { marginEnd = dp(6) } else LinearLayout.LayoutParams(-1,-2))
         }
     }
-    internal fun frame(title: String?, back: (() -> Unit)? = null) {
+    internal fun frame(title: String?, showBack: Boolean = true, back: (() -> Unit)? = null) {
         backAction = back
         root = stack().apply { setBackgroundColor(PAPER) }
         setContentView(root)
@@ -129,21 +134,24 @@ class MainActivity : Activity() {
         root.requestApplyInsets()
         if (title != null) {
             val bar = row().apply { setPadding(dp(14), dp(6), dp(14), dp(4)) }
-            if (back != null) {
-                val hit = label("‹",36f,PINE,true).apply {
+            if (showBack && back != null) {
+                val hit = label("‹",32f,AURA,true).apply {
                     gravity = Gravity.CENTER
                     contentDescription = "Back"
                     isFocusable = true
-                    background = RippleDrawable(ColorStateList.valueOf(0x28398361), panel(MINT), null)
+                    background = RippleDrawable(ColorStateList.valueOf(0x40aabcff), panel(SURFACE2,14,BORDER), null)
                     setOnClickListener { back() }
                 }
                 bar.addView(hit, LinearLayout.LayoutParams(dp(48),dp(48)).apply { marginEnd = dp(11) })
             }
-            bar.addView(label(title,17f,INK,true), LinearLayout.LayoutParams(0,-2,1f))
+            val titleBox = stack(1)
+            titleBox.addView(label("GUDDU PREPPER",10f,AURA,true).apply { letterSpacing = .12f })
+            titleBox.addView(label(title,18f,INK,true))
+            bar.addView(titleBox, LinearLayout.LayoutParams(0,-2,1f))
             root.addView(bar)
         }
         scroller = ScrollView(this).apply { isFillViewport = true; clipToPadding = false }
-        body = stack(11).apply { setPadding(dp(17), dp(12), dp(17), dp(24)) }
+        body = stack(13).apply { setPadding(dp(18), dp(12), dp(18), dp(26)) }
         scroller.addView(body)
         root.addView(scroller, LinearLayout.LayoutParams(-1,0,1f))
     }
@@ -153,37 +161,120 @@ class MainActivity : Activity() {
         getSharedPreferences("guddu",MODE_PRIVATE).edit().putBoolean("board",value).apply()
     }
     private fun scopeRail(to: LinearLayout, refresh: () -> Unit) {
-        val buttons = row()
+        val buttons = row().apply { background = panel(SURFACE,16,BORDER); setPadding(dp(5),dp(5),0,dp(5)) }
         to.addView(buttons)
         button(buttons,"Board prep",board,true) { setBoard(true); refresh() }
         button(buttons,"All syllabus",!board,true) { setBoard(false); refresh() }
     }
     internal fun home() {
         frame(null)
-        val hero = card(body,PINE)
-        val title = row()
-        val icon = ImageView(this).apply { setImageResource(com.gudduprepper.app.R.drawable.guddu_icon); contentDescription = null }
-        title.addView(icon,LinearLayout.LayoutParams(dp(57),dp(57)).apply{ marginEnd = dp(12) })
-        title.addView(label("Guddu\nPrepper",27f,Color.WHITE,true))
-        hero.addView(title)
-        hero.addView(label("CLASS 10  /  SOCIAL SCIENCE",12f,LIME,true).apply{ letterSpacing = .12f })
-        hero.addView(label("Pick a chapter. Practice until it sticks.",17f,Color.WHITE))
+        val masthead = row()
+        val icon = ImageView(this).apply { setImageResource(R.drawable.guddu_icon); contentDescription = null }
+        masthead.addView(icon,LinearLayout.LayoutParams(dp(47),dp(47)).apply { marginEnd = dp(10) })
+        masthead.addView(stack(1).apply {
+            addView(label("Guddu Prepper",20f,INK,true))
+            addView(label("CLASS X / SOCIAL SCIENCE",10f,AURA,true).apply { letterSpacing=.11f })
+        },LinearLayout.LayoutParams(0,-2,1f))
+        masthead.addView(statusTag("OFFLINE"),LinearLayout.LayoutParams(-2,-2))
+        body.addView(masthead)
+        val hero = FrameLayout(this)
+        hero.addView(OrbitBackdrop(this),FrameLayout.LayoutParams(-1,-1))
+        val copy = stack(9).apply { setPadding(dp(19),dp(19),dp(15),dp(19)) }
+        hero.addView(copy,FrameLayout.LayoutParams(-1,-2))
+        eyebrow(copy,"YOUR STUDY SPACE")
+        heading(copy,"Ready, Guddu?",32f)
+        paragraph(copy,"One chapter at a time.")
+        val stats = row()
+        stats.addView(stat("${book.chapters.size}","CHAPTERS"),LinearLayout.LayoutParams(-2,-2).apply { marginEnd = dp(24) })
+        stats.addView(stat(java.text.NumberFormat.getIntegerInstance().format(book.questionCount),"PRACTICE ITEMS"))
+        copy.addView(stats)
+        body.addView(hero,LinearLayout.LayoutParams(-1,-2))
         scopeRail(body, ::home)
-        eyebrow(body,"STUDY PATHS")
-        book.subjects.forEachIndexed { i, name ->
-            button(body,String.format("%02d   ·   %s",i + 1,name)) { subject = name; chapterList() }.gravity = Gravity.START or Gravity.CENTER_VERTICAL
+        eyebrow(body,"01 / STUDY PATHS")
+        heading(body,"Choose a discipline",23f)
+        book.subjects.chunked(2).forEachIndexed { rowIndex, names ->
+            val grid = row().apply { gravity = Gravity.TOP }
+            names.forEachIndexed { column,name ->
+                val i = rowIndex*2 + column
+                val iconNames = listOf("history","geo","politics","economics")
+                val btn = stack(7).apply {
+                    background = tileBackground()
+                    setPadding(dp(13),dp(12),dp(12),dp(12))
+                    minimumHeight = dp(122)
+                    isFocusable=true
+                    setOnClickListener { subject=name; chapterList() }
+                }
+                btn.addView(iconBadge(iconNames[i], i==2))
+                btn.addView(label(name,16f,INK,true))
+                val total=book.chapters.count { it.subject==name && (!board || it.topics.any(Topic::inBoard)) }
+                btn.addView(label("$total chapters",12f,MUTED))
+                grid.addView(btn,LinearLayout.LayoutParams(0,-2,1f).apply { if(column==0) marginEnd=dp(10) })
+            }
+            body.addView(grid)
         }
-        val quick = row()
-        body.addView(quick)
-        button(quick,"Review",false,true) { review() }
-        button(quick,"Settings",false,true) { settings() }
-        paragraph(body,"${book.chapters.size} chapters  ·  ${book.questionCount} practice items  ·  works offline")
-        eyebrow(body,"OTHER SUBJECTS")
+        eyebrow(body,"MORE SUBJECTS")
         paragraph(body,"Mathematics, Science and English are locked.")
+        dock("Study")
+    }
+    private fun stat(value:String, title:String) = stack(1).apply {
+        addView(label(value,19f,INK,true))
+        addView(label(title,9f,AURA,true).apply { letterSpacing=.1f })
+    }
+    private fun statusTag(text:String) = label("●  $text",9f,ROSE,true).apply {
+        letterSpacing=.1f
+        setPadding(dp(8),dp(6),dp(8),dp(6))
+        background=panel(RED_PANEL,9,Color.rgb(117,62,88))
+    }
+    private fun dock(selected:String) {
+        val bar = row().apply {
+            background=panel(Color.rgb(17,26,47),20,BORDER)
+            setPadding(dp(5),dp(5),dp(5),dp(5))
+        }
+        root.addView(bar,LinearLayout.LayoutParams(-1,-2).apply { setMargins(dp(13),dp(4),dp(13),dp(8)) })
+        listOf(Triple("Study","home",::home),Triple("Review","review",::review),Triple("Settings","settings",::settings)).forEach { (title,icon,action) ->
+            val current = title==selected
+            val nav = stack(2).apply {
+                gravity=Gravity.CENTER_HORIZONTAL
+                minimumHeight=dp(50)
+                setPadding(dp(4),dp(3),dp(4),dp(3))
+                isFocusable=true
+                background=if(current) tileBackground(SURFACE2) else RippleDrawable(ColorStateList.valueOf(0x40aabcff),panel(Color.TRANSPARENT,14),null)
+                isSelected=current
+                contentDescription= if(current) "$title, selected" else title
+                setOnClickListener { if(!current)action() }
+            }
+            nav.addView(InstrumentIcon(this,icon,if(current) AURA else MUTED),LinearLayout.LayoutParams(dp(25),dp(25)))
+            nav.addView(label(title,11f,if(current) INK else MUTED,true))
+            bar.addView(nav,LinearLayout.LayoutParams(0,-2,1f))
+        }
+    }
+    internal fun iconBadge(icon: String, red:Boolean=false): FrameLayout = FrameLayout(this).apply {
+        layoutParams=LinearLayout.LayoutParams(dp(35),dp(35))
+        background=panel(if(red) RED_PANEL else SURFACE2,10)
+        addView(InstrumentIcon(this@MainActivity,icon,if(red) ROSE else AURA,red),
+            FrameLayout.LayoutParams(dp(26),dp(26),Gravity.CENTER))
+    }
+    private fun tileBackground(color:Int=SURFACE) = RippleDrawable(ColorStateList.valueOf(0x40aabcff),panel(color,18,BORDER),null)
+    private fun practiceTile(icon:String,title:String,desc:String,red:Boolean=false,action:()->Unit) {
+        val item=row().apply {
+            background=tileBackground()
+            isFocusable=true
+            setPadding(dp(12),dp(10),dp(12),dp(10))
+            minimumHeight=dp(63)
+            setOnClickListener { action() }
+        }
+        val badge=iconBadge(icon,red)
+        item.addView(badge,LinearLayout.LayoutParams(dp(35),dp(35)).apply { marginEnd=dp(10) })
+        item.addView(stack(1).apply {
+            addView(label(title,16f,INK,true))
+            addView(label(desc,12f,MUTED))
+        },LinearLayout.LayoutParams(0,-2,1f))
+        item.addView(label("›",26f,if(red) ROSE else AURA,true))
+        body.addView(item,LinearLayout.LayoutParams(-1,-2))
     }
     private fun chapterList() {
         val current = subject ?: return home()
-        frame(current, ::home)
+        frame(current, back=::home)
         scopeRail(body, ::chapterList)
         val match = stack(9)
         val input = EditText(this).apply {
@@ -192,7 +283,7 @@ class MainActivity : Activity() {
             setTextColor(INK)
             setHintTextColor(MUTED)
             textSize = 16f
-            background = panel(Color.WHITE)
+            background = panel(SURFACE2,15,BORDER)
             setPadding(dp(13),dp(11),dp(13),dp(11))
         }
         body.addView(input)
@@ -225,11 +316,12 @@ class MainActivity : Activity() {
     }
 
     internal fun chapter(ch: Chapter, selectedTopic: String? = null) {
-        frame(ch.subject, if (selectedTopic == null) ::chapterList else ({ chapter(ch) }))
-        eyebrow(body,if (board) "BOARD PREP" else "ALL SYLLABUS")
-        heading(body,ch.title,27f)
+        frame(ch.subject, back=if (selectedTopic == null) ::chapterList else ({ chapter(ch) }))
+        val intro = card(body,SURFACE2)
+        eyebrow(intro,if (board) "BOARD PREP" else "ALL SYLLABUS")
+        heading(intro,ch.title,27f)
         val topic = selectedTopic?.let(ch::topic)
-        if (topic != null) paragraph(body,topic.title)
+        if (topic != null) paragraph(intro,topic.title)
         val visibleTopics = ch.topics.filter { !board || it.inBoard() }.filter { topic == null || it.id == topic.id }
         val kinds = listOf("objective" to "MCQs and objective", "written" to "Notebook answers", "case" to "Case studies", "date" to "Date flashcards")
         if (topic == null && visibleTopics.size > 1) {
@@ -238,15 +330,16 @@ class MainActivity : Activity() {
                 AlertDialog.Builder(this).setTitle("Choose a topic").setItems(titles) { _, i -> chapter(ch,visibleTopics[i].id) }.show()
             }
         }
-        if (visibleTopics.isNotEmpty()) button(body,"Read lessons and recall · ${visibleTopics.size}") { lesson(ch,visibleTopics,0,selectedTopic) }
+        if (visibleTopics.isNotEmpty()) practiceTile("book","Read lessons and recall","${visibleTopics.size} micro topics") { lesson(ch,visibleTopics,0,selectedTopic) }
         val availableMap = book.map.filter { it.chapter == ch.title }
         kinds.forEach { (kind,title) ->
             val items = ch.questionList(kind,board,selectedTopic)
-            if (items.isNotEmpty()) button(body,"$title · ${items.size}") {
+            val icon = mapOf("objective" to "mcq","written" to "written","case" to "case","date" to "history").getValue(kind)
+            if (items.isNotEmpty()) practiceTile(icon,title,"${items.size} available",kind=="written") {
                 startPractice(ch,items,title,"${ch.id}:$kind:$board:$selectedTopic",back = { chapter(ch,selectedTopic) })
             }
         }
-        if (availableMap.isNotEmpty() && topic == null) button(body,"Map drills · ${availableMap.size}") { maps(ch,availableMap) }
+        if (availableMap.isNotEmpty() && topic == null) practiceTile("map","Map drills","${availableMap.size} locations",true) { maps(ch,availableMap) }
         if (visibleTopics.isEmpty() && availableMap.isEmpty()) paragraph(body,"This chapter is outside the selected scope.")
     }
     private fun lesson(ch: Chapter, list: List<Topic>, n: Int, selected: String?) {
@@ -258,7 +351,7 @@ class MainActivity : Activity() {
             mapOf("theory" to "Board theory","map" to "Board map","periodic" to "Periodic assessment","project" to "Project work")[scope] ?: scope
         })
         card(body).also { paragraph(it,t.lesson,INK) }
-        val recall = card(body,MINT)
+        val recall = card(body,SURFACE2)
         eyebrow(recall,"ACTIVE RECALL")
         heading(recall,t.recall.text("prompt"),18f)
         button(recall,"Reveal answer") { paragraph(recall,t.recall.text("answer"),INK); recall.getChildAt(2).visibility=View.GONE }
@@ -268,15 +361,17 @@ class MainActivity : Activity() {
         button(controls,"Next",true,true) { lesson(ch,list,n+1,selected) }.isEnabled = n+1<list.size
     }
     private fun review() {
-        frame("Review", ::home)
+        frame("Review",showBack=false,back=::home)
         val attempted = progress.attempts()
         val now = System.currentTimeMillis()
         val due = attempted.filter { it.getLong("due") <= now }.map { it.text("id") }.toSet()
         val all = book.chapters.flatMap { c -> c.items.map { c to it } }
         val mapItems = book.map.filter { progress.bookmarked(it.id) || it.id in due }
         val list = all.filter { (_, it) -> progress.bookmarked(it.text("id")) || it.text("id") in due }
-        heading(body,"Pick up where you left off")
-        paragraph(body,"${attempted.size} attempted · ${due.size} due for review")
+        val summary=card(body,SURFACE2)
+        eyebrow(summary,"RECALL LOOP")
+        heading(summary,"Keep what you learn",27f)
+        paragraph(summary,"${attempted.size} attempted · ${due.size} due for review")
         if (list.isEmpty() && mapItems.isEmpty()) paragraph(body,"Save any question with Bookmark, or come back when a review is due.")
         list.take(150).forEach { (ch,q) ->
             val c = card(body)
@@ -290,10 +385,11 @@ class MainActivity : Activity() {
             button(body,"Map · ${q.name}") { openMap(listOf(q),0,book, "map-review", ::review) }
         }
         if (list.size > 150 || mapItems.size > 150) paragraph(body,"Showing up to 150 from each review list.")
+        dock("Review")
     }
 
     private fun settings() {
-        frame("Settings", ::home)
+        frame("Settings",showBack=false,back=::home)
         heading(body,"Yours, even offline")
         paragraph(body,"Practice data is stored on this device. No account, network permission or syncing. To move progress between the website and this app, export a backup and import the file on the other side.")
         button(body,"Export progress") {
@@ -308,6 +404,7 @@ class MainActivity : Activity() {
                 .onFailure { Toast.makeText(this,"No browser available.",Toast.LENGTH_SHORT).show() }
         }
         paragraph(body,"CBSE Class 10 Social Science · 2026–27")
+        dock("Settings")
     }
     @Deprecated("Simple native Storage Access Framework flow")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {

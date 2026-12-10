@@ -25,7 +25,7 @@ internal fun MainActivity.startPractice(
     val q = questions[index]
     val id = q.text("id")
     progress.position(resumeKey,index)
-    frame(ch.title,back)
+    frame(ch.title,back=back)
     eyebrow(body,title.uppercase())
     val toolbar = row()
     body.addView(toolbar)
@@ -38,6 +38,7 @@ internal fun MainActivity.startPractice(
         val mark = progress.toggle(id)
         (toolbar.getChildAt(1) as TextView).text = if (mark) "★ Saved" else "☆ Bookmark"
     }
+    practiceMeter(index+1,questions.size)
     val qBody = card(body)
     val doneArea = stack(6)
     val updateDone: (Double,Boolean) -> Unit = { score, self ->
@@ -78,7 +79,7 @@ internal fun MainActivity.jumpTo(total: Int, index: Int, done: (Int) -> Unit) {
 internal fun MainActivity.refreshConfidence(to: LinearLayout, id: String) {
     to.removeAllViews()
     val p = progress.attempt(id) ?: return
-    val c = card(to,MINT)
+    val c = card(to,SURFACE2)
     paragraph(c,"Last check: ${count(p.getDouble("score")*100)}% · How sure were you?")
     val rail = row()
     c.addView(rail)
@@ -126,6 +127,10 @@ private fun MainActivity.objective(to: LinearLayout, q: JSONObject, done: (Doubl
             }.apply {
                 gravity = Gravity.START or Gravity.CENTER_VERTICAL
                 isEnabled = !revealed
+                if (revealed && chosen && i!=correct) {
+                    background=panel(RED_PANEL,14,ROSE)
+                    setTextColor(ROSE)
+                }
             }
         }
         check.isEnabled = choice >= 0
@@ -134,7 +139,7 @@ private fun MainActivity.objective(to: LinearLayout, q: JSONObject, done: (Doubl
         revealed = true
         redraw()
         check.visibility = View.GONE
-        val box = card(result,MINT)
+        val box = card(result,if(choice==correct) SURFACE2 else RED_PANEL)
         heading(box,if(choice==correct) "Correct" else "Correct answer: " + opts[correct],17f)
         paragraph(box,q.text("explanation"),INK)
         q.optJSONArray("distractors")?.strings()?.forEach { paragraph(box,it) }
@@ -157,14 +162,14 @@ private fun MainActivity.written(to: LinearLayout,q: JSONObject,done: (Double,Bo
         show.visibility = View.GONE
         val rubric = q.objects("groups")
         val selected = mutableSetOf<Pair<Int,Int>>()
-        val scoreText = label("0 / ${count(marks)} · self-assessed",17f,PINE,true)
+        val scoreText = label("0 / ${count(marks)} · self-assessed",17f,AURA,true)
         fun score() = rubric.mapIndexed { i,g ->
             min(g.getDouble("cap"),g.objects("points").mapIndexed { j,pt ->
                 if ((i to j) in selected) pt.getDouble("marks") else 0.0
             }.sum())
         }.sum().coerceAtMost(marks)
         rubric.forEachIndexed { i,g ->
-            val c = card(reveal,Color.rgb(245,248,239))
+            val c = card(reveal,SURFACE2)
             heading(c,g.text("label") + " · max " + count(g.getDouble("cap")),17f)
             g.objects("points").forEachIndexed { j,p ->
                 c.addView(CheckBox(this).apply {
@@ -179,7 +184,7 @@ private fun MainActivity.written(to: LinearLayout,q: JSONObject,done: (Double,Bo
                 })
             }
         }
-        val c = card(reveal,MINT)
+        val c = card(reveal,SURFACE2)
         c.addView(scoreText)
         paragraph(c,"Credit equivalent wording. Alternatives in a group count only up to that group's cap.")
         heading(c,"Model answer",17f)
@@ -196,7 +201,7 @@ private fun MainActivity.written(to: LinearLayout,q: JSONObject,done: (Double,Bo
 
 private fun MainActivity.case(to: LinearLayout,q: JSONObject,done: (Double,Boolean) -> Unit) {
     heading(to,q.text("prompt"),20f)
-    val passage = card(to,MINT)
+    val passage = card(to,SURFACE2)
     eyebrow(passage,"SOURCE")
     paragraph(passage,q.text("passage"),INK)
     val qs = q.objects("questions")
@@ -206,7 +211,7 @@ private fun MainActivity.case(to: LinearLayout,q: JSONObject,done: (Double,Boole
     var score = 0.0
     lateinit var save: android.widget.Button
     qs.forEachIndexed { i, part ->
-        val panel = card(to,Color.rgb(245,248,239))
+        val panel = card(to,SURFACE2)
         eyebrow(panel,"PART ${i+1} / ${qs.size}")
         val finish: (Double,Boolean)->Unit = { value,_ ->
             scores[i] = value*part.marks()
@@ -238,4 +243,14 @@ private fun MainActivity.flash(to: LinearLayout, q: JSONObject, done: (Double,Bo
         button(row,"Missed it",false,true) { done(0.0,true); row.visibility=View.GONE }
         button(row,"Got it",true,true) { done(1.0,true); row.visibility=View.GONE }
     }
+}
+
+internal fun MainActivity.practiceMeter(position:Int,count:Int) {
+    val rail = row().apply { background=panel(BORDER,4) }
+    val half = position.toFloat()/count.coerceAtLeast(1)
+    rail.addView(View(this).apply { background=panel(if (position==count) ROSE else BLUE,4) },
+        LinearLayout.LayoutParams(0,-1,half))
+    if(half < 1f) rail.addView(View(this),LinearLayout.LayoutParams(0,-1,1f-half))
+    rail.importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+    body.addView(rail,LinearLayout.LayoutParams(-1,dp(5)))
 }
