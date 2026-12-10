@@ -1,0 +1,126 @@
+name: Guddu Prepper Android APK
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Android version (for example 1.0.0)
+        required: true
+        default: '1.0.0'
+      version_code:
+        description: Increasing integer Android versionCode
+        required: true
+        default: '1'
+      distribution:
+        description: Preview uses a separate package; stable requires a configured private signing key.
+        type: choice
+        options: [preview, stable]
+        required: true
+        default: preview
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Install pinned Android build tools
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Build Android app
+        env:
+          GUDDU_VERSION_NAME: ${{ inputs.version }}
+          GUDDU_VERSION_CODE: ${{ inputs.version_code }}
+          DIST: ${{ inputs.distribution }}
+        run: |
+          set -euo pipefail
+          [[ "$GUDDU_VERSION_NAME" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$GUDDU_VERSION_CODE" =~ ^[1-9][0-9]{0,8}$ ]]
+          cd android
+          if [[ "$DIST" == stable ]]; then
+            bash ./gradlew --no-daemon :app:assembleRelease
+          else
+            bash ./gradlew --no-daemon :app:assembleDebug
+          fi
+      - name: Verify APK, sign stable distribution, and create checksum
+        env:
+          DIST: ${{ inputs.distribution }}
+          GUDDU_SIGNING_KEY_B64: ${{ secrets.GUDDU_SIGNING_KEY_B64 }}
+          GUDDU_SIGNING_PASSWORD: ${{ secrets.GUDDU_SIGNING_PASSWORD }}
+          GUDDU_CERT_SHA256: ${{ vars.GUDDU_CERT_SHA256 }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/guddu-dist"
+          mkdir "$out"
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          if [[ "$DIST" == stable ]]; then
+            GUDDU_SIGNING_PASSWORD="$(printf %s "$GUDDU_SIGNING_PASSWORD" | tr -d '\r\n')"
+            export GUDDU_SIGNING_PASSWORD
+            test -n "$GUDDU_SIGNING_KEY_B64" && test -n "$GUDDU_SIGNING_PASSWORD"
+            [[ "$GUDDU_CERT_SHA256" =~ ^[a-fA-F0-9]{64}$ ]]
+            umask 077
+            key="$(mktemp)"
+            trap 'rm -f "$key"' EXIT
+            printf '%s' "$GUDDU_SIGNING_KEY_B64" | base64 --decode > "$key"
+            apk="$out/Guddu-Prepper-android.apk"
+            "$tools/apksigner" sign --ks "$key" --ks-type PKCS12 --ks-key-alias guddu \
+              --v4-signing-enabled false --ks-pass env:GUDDU_SIGNING_PASSWORD --key-pass env:GUDDU_SIGNING_PASSWORD \
+              --out "$apk" android/app/build/outputs/apk/release/app-release-unsigned.apk
+            expected="com.gudduprepper.app"
+          else
+            apk="$out/Guddu-Prepper-android-preview.apk"
+            cp android/app/build/outputs/apk/debug/app-debug.apk "$apk"
+            expected="com.gudduprepper.app.preview"
+          fi
+          "$tools/zipalign" -c 4 "$apk"
+          "$tools/apksigner" verify --verbose --print-certs "$apk" > "$RUNNER_TEMP/guddu-certs"
+          if [[ "$DIST" == stable ]]; then
+            actual="$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' "$RUNNER_TEMP/guddu-certs")"
+            test "${actual,,}" = "${GUDDU_CERT_SHA256,,}"
+          fi
+          "$tools/aapt" dump badging "$apk" | grep -F "package: name='$expected'"
+          ! "$tools/aapt" dump permissions "$apk" | grep -F 'android.permission.INTERNET'
+          unzip -tq "$apk"
+          APK="$apk" python3 - <<'PY'
+          import json, os, zipfile
+          with zipfile.ZipFile(os.environ['APK']) as apk:
+              assert 'assets/india.svg' in apk.namelist()
+              assert json.loads(apk.read('assets/map.json'))['items']
+              for name in ('history','civics','geography','economics'):
+                  chapters = json.loads(apk.read(f'assets/{name}.json'))
+                  assert chapters and all(c['topics'] for c in chapters) and any(c['items'] for c in chapters)
+          PY
+          cd "$out"
+          sha256sum "$(basename "$apk")" > "$(basename "$apk").sha256"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guddu-android-${{ inputs.distribution }}
+          path: ${{ runner.temp }}/guddu-dist/*
+          if-no-files-found: error
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: guddu-android-${{ inputs.distribution }}
+          path: distribution
+      - name: Publish Android download
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+          DIST: ${{ inputs.distribution }}
+        run: |
+          set -euo pipefail
+          if [[ "$DIST" == stable ]]; then
+            gh release create "android-v$VERSION" distribution/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --title "Guddu Prepper Android $VERSION" --notes "Native Kotlin Android app. The Class 10 CBSE SST curriculum and practice bank are bundled; study offline from first launch. Website progress can be imported with a JSON backup. Android 8.0 or newer."
+          else
+            gh release create "android-preview-v$VERSION" distribution/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+              --title "Guddu Prepper Android $VERSION preview" --notes "Installable native Kotlin APK. Bundled offline SST chapters, practice and map drills. Preview uses a separate package with disposable tooling signing; back up progress before reinstalling or moving to the stable app. Android 8.0 or newer."
+          fi
