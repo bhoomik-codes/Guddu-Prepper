@@ -28,6 +28,7 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.RadioButton
 import android.widget.RadioGroup
+import android.widget.RelativeLayout
 import android.widget.Switch
 import android.widget.ScrollView
 import android.widget.TextView
@@ -83,7 +84,9 @@ class MainActivity : Activity() {
     internal val indiaMap by lazy { requireNotNull(assets.open("india-map.png").use { android.graphics.BitmapFactory.decodeStream(it) }) }
     internal lateinit var book: Curriculum
     internal lateinit var progress: Progress
-    internal lateinit var root: LinearLayout
+    private lateinit var root: RelativeLayout
+    private lateinit var headerSlot: FrameLayout
+    private lateinit var dockSlot: FrameLayout
     internal lateinit var body: LinearLayout
     internal lateinit var scroller: ScrollView
     private var backAction: (() -> Unit)? = null
@@ -95,7 +98,6 @@ class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         window.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
-        if (Build.VERSION.SDK_INT >= 30) window.setDecorFitsSystemWindows(false)
         @Suppress("DEPRECATION")
         window.decorView.systemUiVisibility = 0
         choice = ThemeChoice.entries.firstOrNull { it.name == prefs.getString("uiTheme","SYSTEM") } ?: ThemeChoice.SYSTEM
@@ -187,22 +189,36 @@ class MainActivity : Activity() {
     }
     private fun motionEnabled() = animationsOn && ValueAnimator.areAnimatorsEnabled()
 
-    internal fun frame(title: String?, showBack: Boolean = true, back: (() -> Unit)? = null) {
-        val animate = ::root.isInitialized && motionEnabled()
-        backAction = back
-        root = stack().apply { setBackgroundColor(PAPER) }
-        setContentView(root)
-        root.setOnApplyWindowInsetsListener { v, insets ->
-            if (Build.VERSION.SDK_INT >= 30) {
-                val i = insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
-                v.setPadding(i.left, i.top, i.right, maxOf(i.bottom,insets.getInsets(WindowInsets.Type.ime()).bottom))
-            } else {
-                @Suppress("DEPRECATION")
-                v.setPadding(insets.systemWindowInsetLeft,0,insets.systemWindowInsetRight,0)
-            }
-            insets
+    private fun installScreenShell() {
+        root = RelativeLayout(this).apply {
+            setBackgroundColor(PAPER)
+            layoutParams = android.view.ViewGroup.LayoutParams(-1,-1)
         }
-        root.requestApplyInsets()
+        headerSlot = FrameLayout(this).apply { id = View.generateViewId() }
+        dockSlot = FrameLayout(this).apply { id = View.generateViewId() }
+        root.addView(headerSlot, RelativeLayout.LayoutParams(-1,-2).apply { addRule(RelativeLayout.ALIGN_PARENT_TOP) })
+        root.addView(dockSlot, RelativeLayout.LayoutParams(-1,-2).apply { addRule(RelativeLayout.ALIGN_PARENT_BOTTOM) })
+        setContentView(root)
+        // Android 15+ can enforce edge-to-edge. Earlier versions fit decor and resize
+        // for the keyboard themselves. Do not consume/pad those layouts a second time.
+        if (Build.VERSION.SDK_INT >= 35) {
+            root.setOnApplyWindowInsetsListener { view, insets ->
+                val bars = insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
+                view.setPadding(bars.left,bars.top,bars.right,bars.bottom)
+                insets
+            }
+            root.requestApplyInsets()
+        }
+    }
+
+    internal fun frame(title: String?, showBack: Boolean = true, back: (() -> Unit)? = null) {
+        backAction = back
+        if (!::root.isInitialized) installScreenShell()
+        root.setBackgroundColor(PAPER)
+        headerSlot.removeAllViews()
+        dockSlot.removeAllViews()
+        val priorContent = if (::scroller.isInitialized) scroller else null
+        if (priorContent != null) root.removeView(priorContent)
         if (title != null) {
             val bar = row().apply { setPadding(dp(14), dp(6), dp(14), dp(4)) }
             if (showBack && back != null) {
@@ -219,22 +235,24 @@ class MainActivity : Activity() {
             titleBox.addView(label("GUDDU PREPPER",10f,AURA,true).apply { letterSpacing = .12f })
             titleBox.addView(label(title,18f,INK,true))
             bar.addView(titleBox, LinearLayout.LayoutParams(0,-2,1f))
-            root.addView(bar)
+            headerSlot.addView(bar,FrameLayout.LayoutParams(-1,-2))
         }
-        scroller = ScrollView(this).apply { isFillViewport = true; clipToPadding = false }
+        scroller = ScrollView(this).apply {
+            isFillViewport = false
+            isFocusable = false
+            clipToPadding = false
+        }
         body = stack(13).apply {
             setPadding(dp(18), dp(12), dp(18), dp(26))
             isFocusableInTouchMode = true
         }
         scroller.addView(body,FrameLayout.LayoutParams(-1,-2))
-        root.addView(scroller, LinearLayout.LayoutParams(-1,0,1f))
+        root.addView(scroller,0,RelativeLayout.LayoutParams(-1,-1).apply {
+            addRule(RelativeLayout.BELOW,headerSlot.id)
+            addRule(RelativeLayout.ABOVE,dockSlot.id)
+        })
         body.requestFocus()
-        if (animate) {
-            body.alpha = 0.78f
-            body.translationY = dp(6).toFloat()
-            body.animate().alpha(1f).translationY(0f).setDuration(170)
-                .setInterpolator(DecelerateInterpolator()).start()
-        }
+        root.requestLayout()
     }
 
     private fun setBoard(value: Boolean) {
@@ -323,18 +341,50 @@ class MainActivity : Activity() {
         val target = items.indexOfFirst { it.first == selected }.coerceAtLeast(0)
         val prior = previousDockIndex
         previousDockIndex = target
-        val rail = FrameLayout(this).apply {
-            background=panel(palette.dock,20,BORDER)
+        // The indicator is drawn behind the tabs. It cannot participate in
+        // measure/layout or intercept a tap, and a disabled animator is static.
+        val bar = object : LinearLayout(this) {
+            private val base = panel(palette.dock,20,BORDER)
+            private val pill = panel(SURFACE2,14,BORDER)
+            private var position = (if (motionEnabled()) prior ?: target else target).toFloat()
+            private var motion: ValueAnimator? = null
+            init { setWillNotDraw(false) }
+            override fun onAttachedToWindow() {
+                super.onAttachedToWindow()
+                if (motionEnabled() && position != target.toFloat()) {
+                    motion = ValueAnimator.ofFloat(position,target.toFloat()).apply {
+                        duration = 220
+                        interpolator = DecelerateInterpolator()
+                        addUpdateListener { position = it.animatedValue as Float; invalidate() }
+                        start()
+                    }
+                }
+            }
+            override fun onDetachedFromWindow() {
+                motion?.cancel()
+                motion = null
+                super.onDetachedFromWindow()
+            }
+            override fun onDraw(canvas: android.graphics.Canvas) {
+                super.onDraw(canvas)
+                base.setBounds(0,0,width,height)
+                base.draw(canvas)
+                if (childCount != items.size || width <= paddingLeft + paddingRight) return
+                val start = position.toInt().coerceIn(0,childCount-1)
+                val end = (start + 1).coerceAtMost(childCount - 1)
+                val f = (position - start).coerceIn(0f,1f)
+                val from = getChildAt(start)
+                val to = getChildAt(end)
+                val x = (from.left + (to.left - from.left)*f).toInt()
+                pill.setBounds(x,paddingTop,x+from.width,height-paddingBottom)
+                pill.draw(canvas)
+            }
+        }.apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(5),dp(5),dp(5),dp(5))
         }
-        val pill = View(this).apply {
-            background = panel(SURFACE2,14,BORDER)
-            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
-        }
-        rail.addView(pill, FrameLayout.LayoutParams(0,-1,Gravity.START))
-        val bar = row()
-        rail.addView(bar,FrameLayout.LayoutParams(-1,-2))
-        root.addView(rail,LinearLayout.LayoutParams(-1,-2).apply { setMargins(dp(13),dp(4),dp(13),dp(8)) })
+        dockSlot.addView(bar,FrameLayout.LayoutParams(-1,-2).apply { setMargins(dp(13),dp(4),dp(13),dp(8)) })
         items.forEach { (title,icon,action) ->
             val current = title==selected
             val nav = stack(2).apply {
@@ -350,22 +400,6 @@ class MainActivity : Activity() {
             nav.addView(InstrumentIcon(this,icon,if(current) AURA else MUTED),LinearLayout.LayoutParams(dp(25),dp(25)))
             nav.addView(label(title,11f,if(current) INK else MUTED,true))
             bar.addView(nav,LinearLayout.LayoutParams(0,-2,1f))
-        }
-        var initialized = false
-        bar.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ ->
-            val tab = bar.getChildAt(target)
-            if (tab.width == 0) return@addOnLayoutChangeListener
-            if (pill.layoutParams.width != tab.width) {
-                pill.layoutParams = pill.layoutParams.apply { width = tab.width }
-            }
-            val destination = tab.left.toFloat()
-            pill.animate().cancel()
-            if (!initialized && prior != null && prior != target && motionEnabled()) {
-                pill.translationX = bar.getChildAt(prior).left.toFloat()
-                pill.animate().translationX(destination).setDuration(220)
-                    .setInterpolator(DecelerateInterpolator()).start()
-            } else pill.translationX = destination
-            initialized = true
         }
     }
     internal fun iconBadge(icon: String, red:Boolean=false): FrameLayout = FrameLayout(this).apply {
@@ -579,7 +613,7 @@ class MainActivity : Activity() {
                 prefs.edit().putBoolean("uiAnimations",value).apply()
             }
         },LinearLayout.LayoutParams(-1,-2))
-        paragraph(appearance,"Turn off animated page changes and the sliding navigation highlight. Android’s animation settings still apply.")
+        paragraph(appearance,"Turn off the sliding navigation highlight. Android’s animation settings still apply.")
         heading(body,"Yours, even offline")
         paragraph(body,"Practice data is stored on this device. No account, network permission or syncing. To move progress between the website and this app, export a backup and import the file on the other side.")
         button(body,"Export progress") {
