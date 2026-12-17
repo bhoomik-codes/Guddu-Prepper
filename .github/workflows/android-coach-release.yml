@@ -1,0 +1,177 @@
+name: Publish Guddu Prepper Coach Preview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - 'data/*.json'
+      - 'public/india.svg'
+      - 'public/allegories.svg'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  preflight:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require the existing Coach signing material
+        env:
+          COACH_KEY: ${{ secrets.GUDDU_COACH_SIGNING_KEY_B64 }}
+          COACH_PASSWORD: ${{ secrets.GUDDU_COACH_SIGNING_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$COACH_KEY" || -z "$COACH_PASSWORD" ]]; then
+            echo '::error::Coach signing is not configured. Add GUDDU_COACH_SIGNING_KEY_B64 and GUDDU_COACH_SIGNING_PASSWORD under Settings → Secrets and variables → Actions. Use the existing Coach PKCS#12; do not generate a new key. See docs/COACH-RELEASE.md.'
+            exit 1
+          fi
+
+  build:
+    needs: preflight
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Install Android platform and build tools
+        run: |
+          set -euo pipefail
+          sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$sdkmanager"
+          "$sdkmanager" "platforms;android-36" "build-tools;36.0.0"
+      - name: Build the Coach package without signing credentials
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_RUN_NUMBER" =~ ^[1-9][0-9]{0,8}$ ]]
+          export GUDDU_VERSION_CODE=$((1000 + GITHUB_RUN_NUMBER))
+          export GUDDU_VERSION_NAME="1.3.$GITHUB_RUN_NUMBER"
+          # Override only the release applicationId for this CI invocation. Keep the
+          # source namespace and the existing stable/debug applicationIds unchanged.
+          init_file="$RUNNER_TEMP/guddu-coach.init.gradle"
+          cat > "$init_file" <<'GRADLE'
+          gradle.beforeProject { project ->
+              if (project.path == ':app') {
+                  project.pluginManager.withPlugin('com.android.application') {
+                      project.extensions.getByName('androidComponents').finalizeDsl { android ->
+                          android.defaultConfig.applicationId = 'com.gudduprepper.app.coachpreview'
+                      }
+                  }
+              }
+          }
+          GRADLE
+          cd android
+          bash ./gradlew --no-daemon --init-script "$init_file" :app:assembleRelease
+          test -s app/build/outputs/apk/release/app-release-unsigned.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coach-unsigned
+          path: android/app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error
+          retention-days: 1
+
+  sign:
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: coach-unsigned
+          path: input
+      - name: Install Android build tools and verify offline package
+        run: |
+          set -euo pipefail
+          sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$sdkmanager"
+          "$sdkmanager" "build-tools;36.0.0"
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          apk=input/app-release-unsigned.apk
+          unzip -tq "$apk"
+          badging="$("$tools/aapt" dump badging "$apk")"
+          grep -Eq "^package: name='com\.gudduprepper\.app\.coachpreview' versionCode='$((1000 + GITHUB_RUN_NUMBER))' versionName='1\.3\.$GITHUB_RUN_NUMBER'([[:space:]]|$)" <<< "$badging"
+          declared="$("$tools/aapt" dump permissions "$apk")"
+          if grep -Fq 'android.permission.INTERNET' <<< "$declared"; then
+            echo '::error::The Coach APK unexpectedly requests Internet access.'
+            exit 1
+          fi
+          python3 - <<'PY'
+          import json, zipfile
+          with zipfile.ZipFile("input/app-release-unsigned.apk") as apk:
+              for item in ["india.svg", "india-map.png", "allegories.svg"]:
+                  assert f"assets/{item}" in apk.namelist(), item
+              review = json.loads(apk.read("assets/answer-review.json"))
+              assert review["chapters"] and review["questions"]
+              assert json.loads(apk.read("assets/map.json"))["items"]
+              for subject in ["history", "civics", "geography", "economics"]:
+                  assert json.loads(apk.read(f"assets/{subject}.json")), subject
+          PY
+      - name: Sign using only the published Coach certificate
+        env:
+          COACH_KEY: ${{ secrets.GUDDU_COACH_SIGNING_KEY_B64 }}
+          COACH_PASSWORD: ${{ secrets.GUDDU_COACH_SIGNING_PASSWORD }}
+          # Public SHA-256 fingerprint from published Coach 1.2.1.
+          EXPECTED_SHA256: f24b302a9d5ffd10b96eb8ea9c93b66fec3812fd790f3a7b49a02ef6ff5c1dbb
+        run: |
+          set -euo pipefail
+          : "${COACH_KEY:?Missing GUDDU_COACH_SIGNING_KEY_B64}"
+          : "${COACH_PASSWORD:?Missing GUDDU_COACH_SIGNING_PASSWORD}"
+          umask 077
+          temp="$(mktemp -d)"
+          trap 'rm -rf "$temp"' EXIT
+          printf '%s' "$COACH_KEY" | base64 --decode > "$temp/coach.p12"
+          unset COACH_KEY
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          mkdir distribution
+          name=Guddu-Prepper-Coach-Preview.apk
+          "$tools/zipalign" -f 4 input/app-release-unsigned.apk "$temp/aligned.apk"
+          "$tools/apksigner" sign --ks "$temp/coach.p12" --ks-type PKCS12 --ks-key-alias guddu-preview \
+            --ks-pass env:COACH_PASSWORD --key-pass env:COACH_PASSWORD --v4-signing-enabled false \
+            --out "distribution/$name" "$temp/aligned.apk"
+          unset COACH_PASSWORD
+          report="$("$tools/apksigner" verify --verbose --print-certs "distribution/$name")"
+          mapfile -t signers < <(sed -nE 's/^Signer #[0-9]+ certificate SHA-256 digest: ([0-9a-fA-F]{64})$/\1/p' <<< "$report")
+          if [[ "${#signers[@]}" != 1 || "${signers[0],,}" != "$EXPECTED_SHA256" ]]; then
+            echo '::error::APK certificate does not match the installed Coach preview. Nothing was published.'
+            exit 1
+          fi
+          "$tools/zipalign" -c 4 "distribution/$name"
+          cd distribution
+          sha256sum "$name" > "$name.sha256"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coach-verified
+          path: distribution/*
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: sign
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: coach-verified
+          path: distribution
+      - name: Publish the verified Coach APK and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version="1.3.$GITHUB_RUN_NUMBER"
+          tag="android-coach-auto-v$version"
+          apk=Guddu-Prepper-Coach-Preview.apk
+          (cd distribution && sha256sum -c "$apk.sha256")
+          gh release create "$tag" "distribution/$apk" "distribution/$apk.sha256" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "Guddu Prepper Coach Preview $version" \
+            --notes "Native offline Coach Preview. Android 8 or later. Install over the existing Coach Preview to keep progress; this does not replace the original Guddu Prepper app."
