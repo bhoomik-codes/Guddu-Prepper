@@ -59,12 +59,12 @@ internal fun MainActivity.startPractice(
 }
 
 internal fun MainActivity.jumpTo(total: Int, index: Int, done: (Int) -> Unit) {
-    val input = EditText(this).apply {
+    val input = EditText(themedContext()).apply {
         inputType = android.text.InputType.TYPE_CLASS_NUMBER
         setText((index+1).toString())
         selectAll()
     }
-    val d = AlertDialog.Builder(this).setTitle("Go to question (1–$total)")
+    val d = AlertDialog.Builder(themedContext()).setTitle("Go to question (1–$total)")
         .setView(input).setNegativeButton("Cancel",null).setPositiveButton("Go",null).create()
     d.setOnShowListener {
         d.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
@@ -155,12 +155,75 @@ private fun MainActivity.written(to: LinearLayout,q: JSONObject,done: (Double,Bo
     val words = when(marks) { 2.0 -> 40; 3.0 -> 60; 5.0 -> 120; else -> null }
     eyebrow(to,count(marks) + " marks" + (words?.let { " · up to $it words" } ?: ""))
     heading(to,q.text("prompt"),20f)
-    paragraph(to,"Write in your notebook first. Then compare your answer with the marking criteria.")
+    paragraph(to,"Type your answer for private key-point feedback, or write in your notebook and check it yourself.")
+    val draft = EditText(themedContext()).apply {
+        hint = "Type your answer"
+        contentDescription = "Type your answer"
+        inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE or android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+        gravity = Gravity.TOP or Gravity.START
+        minLines = 4
+        maxLines = 10
+        textSize = 16f
+        setTextColor(INK)
+        setHintTextColor(MUTED)
+        background = panel(SURFACE2,15,BORDER)
+        setPadding(dp(13),dp(11),dp(13),dp(11))
+        filters = arrayOf(android.text.InputFilter.LengthFilter(3500))
+        isSaveEnabled = false
+    }
+    to.addView(draft,LinearLayout.LayoutParams(-1,-2))
+    val rubric = q.objects("groups")
+    val review = book.writtenReview(q.text("id"))
+    val patterns = review?.optJSONArray("groups")
+    val feedback = stack(9)
+    button(to,"Check my answer",true) {
+        val answer = draft.text.toString().trim()
+        if (answer.isBlank()) {
+            draft.error = "Type an answer to check"
+            draft.requestFocus()
+            return@button
+        }
+        (getSystemService(android.content.Context.INPUT_METHOD_SERVICE) as? android.view.inputmethod.InputMethodManager)
+            ?.hideSoftInputFromWindow(draft.windowToken,0)
+        feedback.removeAllViews()
+        val box = card(feedback,SURFACE2)
+        heading(box,"Key-point feedback",18f)
+        paragraph(box,"Likely means matching words or phrases were found. Verify the meaning yourself; this is not a grade.")
+        rubric.forEachIndexed { g,group ->
+            heading(box,group.text("label"),16f)
+            group.objects("points").forEachIndexed { i,point ->
+                val aliases = patterns?.optJSONArray(g)?.optJSONArray(i)
+                val alternatives = if (aliases == null) emptyList() else (0 until aliases.length()).mapNotNull { row ->
+                    aliases.optJSONArray(row)?.strings()
+                }
+                val shown = point.text("text")
+                val covered = AnswerReview.likelyCovered(answer,alternatives,shown)
+                paragraph(box,(if (covered) "Likely covered · " else "Review this point · ") + shown,if (covered) AURA else INK)
+            }
+        }
+        box.announceForAccessibility("Key-point feedback ready")
+    }
+    draft.addTextChangedListener(object : android.text.TextWatcher {
+        override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
+        override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) { feedback.removeAllViews() }
+        override fun afterTextChanged(s: android.text.Editable?) = Unit
+    })
+    to.addView(feedback)
     val reveal = stack(9)
     lateinit var show: android.widget.Button
-    show = button(to,"Reveal marking points",true) {
+    show = button(to,"View detailed solution and self-check") {
         show.visibility = View.GONE
-        val rubric = q.objects("groups")
+        val model = card(reveal,SURFACE2)
+        heading(model,"Model answer",17f)
+        paragraph(model,q.text("model"),INK)
+        if(q.text("evidence").isNotBlank()) paragraph(model,q.text("evidence"))
+        val authored = review?.optJSONArray("steps")?.strings().orEmpty()
+        if (authored.isNotEmpty()) {
+            heading(model,"Solution walkthrough",17f)
+            authored.forEachIndexed { i,step -> paragraph(model,"${i+1}. $step",INK) }
+        }
+        heading(model,"Marking points",17f)
+        paragraph(model,"After comparing with the solution, tick the points you actually explained. Equivalent wording counts; a group cannot exceed its cap.")
         val selected = mutableSetOf<Pair<Int,Int>>()
         val scoreText = label("0 / ${count(marks)} · self-assessed",17f,AURA,true)
         fun score() = rubric.mapIndexed { i,g ->
@@ -172,7 +235,8 @@ private fun MainActivity.written(to: LinearLayout,q: JSONObject,done: (Double,Bo
             val c = card(reveal,SURFACE2)
             heading(c,g.text("label") + " · max " + count(g.getDouble("cap")),17f)
             g.objects("points").forEachIndexed { j,p ->
-                c.addView(CheckBox(this).apply {
+                c.addView(CheckBox(themedContext()).apply {
+                    buttonTintList = selectionColors()
                     text = p.text("text") + " (${count(p.getDouble("marks"))})"
                     textSize = 15f
                     minHeight = dp(48)
@@ -184,12 +248,7 @@ private fun MainActivity.written(to: LinearLayout,q: JSONObject,done: (Double,Bo
                 })
             }
         }
-        val c = card(reveal,SURFACE2)
-        c.addView(scoreText)
-        paragraph(c,"Credit equivalent wording. Alternatives in a group count only up to that group's cap.")
-        heading(c,"Model answer",17f)
-        paragraph(c,q.text("model"),INK)
-        if(q.text("evidence").isNotBlank()) paragraph(c,q.text("evidence"))
+        reveal.addView(scoreText)
         lateinit var save: android.widget.Button
         save = button(reveal,"Save self-check score",true) {
             done(score()/marks,true)

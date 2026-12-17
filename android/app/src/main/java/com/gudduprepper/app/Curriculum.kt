@@ -58,6 +58,11 @@ internal class Curriculum(private val assets: AssetManager) {
             }, chapter.objects("items"))
         }
     }
+    private val answerReview: JSONObject by lazy {
+        runCatching { JSONObject(read("answer-review.json")) }.getOrElse { JSONObject() }
+    }
+    fun writtenReview(id: String): JSONObject? = answerReview.optJSONObject("questions")?.optJSONObject(id)
+    fun chapterKeywords(id: String): JSONObject? = answerReview.optJSONObject("chapters")?.optJSONObject(id)
     private val mapPack = JSONObject(read("map.json"))
     val mapWidth = mapPack.getDouble("width").toFloat()
     val mapHeight = mapPack.getDouble("height").toFloat()

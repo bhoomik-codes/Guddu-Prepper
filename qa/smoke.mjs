@@ -15,7 +15,25 @@ try{
  const page=await ctx.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message)); page.setDefaultTimeout(6000);
  const click=(name,role='button')=>page.getByRole(role,{name,exact:true}).click();
  const contains=async(text)=>{await page.getByText(text,{exact:false}).first().waitFor();};
- await page.goto(url);await contains('Locked · Coming later');await click('Open Social Science →','link');
+ await page.goto(url);await contains('Locked · Coming later');
+ const dock=page.getByRole('navigation',{name:'Main navigation'});
+ const slider=dock.locator('.dock-slider');
+ assert.equal(await dock.getByRole('link',{name:'Home'}).getAttribute('aria-current'),'page');
+ const start=await slider.evaluate(el=>el.getBoundingClientRect().left);
+ await dock.getByRole('link',{name:'Review'}).click();
+ await page.getByRole('heading',{name:'Review desk'}).waitFor();
+ await page.waitForFunction(()=>document.querySelector('.dock-slider').getAnimations().length>0);
+ await page.waitForFunction(x=>document.querySelector('.dock-slider').getBoundingClientRect().left>x+80,start);
+ assert.equal(await dock.getByRole('link',{name:'Review'}).getAttribute('aria-current'),'page');
+ await dock.getByRole('link',{name:'Settings'}).click();
+ await page.getByLabel('Theme').selectOption('light');
+ await page.getByLabel('UI animations').selectOption('off');
+ await page.reload(); await page.getByRole('heading',{name:'Settings'}).waitFor();
+ assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
+ assert.equal(await page.locator('html').getAttribute('data-motion'),'off');
+ assert.equal(await slider.evaluate(el=>getComputedStyle(el).transitionDuration),'0s');
+ await page.getByLabel('Theme').selectOption('dark');await page.getByLabel('UI animations').selectOption('system');
+ await dock.getByRole('link',{name:'Home'}).click();await click('Open Social Science →','link');
  await page.getByPlaceholder('Search chapters or topics').fill('industrialisation');
  await contains('No chapters match');await click('All syllabus');await contains('The Age of Industrialisation');await click('Board prep');await page.getByPlaceholder('Search chapters or topics').fill('');
  const history=JSON.parse(readFileSync('data/history.json','utf8'));
@@ -34,7 +52,20 @@ try{
    await jump.fill('2');await click('Go');await page.waitForURL('**/objective/2');
  }
  await click('← Back','link');await contains('Resume 2');
- await page.getByRole('link',{name:/Notebook answers/}).click();await click('Reveal marking points');await page.getByRole('checkbox').first().check();await contains('1 / 2 · Self-assessed');await click('Save self-check score');await contains('How confident?');
+ await page.getByRole('link',{name:/Chapter key terms/}).click();
+ await page.getByRole('heading',{name:/key terms/}).waitFor();
+ const search=page.getByRole('searchbox',{name:'Search key terms'});
+ const term=await page.locator('.word-card dt').first().innerText();
+ await search.fill(term);await page.locator('.word-card dt').filter({hasText:term}).first().waitFor();
+ await click('← Back','link');
+ await page.getByRole('link',{name:/Notebook answers/}).click();
+ assert.equal(await page.getByRole('button',{name:'Check key points'}).isEnabled(),false);
+ await page.getByRole('textbox',{name:'Type your answer'}).fill('The customs union helped trade in the German states.');
+ await click('Check key points');await page.locator('.answer-report').getByText('This is a practice check', {exact:false}).waitFor();
+ assert.ok((await page.locator('.answer-report li').count())>=1);
+ await page.getByRole('textbox',{name:'Type your answer'}).fill('Edited draft');
+ assert.equal(await page.locator('.answer-report').count(),0);
+ await click('View solution & marking points');await page.getByRole('checkbox').first().check();await contains('1 / 2 · Self-assessed');await click('Save self-check score');await contains('How confident?');
  await page.getByRole('link',{name:/^Review/}).click();await click('Bookmarks');await contains(oq.prompt);
  await page.getByRole('link',{name:'Settings'}).click();await contains('Offline cache ready');
  const [dl]=await Promise.all([page.waitForEvent('download'),click('Export progress')]);
@@ -50,11 +81,11 @@ try{
  assert.ok(Number.isFinite(screen.x));await page.touchscreen.tap(adjusted.x,adjusted.y);await click('Check answer');await contains('Correct · '+maps.items[0].name);
  const caseChap=history.find(x=>x.items.some(y=>y.kind==='case'));const caseq=caseChap.items.find(x=>x.kind==='case');await page.goto(url+'#/sst/'+caseChap.id+'/case/1');
  await contains(caseq.passage);assert.equal(await page.getByRole('button',{name:'Save case result'}).isEnabled(),false);
- for(const [i,q] of caseq.questions.entries()){const block=page.locator('.casepart').nth(i);if(q.kind==='objective'){await block.locator('.options button').nth(q.answer).click();await block.getByRole('button',{name:'Check answer'}).click();}else{await block.getByRole('button',{name:'Reveal marking points'}).click();for(const box of await block.getByRole('checkbox').all())await box.check();await block.getByRole('button',{name:'Save self-check score'}).click();}}
+ for(const [i,q] of caseq.questions.entries()){const block=page.locator('.casepart').nth(i);if(q.kind==='objective'){await block.locator('.options button').nth(q.answer).click();await block.getByRole('button',{name:'Check answer'}).click();}else{await block.getByRole('button',{name:'View solution & marking points'}).click();for(const box of await block.getByRole('checkbox').all())await box.check();await block.getByRole('button',{name:'Save self-check score'}).click();}}
  await click('Save case result');await contains('4 / 4 marks');
  await ctx.setOffline(true);await page.goto(url+'#/sst');await page.getByRole('heading',{name:'Social Science',exact:true}).waitFor();
  await page.getByRole('link',{name:/^Review/}).click();await click('Bookmarks');await contains(oq.prompt);
  assert.deepEqual(errors,[]);
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);assert.equal(overflow,false);
- console.log('Mobile browser checks passed: locked subjects, scope/search, MCQ feedback, resume, self-marking, bookmarks, case scoring, map zoom/resize, backup import/export, offline reload.');
+ console.log('Mobile browser checks passed: locked subjects, scope/search, MCQ feedback, resume, searchable chapter terms, typed key-point feedback, self-marking, bookmarks, case scoring, map zoom/resize, backup import/export, offline reload.');
 }finally{await browser?.close();server.close();}

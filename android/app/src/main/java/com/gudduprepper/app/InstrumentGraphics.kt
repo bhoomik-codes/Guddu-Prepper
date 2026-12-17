@@ -60,7 +60,7 @@ internal class OrbitBackdrop(private val host: MainActivity) : View(host) {
 
 internal class InstrumentIcon(
     private val host: MainActivity, private val name: String,
-    private val color: Int = AURA, private val red: Boolean = false
+    private val color: Int = host.AURA, private val red: Boolean = false
 ) : View(host) {
     private val p = Paint(Paint.ANTI_ALIAS_FLAG)
     init { importantForAccessibility = IMPORTANT_FOR_ACCESSIBILITY_NO }
@@ -91,7 +91,7 @@ internal class InstrumentIcon(
             "settings" -> { c.drawCircle(14f,14f,6f,p);c.drawCircle(14f,14f,2f,p);for(i in 0..7) { c.save();c.rotate(i*45f,14f,14f);line(14f,6f,14f,8f);c.restore() } }
             else -> { c.drawCircle(14f,14f,8.5f,p);trace(14f,8.5f,14f,14f,17f,15.5f) }
         }
-        if(red){p.style=Paint.Style.FILL;p.color=ROSE;c.drawCircle(22f,6f,2f,p)}
+        if(red){p.style=Paint.Style.FILL;p.color=host.ROSE;c.drawCircle(22f,6f,2f,p)}
         c.restore()
     }
 }
